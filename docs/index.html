@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tytuł projektu</title>
+  <meta name="description" content="Krótki opis projektu.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <p class="eyebrow">Teledysk · 2026</p>
+    <h1>Tytuł projektu</h1>
+    <p class="lead">Jedno–dwa zdania o projekcie.</p>
+  </header>
+
+  <main>
+
+    <!-- FILM: wklej ID z YouTube (część po "v=") w miejsce VIDEO_ID -->
+    <section>
+      <h2>Film</h2>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+                title="Film" allowfullscreen
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+      </div>
+    </section>
+
+    <!-- AUDIO: plik musi leżeć w docs/, np. docs/media/utwor.mp3 -->
+    <section>
+      <h2>Muzyka</h2>
+      <audio controls preload="none" src="media/utwor.mp3"></audio>
+    </section>
+
+    <section>
+      <h2>O projekcie</h2>
+      <p>Tutaj opis: pomysł, sposób powstania, narzędzia.</p>
+    </section>
+
+    <!-- GALERIA: obrazki do docs/img/; najlepiej .jpg/.webp, nie duże .png -->
+    <section>
+      <h2>Kadry</h2>
+      <div class="gallery">
+        <figure><img src="img/kadr1.jpg" alt="Opis kadru 1" loading="lazy"><figcaption>Podpis</figcaption></figure>
+        <figure><img src="img/kadr2.jpg" alt="Opis kadru 2" loading="lazy"><figcaption>Podpis</figcaption></figure>
+        <figure><img src="img/kadr3.jpg" alt="Opis kadru 3" loading="lazy"><figcaption>Podpis</figcaption></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Twórcy</h2>
+      <ul class="credits">
+        <li><span>Reżyseria</span> Imię Nazwisko</li>
+        <li><span>Muzyka</span> Imię Nazwisko</li>
+        <li><span>Montaż</span> Imię Nazwisko</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 · <a href="https://github.com/KonradM97/Druga">Kod źródłowy</a></p>
+  </footer>
+
+</body>
+</html>
