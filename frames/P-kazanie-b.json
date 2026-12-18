@@ -1,0 +1,29 @@
+{
+ "still": "P-kazanie-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:47:43",
+ "prompt": "Edit the first image. Keep everything else exactly as it is: the hall, the chandelier of light rods, the crowd and their poses, the CEO in blue on his phone in the gilded chair, the three men in the centre including the man in the red suit, the old man in purple on the left, the red carpet, the dropped black glove in its pool of light, the light and the palette, and the woman in white on the steps with her arms raised, her face, hair, streak and star clip. Make the scene secular, with no clergy and no religious garments. Change only two things. First, the seated figure in the lower right foreground: he is no longer a cardinal; remove the red skullcap and the church robe and make him a powerful government minister of about 65 with short grey hair, wearing a dark crimson wool suit with a heavy long crimson overcoat draped over his shoulders and the chair, sitting in the same place and pose, turned toward her. Second, the narrow embroidered stole hanging from the woman's neck becomes a long narrow scarf of plain gold silk with no religious symbols. No crosses or religious symbols anywhere. No text, no logos.",
+ "images": [
+  "frames/P-kazanie.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-kazanie",
+ "usd_est": 0.128,
+ "id": "8y67h2wb4srmr0d2cve9p6n7k4",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 32.282412206,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 32.29524081,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-16 16:22:32",
+  "usd_est": 0.8224,
+  "id": "01a27f72-afc3-7e8f-bb9c-c5e4d3a001eb",
+  "status": "nsfw",
+  "error": "This request could not be completed because of content safety restrictions. Please review your prompt and reference media."
+ },
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-16 16:28:26",
+  "usd_est": 0.8224,
+  "id": "01a27f78-166e-79c2-9018-1a4914920d15",
+  "status": "nsfw",
+  "error": "This request could not be completed because of content safety restrictions. Please review your prompt and reference media."
+ }
+]

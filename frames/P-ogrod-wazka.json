@@ -1,0 +1,30 @@
+{
+ "still": "P-ogrod-wazka",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:05:28",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the orchard, the apples, the garlands, the path, the light, the camera, the woman in the deep blue gown (the woman on the reference sheet in the second image), the girl with the garland and the little child with the hollyhocks, their brick-red uniforms, poses and faces. Add only one thing: a giant dragonfly, as in Mehoffer's painting Strange Garden, hovering motionless in the air high in the upper middle of the picture under the apple branches, above the sunlit path, its wings spread wide, about a third of the width of the picture across. It is silver: a sleek polished silver body with fine segmented joints, four long silver wings, translucent with a cool metallic sheen and fine dark veins, and two large glowing red compound eyes. It looks almost like a real insect, only far too big, too perfect and too still, with a faint machine precision about it. It casts a soft shadow on the leaves. The people do not look at it. No text, no logos.",
+ "images": [
+  "frames/P-ogrod-wierny.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-ogrod-wierny",
+ "usd_est": 0.128,
+ "id": "9ed9g00891rmy0d2cs4arf7wy4",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 39.056109467,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 39.06978456,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

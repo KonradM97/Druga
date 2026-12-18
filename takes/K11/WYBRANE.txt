@@ -1,0 +1,2 @@
+Wybrane: take-1.mp4 (720p), do filmu 0,5-3,2 s
+W filmie take-1_plynne.mp4 (tools/odduplikuj.py): model oddal 12 kl./s z dublami, zdublowane klatki zastapione posrednimi z ruchu optycznego.

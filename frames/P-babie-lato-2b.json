@@ -1,0 +1,30 @@
+{
+ "still": "P-babie-lato-2b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 18:23:15",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the same camera, the pasture, the herd, the sky, the gossamer threads, the closed laptop lying on the grass, the blanket, the shepherd's stick, both women in the same places and the same overall poses, the painterly texture and the light. Change only three things. First, their hands: this is not a handshake. The standing woman with the black bob reaches down and grips the seated woman's raised hand from above, her palm over the back of the other's hand and wrist, fingers wrapped around the wrist; the seated woman's hand reaches up from below and holds on to her wrist; the standing woman is clearly pulling her up to her feet. Second, the fabrics: the standing woman's wide white linen trousers and the seated woman's white linen dress are made of thick, dense, fully opaque linen, nothing sheer or transparent, no legs showing through the cloth; the white knit sweater stays thick and opaque. Third, the standing woman's expression: calm, quiet and caring, a soft warm look in her eyes, lips closed and relaxed, only the faintest hint of a smile, not coy, not flirtatious, not grinning. She is the woman on the reference sheet in the second image: Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30; the clay-orange streak and the star clip stay visible, nothing else on her orange. Natural anatomy, five fingers on each hand. No text, no logos.",
+ "images": [
+  "frames/P-babie-lato-2.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-babie-lato-2",
+ "usd_est": 0.128,
+ "id": "yapbdnk2xnrmt0d2crgsn5nh9c",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 39.840419881,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 39.8548402,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

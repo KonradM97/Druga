@@ -1,0 +1,29 @@
+{
+ "still": "P-kucie-pret",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-14 15:41:02",
+ "prompt": "Edit the first image. Change only the object being forged on the anvil. Remove the glowing brake disc from the anvil completely and put in its place one plain, straight, solid steel bar: a simple round rod about as thick as a thumb and about 70 centimetres long, lying flat across the top of the anvil, its left end free and pointing to the left, its right end gripped firmly in the jaws of the long tongs held by the bearded man. The bar is glowing yellow-white in the middle and left part and fading to deep red towards the tongs; it is the brightest point of the picture and the sparks burst from it, lighting the faces from below exactly as now. It is just a raw bar of steel: not curved, not flattened, not pointed, no blade, not a scythe, not a sword, not a disc, not a ring. The top surface of the anvil, hidden by the disc before, is now visible: flat dark worn steel lit by the bar. Keep everything else exactly as it is: every person, every face, pose, hand and piece of clothing, the woman in the long white coat at the back left, both raised hammers, the tongs, the rolled paper plan, the forge fire, the water bucket, the hammers on the floor, the stack of finished dark steel brake discs on the floor at the lower right, the open door with the two men, the light, the colours and the camera. No text, no logos.",
+ "images": [
+  "frames/P-kucie-dzis.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-kucie-dzis",
+ "usd_est": 0.128,
+ "id": "7fstjqz751rmw0d2emvb0ywbjr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 31.894394602,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 31.933620677,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

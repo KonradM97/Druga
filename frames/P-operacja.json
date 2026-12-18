@@ -1,0 +1,28 @@
+{
+ "still": "P-operacja",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-16 15:29:48",
+ "prompt": "A cinematic present-day film still, 16:9, realistic photography with the calm, serious mood of a medical drama: a modern operating room during surgery. In the centre, a surgeon of about 50, a man in a blue-green surgical gown, a blue surgical cap, a surgical mask, loupes on his glasses and white surgical gloves, stands at the operating table, focused and calm, seen in three-quarter view; he is the one in charge and does the work. He turns his head slightly toward his assistant and holds out his open gloved right hand, palm up, without looking away from the table for long. On the right, the scrub assistant hands him a scalpel, placing its handle firmly into his open palm, the blade pointing down and away from him, the exact moment of the handover, the scalpel clearly visible between their two hands. The assistant is the woman on the reference sheet in the first image: the same eyes, brows and face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30. She wears a blue-green surgical gown, white surgical gloves and a surgical mask over her nose and mouth, but no surgical cap: her glossy black bob, her heavy straight bangs, the one clay-orange streak and the small clay-orange star clip stay fully visible. Her eyes above the mask are calm and attentive, looking at the surgeon's hand. Nothing on her is orange except the streak and the clip. The patient lies on the table in the lower part of the frame, completely covered by blue surgical drapes; the camera is low and the surgical field is hidden below the edge of the table and the drapes, so no wound, no blood, no organs and no body are visible at all. Behind them, the bright round surgical lamps hang above the table, monitors with soft green lines glow in the dim background, a steel instrument tray stands beside her with neatly laid instruments. Cool clinical light from the lamps falling on their hands and faces, deep blue-green shadows, shallow depth of field. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Exactly two people in the frame: the surgeon and the woman. Only one woman with a black bob appears. No text, no numbers on the monitors, no logos, no brand names anywhere.",
+ "images": [
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "k27fpwva4drmr0d2fx18cf9zn0",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 43.150559163,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 43.193741278,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

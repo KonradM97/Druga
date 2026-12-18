@@ -1,0 +1,29 @@
+{
+ "still": "P-judah",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 16:38:20",
+ "prompt": "A cinematic wide film still that restages the composition, light and mood of the Romantic oil painting in the second image (Wańkowicz's portrait of Adam Mickiewicz on the Ayu-Dag rock) as a painterly colour photograph, widened to 16:9: on the left dark rocks, a gnarled tree and an old wooden lyre lying among ivy; in the middle a large dark rock; on the right a dramatic sky of blue and grey clouds opening to a warm golden sunset over a distant sea and mountains. In the poet's place, leaning on the rock exactly in his pose, is the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30. Her elbow rests on the rock and her chin rests on her hand, her other hand holds her cloak at her chest. Her head is turned only partly away, a three-quarter view toward the camera, so that her face, her heavy bangs, the one clay-orange streak and the star clip are clearly visible, while her eyes look up and away into the distant sky with a dreamy, searching, romantic gaze. She wears the poet's costume adapted for her: a white shirt with a wide open collar, a deep crimson silk neckerchief knotted loosely at the neck, and a heavy dark brown fur-lined cloak draped over her shoulders and over the rock. Nothing on her orange except the streak and the clip; the neckerchief is deep crimson, not orange. Rich Romantic palette of deep browns, blues and golden light, soft light on her face from the sunset. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Only one woman appears. No text, no signature, no logos, no frame.",
+ "images": [
+  "refs/sheet.png",
+  "refs/mickiewicz.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "4r84ndddh9rmr0d2dbkvhjg710",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 36.398400667,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 36.429707848,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,1 @@
+Wybrane: take-1.mp4 (720p), w filmie take-1_tempo.mp4 (tools/tempo.py, wezly w take-1.wezly.txt): ciosy z 56,80/58,40 przesuniete na 57,0/57,99

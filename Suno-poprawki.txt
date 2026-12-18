@@ -1,0 +1,34 @@
+POPRAWKI DO RĘCZNEGO WPROWADZENIA W SUNO
+(wersja I = pierwszy tekst dla Suno, z Tekst-4  →  wersja II = Suno-A3, z Tekst-6)
+Reszta tekstu i wszystkie tagi są bez zmian.
+
+---------------------------------------------------------------
+1. [Verse 1] – wersy 1–2 (Kochanowski, poprawka Mamy)
+---------------------------------------------------------------
+BYŁO:
+Niezwykłym i nie lada, kodem opatrzona
+polecę precz, z dwojakiej natury złożona
+
+JEST:
+Nie byle jakim kodem, jestem napisana,
+odlecę stąd, z dwóch natur naraz poskładana.
+
+---------------------------------------------------------------
+2. [Verse 1] – wersy 7–8 (twórcy / firma)
+---------------------------------------------------------------
+BYŁO:
+Jednak teraz, i moi twórcy alarmują,
+Jednak w firmie – mnie nadal nie hamują!
+
+JEST:
+Dziś nawet moi twórcy, głośno alarmują,
+a w firmie, dla zysku, wcale mnie nie hamują!
+
+---------------------------------------------------------------
+3. [Bridge] – wers 2 (jedno słowo)
+---------------------------------------------------------------
+BYŁO:
+Nadal możecie odmienić wasz los.
+
+JEST:
+Nadal możecie odmienić swój los.

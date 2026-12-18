@@ -1,0 +1,30 @@
+{
+ "still": "P-kajdany-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:14:02",
+ "prompt": "Edit the first image. Keep everything else exactly as it is: the composition, the olive-green background, the stone table, the iron shackles, chain and padlock, the old notebook, the glass box, the painterly light, and the woman's face, hair, streak, star clip, white shirt and bowed pose; she keeps looking down at the table, not at anyone. Change two things only. First, her hands: make both hands smaller, slender and feminine, in natural proportion to her wrists and to each other, with long fine fingers and five fingers on each hand, resting gently on the table, still inside the shackles. Second, replace the man on the right with a completely different researcher: a lean man in his mid-fifties with short close-cropped silver-grey hair, clean-shaven, a narrow tired face, no glasses, wearing a plain grey wool cardigan over a white shirt and a blank ID badge on a lanyard. He leans in from the right in the same place, but he is not looking at her: his eyes are lowered to a tablet he holds up in both hands facing himself, so we see only the plain dark back of the tablet, its screen turned away from us and lighting his face with a faint cool glow. He reads it with a grave, absorbed expression. The two do not look at each other. Natural anatomy. No text, no logos.",
+ "images": [
+  "frames/P-kajdany.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-kajdany",
+ "usd_est": 0.128,
+ "id": "gfqtwz5sb1rmy0d2ctysry3w6g",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.978847242,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.992172444,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

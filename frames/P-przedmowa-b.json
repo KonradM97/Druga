@@ -1,0 +1,29 @@
+{
+ "still": "P-przedmowa-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:34:27",
+ "prompt": "Edit the first image. Keep the same woman, the same face, framing, pose, gaze into the lens, parted lips, black bob, orange streak, star clip, white top and the empty black space on the left exactly as they are. Change only the light and the skin. Her skin becomes natural and soft with a gentle matte finish: no sweat, no oily shine, only a faint natural sheen on the cheekbone. The lighting becomes more dramatic chiaroscuro: the soft key light comes from the right side of the frame and lights the right half of her face, while the left half of her face, nearer the dark empty space, falls gently into deep shadow, still with a hint of detail in the eye. Slightly darker overall, deep velvety blacks, the dust motes in the light kept. Natural skin texture with freckles. No text, no logos.",
+ "images": [
+  "frames/P-przedmowa.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-przedmowa",
+ "usd_est": 0.128,
+ "id": "znffmmk3p9rmy0d2cv89yee4hw",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 27.119903044,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 27.134377599,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

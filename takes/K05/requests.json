@@ -1,0 +1,26 @@
+[
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-15 16:10:02",
+  "usd_est": 1.2336,
+  "id": "01a27a77-c619-7361-918a-814cab3f73c5",
+  "status": "done",
+  "file": "takes\\K05\\take-1.mp4"
+ },
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-15 16:23:42",
+  "usd_est": 1.2336,
+  "id": "01a27a84-49ff-7f4e-8f8b-6b6418a3931a",
+  "status": "done",
+  "file": "takes\\K05\\take-2.mp4"
+ },
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-15 16:31:16",
+  "usd_est": 1.2336,
+  "id": "01a27a8b-3655-70c5-8ef3-3d10506779e0",
+  "status": "done",
+  "file": "takes\\K05\\take-3.mp4"
+ }
+]

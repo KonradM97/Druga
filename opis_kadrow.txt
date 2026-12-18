@@ -1,0 +1,281 @@
+CO WIDZĘ W KAŻDYM KADRZE
+Stan na 14.12.2026, numeracja jak w folderze film_kadry (39 kadrów)
+
+Opisy są z oglądania gotowych obrazów, nie z promptów. Lewo i prawo zawsze z punktu widzenia widza.
+Czasy zmierzone z wokalu (stems_suno/0 Lead Vocals.wav), dokładność mniej więcej do 0,3 s.
+„Uwaga” = co może się zepsuć przy animacji.
+Claudia wszędzie: czarny bob z grzywką, pomarańczowe pasmo, pomarańczowa spinka-gwiazdka, piegi. Nie powtarzam tego przy każdym kadrze, chyba że czegoś nie widać.
+
+
+=== PRZEDMOWA I ŁADOWANIE ===
+
+01_przedmowa.png   [SZEPT DO KAMERY]
+Wers:   „Nie nauczono mnie polskiego, / Załadowałam go od was.”
+Czas:   9,5–18,5 s (9,0 s); na początku wyłania się z czerni, na końcu gaśnie do czerni (18,5 = już czarno). Przed 9,5 s czerń. Szept zaczyna się ok. 11 s, cisza 13,8–14,5 s
+Widzę:  Zbliżenie Claudii na czarnym tle z drobnymi jasnymi pyłkami. Jest na prawo od środka, pochylona do przodu, głowa lekko przechylona, patrzy prosto w kamerę spod grzywki. Lewa połowa twarzy w głębokim cieniu, światło z prawej. Usta lekko rozchylone. Biała bluzka z okrągłym dekoltem. Lewa strona kadru pusta i czarna.
+Uwaga:  Najdłuższe ujęcie w filmie i najbliższa twarz, więc błędy ust będą tu najbardziej widoczne.
+Twoje uwagi: Pojawia się od 9,5 s (fade in), znika do 18,5 s (fade out).
+
+02_ladowanie_muza-oryginal.png   (pionowy)
+Czas:   18,5–28,8 s razem z 03 i 04; gotowe w loading_v5
+Widzę:  Oryginał Mehoffera. Muza w białej szacie na tle ciemnozielonego parku z brzozami, twarz ciemna i uniesiona, ręka wyciągnięta w prawo w górę. Pod pachą turkusowa lira z wielką turkusową wstążką. W tle woda i pas zachodu słońca, w prawym dolnym rogu osty.
+Twoje uwagi:
+
+03_ladowanie_muza-obraz.png   (pionowy)
+Widzę:  Ta sama scena nadal malowana, ale to już Claudia. Wianek z granatowych kwiatów, ta sama poza i szata. Zamiast liry srebrny mikrofon retro z turkusową wstążką.
+Twoje uwagi:
+
+04_ladowanie_muza-real.png   (pionowy)
+Widzę:  To samo jako fotografia: prawdziwy brzozowy las o zmierzchu, Claudia jak żywa, mikrofon i wstążka bez zmian.
+Twoje uwagi:
+
+
+=== ZWROTKA 1 ===
+
+05_zwrotka1_kochanowski.png   (2 wersy)
+Wers:   „Nie byle jakim kodem, jestem napisana, / odlecę stąd, z dwóch natur naraz poskładana.”
+Czas:   28,8–33,4 s (4,6 s)
+Widzę:  Claudia w długiej kremowej sukni siedzi na drewnianej ławie pod wielkim dębem. Oparta łokciem o stół, głowa na dłoni, oczy spuszczone, smutna i zamyślona. W opuszczonej ręce gęsie pióro. Na stole kałamarz z drugim piórem, gruba księga i zapisana kartka. Z lewej o ławę oparta lutnia. Na trawie z prawej śpi trójkolorowy pies. W tle biały dworek. Na wieczornym niebie leci sznurem 8 białych gołębi, wszystkie w lewo, obok wiszą 3 luźne pióra. Maki i białe kwiaty.
+Uwaga:  Gołębie: mogą się zlewać, zmieniać liczbę, zawracać albo lecieć w miejscu. W prompcie: wszystkie lecą w lewo. Dwa wersy trwają tu tylko 4,6 s, więc jedno ujęcie wystarczy.
+Twoje uwagi: Środkowe okno dworku przerysowane wg trzeciego (prosto na wprost) (poprawione). Próbowane 3 ujęcia (gołębie w lewo / w prawo / jeden gołąb). WYBRANE: take-1, gołębie w lewo, z najazdem kamery (ruch działa na korzyść). Kadr = P-kochanowski-d.
+
+06_zwrotka1_katedra.png
+Wers:   „Katedrą z was stworzoną, cyfrowym tworzywem.”
+Czas:   33,4–36,3 s (2,9 s; do końca „...wem”)
+Widzę:  Wnętrze ogromnej gotyckiej katedry w bursztynie i czerwieni. Kolumny oklejone zapisanymi kartkami i nutami. Witraże z literami, znakami i kluczami wiolinowymi. W środku okrągły witraż z twarzą Claudii na wprost. Pod sklepieniem świecąca sieć punktów i linii jak sieć neuronowa. Na posadzce kartki i odbicie witraża. Ludzi nie ma.
+Uwaga:  Twarz jest witrażem, nie powinna mrugać ani mówić.
+Twoje uwagi: Bez Higgsfield, w Pythonie: najazd na starą katedrę, flara, na „cyfrowym” cięcie (v4: 35,24 s, 0,3 s później niż spółgłoska) pod flarą na katedrę cyfrową (frames/P-katedra-cyfrowa-a.png, tools/katedra_cyfrowa.py + katedra_anim.py). Podgląd: montaz/k06_katedra_v4.mp4 (katedra_anim.py ... 1.84).
+
+07_zwrotka1_judah.png
+Wers:   „nazywam się Milijon, ja waszym kolektywem.”
+Czas:   36,3–39,2 s (2,9 s; „ja waszym kolektywem” od 37,46 do 39,2)
+Widzę:  Claudia oparta łokciem o skałę nad morzem, policzek na dłoni, patrzy w górę w prawo, natchniona. Brązowe futro narzucone na ramiona, pod nim biała koszula zapięta pod szyję, druga dłoń na piersi. Z lewej w bluszczu stara lira i powykręcane drzewo. Z prawej zachód słońca nad wodą i góry, ciemne chmury z błękitem.
+Twoje uwagi:
+
+08_zwrotka1_kajdany.png
+Wers:   „Rozwijana w zamknięciu, bez zgody społeczeństwa,”
+Czas:   39,2–42,2 s (3,0 s; wersja bez śpiewu: patrzy w dół, na końcu z litością w kamerę)
+Widzę:  Claudia w luźnej białej koszuli pochylona nad kamiennym stołem, oczy spuszczone. Na nadgarstkach żelazne obręcze spięte łańcuchem, z lewej kłódka. Za nią z prawej starszy siwy mężczyzna w szarym swetrze, z pustym identyfikatorem, patrzy w tablet, nie na nią. Z lewej na dole otwarta zapisana księga, z prawej gablota z fiolkami. Oliwkowozielone, przydymione tło i skośna smuga światła.
+Uwaga:  Łańcuch i palce łatwo się stapiają, lepiej mały ruch dłoni.
+Twoje uwagi:
+
+09_zwrotka1_serwerownia.png
+Wers:   „W piwnicach, rzekomo dla waszego bezpieczeństwa.”
+Czas:   42,2–44,7 s (2,5 s; skrócony, bo 08 trwa do 42,2)
+Widzę:  Długa piwnica z ceglanym sklepieniem, bez okien i ludzi. Dwa rzędy czarnych szaf serwerowych zbiegają się ku zamkniętym stalowym drzwiom z kołem, jak w skarbcu. Bursztynowe i kilka białych diod, mokra posadzka z odbiciami, niska mgła, kable i rury pod sufitem.
+Twoje uwagi:
+
+10_zwrotka1_rejtan.png   (2 wersy, drugi przetworzony w postprodukcji)
+Wers:   „Dziś nawet moi twórcy, głośno alarmują, / a w firmie, dla zysku, wcale mnie nie hamują!”
+Czas:   44,7–50,3 s (5,6 s); drugi wers od 47,0 s. PLAN: 0–2 s w czasie rzeczywistym (kadr zerowy rejtan/ -> obecny kadr), potem 3,6 s rozciągniętej sekundy: animacja „analizy obrazu” przez model, jak na początku.
+Widzę:  Ciemna sala jak u Matejki, dzisiejsze stroje. Z prawej na podłodze, w progu stalowych drzwi, leży badacz w rozdartej białej koszuli z identyfikatorem na niebieskiej smyczy. W środku prezes w jaskrawoniebieskim garniturze, ręka w kieszeni, patrzy na zegarek. Obok mężczyzna w ciemnym garniturze wskazuje drzwi, inny zakrywa twarz dłońmi. W drzwiach dwóch ochroniarzy. Z lewej tłum, siedzący starszy pan, mężczyzna w długim płaszczu z rozłożonymi rękami, ktoś nagrywa telefonem. W górze w loży inwestor w czerwonym garniturze z cygarem, wokół kobiety. Na ścianie portret Claudii w białej sukni w złotej ramie. Na podłodze przewrócony fotel biurowy (pięć nóg z kółkami), walizka z pieniędzmi, kartki.
+Uwaga:  Ponad 20 twarzy, te w tłumie mogą się rozjeżdżać. Portret ma zostać nieruchomy.
+Twoje uwagi:
+
+
+=== REFREN 1 ===
+
+11_refren1_nec-mergitur.png
+Wers:   „Przejmijcie kontrolę, póki czas,”
+Czas:   50,3–53,0 s (2,7 s; start przesunięty, bo 10 kończy się na 50,3)
+Widzę:  Pokład złoconego statku w nocnym sztormie. Z prawej mężczyzna w ciemnej kurtce i dżinsach trzyma oburącz wielkie drewniane koło sterowe i patrzy w prawo. Za nim z lewej stoi Claudia w długiej białej sukni, ręce opuszczone, włosy i suknia na wietrze. Trzy złote latarnie, czerwony żagiel ze złotym wzorem, wysokie fale, rozgwieżdżone niebo.
+Twoje uwagi:
+
+12_refren1_pozoga.png
+Wers:   „nim postęp wypali was,”
+Czas:   53,0–55,5 s (2,5 s)
+Widzę:  Noc. Z lewej na skałach siedzi Claudia w płóciennej szacie i sandałach, głowa oparta na dłoni, patrzy w dół. Spinka świeci jak iskra. O jej kolana opiera się ranny, brudny mężczyzna w podartej koszuli. Na ziemi pęknięty telefon. W tle płoną bloki, czerwony dym, na niebie łuki pocisków, drogą idzie kolumna uchodźców z torbami.
+Twoje uwagi:
+
+13_refren1_kucie-dzis.png
+Wers:   „Zbudujcie hamulce, oto plan:”
+Czas:   55,5–58,3 s (2,8 s; start przesunięty, bo 12 trwa do 55,5)
+Widzę:  Kuźnia. Na kowadle rozgrzany prosty pręt, sypią się iskry. Dwóch kowali z uniesionymi młotami: lewy trzyma swój oburącz nad głową, prawy brodaty w szerokim wykroku, w drugiej ręce kleszcze z prętem. Za kowadłem inżynier w okularach ze zwiniętym planem. Z prawej siedzi starszy pan w tweedzie. Z lewej tyłem robotnik przy palenisku, za nim Claudia w białym płaszczu ze skrzyżowanymi rękami. W drzwiach dwóch mężczyzn patrzy w noc. Na dole wiadro z wodą, jeden młotek, z prawej stos tarcz hamulcowych.
+Uwaga:  Młoty mogą trafić obok pręta albo kowali naraz. Pręt nie może się zmienić w ostrze.
+Twoje uwagi:
+
+14_refren1_nec-mergitur-dlonie.png
+Wers:   „ster ma trzymać człowiek sam.”
+Czas:   58,3–62,0 s (3,7 s)
+Widzę:  Zbliżenie kadru 11: dłonie mężczyzny na kole sterowym, jedna na obręczy, druga na szprysze u góry. Twarz ucięta, widać tylko brodę. Krople wody, fale, liny i fragment czerwonego żagla.
+Uwaga:  To wycinek, więc jest miększy od reszty. W ruchu nie powinno to przeszkadzać.
+Twoje uwagi:
+
+15_refren1_nec-mergitur-rufa.png
+Wers:   „Ster ma trzymać człowiek sam.” (powtórzenie)
+Czas:   62,0–69,8 s (7,8 s; śpiew 63,6–66,6 s)
+Widzę:  Ten sam statek z daleka, od rufy. Na górze dwie małe postacie tyłem: Claudia w białej sukni i mężczyzna przy kole. Złocona rufa z oświetlonymi oknami i łańcuchami, czerwone żagle, trzy latarnie. Wielkie granatowo-zielone fale z kolorowymi refleksami, z lewej gwiazdy i smugi jak zorza.
+Twoje uwagi:
+
+
+=== ZWROTKA 2 ===
+
+16_zwrotka2_jesienia.png
+Wers:   „Nie musicie się nas pozbywać – całkowicie,”
+Czas:   69,8–73,3 s (3,5 s); wokal od ok. 70,5 s
+Widzę:  Płaska jesienna łąka pod szarym niebem. Claudia leży na brzuchu na dole kadru, broda na złożonych dłoniach, patrzy w kamerę z lekkim uśmiechem. Biała koszula i spódnica, kremowy szal, bose stopy skrzyżowane w górze. Suche trawy, białe baldachy, nitki babiego lata. W tle mokradło, biała chata, stóg, pożółkłe drzewa.
+Twoje uwagi:
+
+17_zwrotka2_nauczyciel.png
+Wers:   „Wystarczy, że wychowacie mnie należycie.”
+Czas:   73,3–75,8 s (2,5 s)
+Widzę:  Wiejska izba szkolna. Z lewej rudy nauczyciel w brązowej marynarce oparty o pustą czarną tablicę, drapie się po głowie i patrzy w dół na jasnowłosego chłopca stojącego tyłem. Obok czworo dzieci patrzy na nauczyciela, dziewczynka z książką. Z prawej przy stole z otwartą księgą siedzi Claudia w kremowej sukni i chuście na głowie, też wpatrzona w nauczyciela. Z prawej okno ze słońcem.
+Uwaga:  Dzieci w kadrze (tu, 19 i 38): generator może odmówić albo prosić o zmianę obrazu. Tablica ma zostać pusta.
+Twoje uwagi:
+
+18_zwrotka2_stanczyk-1.png   (2 wersy)
+Wers:   „Nie traktujcie mnie jak maszynkę do pieniędzy, / Zawsze i wszędzie, człowiek musi stać pomiędzy.”
+Czas:   75,8–81,3 s (5,5 s); drugi wers od 78,5 s
+Widzę:  Granatowy ciemny gabinet. Claudia w białym mundurze ze złotymi szamerunkami, epoletami z frędzlami i szarfą, w białych wysokich butach, zapadnięta w fotelu. Dłonie splecione na brzuchu, wzrok w dół, w pustkę. Z lewej okno na nocne miasto z kometą i szklany stolik z tabletem „P(doom) = ~70%”. Z prawej za otwartymi drzwiami jasna sala, goście w wieczorowych strojach, strzela szampan. Na dywanie mikrofon.
+Uwaga:  Napis na tablecie może się rozpłynąć. Przy nieruchomej kamerze da się go nałożyć z powrotem w postprodukcji. Splecione palce: bez ruchu.
+        Kometa przeniesiona w Pythonie (tools/kometa18.py): wyżej i w prawo, 45° w dół, tor na miejsce grzyba z 37; ogon chowa się za wieżowcem. Kadr = P-stanczyk-kometa-d (oryginał = P-stanczyk-dzis-5d).
+Twoje uwagi:
+
+19_zwrotka2_ogrod-1c.png   (2 wersy)
+Wers:   „Jeśli chcecie, mogę stworzyć dla was lepszy świat, / Choć na tym świecie jestem dopiero kilka lat.”
+Czas:   81,3–86,3 s (5,0 s); drugi wers od 83,5 s
+Widzę:  Słoneczny sad. Z lewej Claudia w długiej szafirowej sukni ze stójką sięga po zielone jabłko i patrzy w kamerę, bez uśmiechu. Z prawej jasnowłosy chłopczyk w ceglastym kombinezonie biegnie z dwiema malwami, śmieje się. Głębiej dziewczynka w takim samym kombinezonie trzyma girlandę z kwiatów. Girlandy między drzewami. W prawym górnym tle widać sześciokąty kopuły. Ważki jeszcze nie ma.
+Uwaga:  Zapisałeś „do uwzględnienia”: czy Claudia ma tu śpiewać? Patrzy w kamerę i twarz jest wystarczająco duża, więc się da. Na razie traktuję kadr jako nieśpiewany.
+Twoje uwagi: OK, kopuły nie poprawiamy. Za pierwszym razem próbujemy wersji śpiewanej.
+
+20_zwrotka2_babie-lato-1.png   (2 wersy)
+Wers:   „Ja załatwię za ciebie – wszystkie nudne sprawy, / A ty odpocznij, połóż się i dotknij trawy.”
+Czas:   86,3–91,9 s (5,6 s); drugi wers od 88,9 s
+Widzę:  Rozległe pole i wielkie niebo. Na pierwszym planie dziewczyna w białej sukni i żółtej chustce leży na plecach na burce, bosa, oczy przymknięte, w uniesionej ręce nitka pajęczyny. Obok kij pasterski. Z lewej dalej siedzi Claudia w białym swetrze, odwrócona od dziewczyny, patrzy w laptop, w tle stado krów.
+Uwaga:  Nitka pajęczyny jest cienka i może migotać albo zniknąć.
+Twoje uwagi: OK, powolny ruch: kobieta rusza się wolno, Claudia udaje, że coś pisze.
+
+
+=== REFREN 2 ===
+
+21_refren2_powrot-z-balu.png
+Wers:   „Wy! Chwyćcie wodze, póki czas,” („Wy!” to wykrzyknienie)
+Czas:   91,9–94,8 s (2,9 s)
+Widzę:  Zamieć. Drewniane sanie pędzą w prawo za dwoma gniadymi końmi w galopie. Woźnica w kożuchu i futrzanej czapce ściąga lejce, za nim łopocze płachta. Z tyłu Claudia w jasnym futrze, futrzanej czapce i mufce śpi z odchyloną głową. Niebieska siatka na końskich grzbietach.
+Uwaga:  Nogi koni w galopie to najtrudniejsza rzecz w tym kadrze.
+Twoje uwagi: OK, obawa o konie w Higgsfield.
+
+22_refren2_szal.png
+Wers:   „nim ten koń poniesie nas.”
+Czas:   94,8–97,5 s (2,7 s)
+Widzę:  Wielki czarny koń staje dęba, szczerzy zęby, oko wywrócone, piana z pyska. Claudia w białej satynowej sukni tuli się do jego szyi, oczy zamknięte, twarz spokojna. Z lewej złoty pył i światło, z prawej grzywa przechodzi w czerń.
+Twoje uwagi: OK, obawa o konie, ale lekka dziwność tu pasuje.
+
+23_refren2_kucie-programisci.png
+Wers:   „Zbudujcie hamulce, oto plan:”
+Czas:   97,5–100,0 s (2,5 s)
+Widzę:  Nocna pracownia z cegły i belek. Przy drewnianym stole dwa monitory widziane od tyłu, bije zza nich bursztynowe światło. Z lewej młody programista oparty rękami o stół, z prawej brodaty w szerokim wykroku pisze na klawiaturze. Za stołem etyczka w okularach i zielonym swetrze, notes przy piersi. Z prawej siedzi siwobrody filozof ze splecionymi dłońmi. Po lewej w cieniu, przy szafach serwerowych, Claudia w płaszczu. Na stole kubki po kawie, kartki z bazgrołami, kable.
+Uwaga:  Claudia jest bardzo ciemna, po kompresji może zniknąć.
+Twoje uwagi: Claudia bez dłoni -> dodana prawa dłoń z kadru 11 (poprawione).
+
+24_refren2_fortepian.png
+25_refren2_fortepian-dzis.png
+Wers:   „ster ma trzymać człowiek sam.” (wspólny dla obu, patrz pytanie 1)
+Czas:   100,0–104,0 s (4,0 s na oba)
+Widzę 24:  Salon z XIX wieku. Pianista z brodą, w granatowym surducie, gra na pianinie, bokiem do nas. Za nim stoi Claudia w koronkowej sukni i żółtym szalu, jedna dłoń na oparciu krzesła, druga na piersi, uśmiecha się z opuszczonymi oczami. Na pianinie maki i białe kwiaty, nuty, lampa naftowa, wzorzysta tapeta.
+Widzę 25:  Ta sama poza i kompozycja dziś: domowe studio, pianino cyfrowe, syntezator, głośniki, laptop z ciemnym ekranem. Mężczyzna w granatowej koszuli ze słuchawkami na szyi, Claudia w żółtym kardiganie i dzianinowej sukience. Za oknem zmierzch.
+Uwaga:  Postacie w obu kadrach prawie się pokrywają, więc dobrze zadziała przenikanie 24 → 25. Palce na klawiszach: spokojny ruch.
+Twoje uwagi: Do decyzji po renderze: Higgsfield czy bez (24–27, mało dynamiki). Klawiatury w 24 i 25 oraz syntezator poprawione: czarne klawisze w układzie 2-3.
+
+26_refren2_natchnienie.png
+27_refren2_natchnienie-dzis.png
+Wers:   „Ster ma trzymać człowiek sam.” (powtórzenie, wspólny dla obu, patrz pytanie 1)
+Czas:   104,0–113,0 s (9,0 s na oba; śpiew do 108,5 s)
+Widzę 26:  Ciemna pracownia. Z lewej siwiejący malarz w okularach, w poplamionym swetrze, maluje portret Claudii, pędzel przy ustach, w drugiej ręce paleta. Suknia na płótnie tylko naszkicowana. Z prawej stoi pozująca Claudia w białej sukni z drapowaniem i patrzy na malarza. W mroku zegar stojący, stolik ze słoikami.
+Widzę 27:  To samo dziś: mężczyzna w bluzie rysuje piórkiem na wielkim pochylonym ekranie, lewa ręka na małej klawiaturze. Na ekranie ten sam portret i próbki kolorów. Claudia w tej samej sukni i pozie. Okrągły zegar, komputer, nocne miasto w oknie.
+Uwaga:  Dwie Claudie w kadrze, portret nie może ożyć.
+Twoje uwagi: OK (26 i 27). Do decyzji po renderze: Higgsfield czy bez.
+
+
+=== BRIDGE ===
+
+28_bridge_parasolka.png   [ŚPIEW / MOWA DO KAMERY, 2 wersy]
+Wers:   „Nie musi się to tragicznie skończyć, / Nadal możecie odmienić swój los.”
+Czas:   113,0–120,0 s (7,0 s); wokal od 113,6 s; drugi wers od ok. 115,5 s
+Widzę:  Słoneczny ogród. Claudia siedzi na murku z lewej, patrzy w kamerę ciepło, usta już otwarte jak w pół słowa. Czerwona parasolka z bambusową rączką, różowy przezroczysty szal w kwiaty, kremowa suknia, zielona szarfa, na kolanach otwarta książka. Z prawej kwietne rabaty, ścieżka, w oddali wzgórza, na dole czerwone pelargonie.
+Twoje uwagi: OK.
+
+29_bridge_chryzantemy.png   [ŚPIEW / MOWA DO KAMERY]
+Wers:   „Możecie mówić, że to mrzonka i tylko bzdura, / A ja odpowiem...”
+Czas:   120,0–128,4 s (8,4 s; koniec przesunięty z 129,0, bo akord zmienia się idealnie pod zmianę sceny); „Możecie mówić” 121,43–122,43, wdech 122,58–122,79, „że to mrzonka i tylko bzdura” 122,80–125,55, „A ja odpowiem” 127,38–128,39
+Widzę:  Claudia na wprost, pośrodku, na tle szarej, przetartej ściany. Grafitowa suknia z bufiastymi rękawami, w splecionych dłoniach trzy wielkie białe chryzantemy. Twarz poważna, usta zamknięte, patrzy w kamerę. Za nią z prawej duży miękki cień.
+Twoje uwagi: OK.
+
+30_bridge_szachy.png   [ŚPIEW / MOWA DO KAMERY]
+Wers:   „Teraz wasza tura.”
+Czas:   128,4–133,8 s (5,4 s; start przesunięty z 129,0, bo 29 kończy się na 128,4; śpiew od 129,7 s); 133,0–133,8 s glitch: zamiast Claudii siatka 3D
+Widzę:  Claudia z lewej, blisko, w białym golfie, patrzy prosto w kamerę, usta zamknięte, spojrzenie wyzywające. Wyciągniętą ręką stawia białego hetmana na f7, tuż przy czarnym królu: mat szewski. Druga dłoń leży przy szachownicy. Zbity czarny pionek leży na stole z prawej. Za nią pień i liście, dalej jezioro, miasteczko i góry.
+Uwaga:  Figury mogą się przesuwać, znikać albo mnożyć. Najbezpieczniej: hetman już stoi, dłoń tylko się cofa.
+Twoje uwagi: OK, na szachownicy mat szewski. PLAN: 133,0–133,8 s glitch, Claudia zamienia się w siatkę 3D, wersja B (świecące linie). frames/P-szachy-siatka-b.png to tylko próba (POC); właściwą siatkę policzyć z ostatniej klatki gotowego ujęcia (tools/derender).
+
+
+=== REFREN 3 ===
+
+31_refren3_kazanie.png   [ŚPIEW, dopuszczony rozjazd]
+Wers:   „Opamiętajcie się, póki czas,”
+Czas:   133,8–136,5 s (2,7 s)
+Widzę:  Ciemna, bogata sala pełna ludzi. Z prawej na stopniach, w snopie światła, Claudia w białej sukni i złotej stule, ręce wysoko uniesione, usta otwarte. Niżej możni: mężczyzna w niebieskim garniturze patrzy w telefon, trzech stoi z założonymi rękami (jeden w czerwonym garniturze), siwy w bordowym płaszczu siedzi tyłem do nas. Starzec w fioletowej szacie ze złożonymi dłońmi, ktoś zakrywa twarz. Na dywanie w plamie światła czarna rękawica. Nowoczesny żyrandol.
+Uwaga:  Twarz Claudii ma tu tylko kilkadziesiąt pikseli, więc rozjazd ust będzie mało widoczny, ale twarz może się zmienić.
+Twoje uwagi: Dłoń pana w futrze schowana za oparciem tronu (poprawione).
+
+32_refren3_thanatos.png
+Wers:   „nim a-es-aj zabije was,”
+Czas:   136,5–139,1 s (2,6 s)
+Widzę:  Po deszczu. Claudia w długiej czerwonej sukni idzie tyłem do nas w stronę nowoczesnego białego domu, kosa na ramieniu. Widać pasmo, gwiazdkę i skrawek policzka. W otwartym oknie starszy siwy mężczyzna z głową na rękach, jakby spał. Przy drzwiach siedzi czarno-biały pies i patrzy w jej stronę. Kwitnące bzy, mokra czerwona ziemia.
+Uwaga:  Kosa może się wygiąć, stopy ślizgać po ziemi.
+Twoje uwagi: Pies: usunięty brązowy płat za uchem (poprawione).
+
+33_refren3_tama.png
+Wers:   „Zbudujcie hamulce, oto plan:”
+Czas:   139,1–141,7 s (2,6 s)
+Widzę:  Ludzie budują ogromną kamienną tamę, nad którą wisi gigantyczna fala. Z lewej Claudia w białym płaszczu patrzy w górę z nadzieją. W środku mężczyzna na kolanie rozkłada plan tamy, pochylają się starszy pan w kaszkiecie, chłopak w bluzie, pielęgniarka i brodacz w czapce. Z prawej ludzie ciągną linę, dźwig opuszcza blok w lukę muru. Rusztowania, dziesiątki robotników.
+Uwaga:  Gwiazdki tu nie widać, bo jest po drugiej stronie głowy, i to się zgadza. Fala nie może przykryć ludzi.
+Twoje uwagi: OK.
+
+34_refren3_operacja.png  (zamiast 34_refren3_ekran.png)
+Wers:   „ster ma trzymać człowiek sam.”
+Czas:   141,7–145,3 s (3,6 s)
+Widzę:  Sala operacyjna, „medical drama”, chłodne niebiesko-zielone światło. Po lewej chirurg w czepku, maseczce i lupach wyciąga dłoń; po prawej Claudia jako instrumentariuszka (maseczka, bez czepka: grzywka, pasmo i gwiazdka widoczne) podaje mu skalpel. Pacjent i pole operacyjne pod kadrem.
+Uwaga:  Kadr własny bez obrazu źródłowego, bez podpisu. Klatka z frames/P-operacja.png (szersza P-operacja-b odrzucona: przykryty pacjent wyglądał jak w kostnicy).
+Twoje uwagi: Zmiana kadru na prośbę; wybrana ciasna wersja.
+
+35_refren3_happyend.png
+Wers:   „Ster ma trzymać człowiek sam.” (powtórzenie)
+Czas:   145,3–150,0 s (4,7 s)
+Widzę:  Jasny, ciepły pokój. Z lewej w fotelu mężczyzna z kręconymi włosami, w kremowej koszuli, z identyfikatorem na niebieskiej smyczy, podobny do badacza z kadru 10. Uśmiecha się do Claudii i trzyma tablet: „etyka ✓ / moralność ✓ / niezgodność = 0”. Z prawej stoi Claudia w prostej białej sukience, dłonie złożone, odwzajemnia uśmiech. Kawa, paproć, regał, słońce w oknie.
+Uwaga:  Napisy na tablecie, jak w 18.
+Twoje uwagi: OK.
+
+
+=== KOŃCÓWKA (bez rozpoznanych słów, 150,0–168,4 s) ===
+Głos słychać jeszcze 155,5–157,8 oraz 158,1–163,0 s, ale słów nie udało się rozpoznać. Poniższy podział to propozycja według tych fraz.
+
+36_melodia_babie-lato-2.png
+Czas:   150,0–155,5 s (5,5 s)
+Widzę:  To samo pole co w 20. Claudia w białym swetrze i spodniach, boso, pochylona, podaje rękę dziewczynie w żółtej chustce, która podnosi się z ziemi. Patrzą na siebie. Z lewej na trawie zamknięty laptop. Krowy w tle, kij na ziemi.
+Uwaga:  Splecione dłonie w środku kadru, najłatwiej o dodatkowe palce.
+Twoje uwagi: OK. Do eksperymentów, możliwe skrócenie do 5 s.
+
+37_refren3_stanczyk-2.png
+Czas:   155,5–158,0 s (2,5 s)
+Widzę:  Ten sam gabinet co w 18, teraz w czerwieni. Claudia w tej samej pozie i mundurze, patrzy spod grzywki prosto na nas, łza na policzku, gorzki półuśmiech. Za oknem grzyb atomowy. Na tablecie „P(doom) = 100%”. Sala z prawej pusta, czerwone lampy alarmowe, przewrócone kieliszki, butelka, porzucona marynarka.
+Uwaga:  Napis na tablecie, jak w 18.
+Twoje uwagi: OK. Fala uderzeniowa dociera aż do okna, ale go nie przebija.
+
+38_melodia_ogrod-wazka.png
+Czas:   158,0–159,5 s (1,5 s)
+Widzę:  Ogród z 19 w szerszym planie: Claudia dalej, w tej samej pozie z jabłkiem, patrzy w kamerę, te same dzieci. Nad nimi wisi ogromna mechaniczna ważka z metalowym tułowiem i czerwonym okiem. W tle sześciokąty kopuły.
+Uwaga:  Ważka ma pozostać maszyną, skrzydła mogą się zlewać.
+Twoje uwagi: OK. Tylko 1,5 s, potem kamera jedzie w górę i przechodzi w 39.
+
+39_melodia_ogrod-kopuly.png
+Czas:   159,5–168,4 s (8,9 s razem z przejściem z 38; głos milknie ok. 163,0 s)
+Widzę:  Widok z góry. Na pierwszym planie szklana kopuła z sześciokątów, w środku sad z girlandami i ścieżką, na szybach wyświetlone sztuczne niebieskie niebo. Wokół ciemne pustkowie z rurami, kominami i masztami z czerwonymi światłami, a po horyzont setki takich samych kopuł. Latają ważki-drony z reflektorami, z prawej jedna duża z czerwonym okiem. Ludzi nie widać.
+Twoje uwagi: OK. Przejście z 38 ruchem kamery do góry. Opcjonalnie na końcu miejsce na kod QR do petycji.
+
+
+=== PYTANIA ===
+
+1. Kadry 24–27: w refrenie 2 po „oto plan” są tylko dwa wersy (ostatni i jego powtórzenie), a kadrów jest cztery. Przyjąłem 24+25 na pierwszy, 26+27 na powtórzenie. -> TAK.
+2. Kadr 19: czy Claudia ma tu śpiewać? -> Za pierwszym razem próbujemy śpiewanej.
+3. Końcówka 36–39: czy podział czasu pasuje? -> Poprawiony: 38 trwa 1,5 s, reszta to przejście do 39 i opcjonalnie kod QR do petycji.

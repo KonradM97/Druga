@@ -1,0 +1,18 @@
+[
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-15 23:41:49",
+  "usd_est": 0.8224,
+  "id": "01a27c15-6311-7726-bab8-c43a4078169e",
+  "status": "done",
+  "file": "takes\\K10\\take-1.mp4"
+ },
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-15 23:46:04",
+  "usd_est": 1.8488,
+  "id": "01a27c19-47f9-72e0-82a1-e634fafedae8",
+  "status": "done",
+  "file": "takes\\K10\\take-2.mp4"
+ }
+]

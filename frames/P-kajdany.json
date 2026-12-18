@@ -1,0 +1,29 @@
+{
+ "still": "P-kajdany",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:07:34",
+ "prompt": "A cinematic film still that restages the composition, light and mood of the oil painting in the second image, an 1899 symbolist painting by Malczewski of a brooding man in iron shackles at a table with a figure peering over his shoulder, as a photograph, widened to 16:9 with more of the same soft olive-green background at both sides. In the place of the shackled man sits the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob smooth, the one clay-orange streak and the star clip visible, nothing else on her orange. She wears a loose, plain white shirt with wide soft sleeves, like the painter's smock in the painting. She leans forward over a pale stone-grey table exactly in his pose, her forearms on the table, her head bowed, her brows drawn together, staring down at the table top, heavy with thought, grave and dignified. On each wrist a heavy old iron shackle, the two shackles chained and fastened to the table with a big iron padlock, as in the painting; her fingers rest on the table. In the place of the figure peering over the man's shoulder on the right, a researcher of about 35 leans in from the right, half in shadow: short dark curly hair, stubble, a rumpled white shirt with a blank ID badge on a lanyard; he holds up a tablet whose screen glows softly, its display showing only blurred graphs and lines with nothing readable, and he looks past it at her with worry and pity. On the lower left, instead of the painter's palette, an old open notebook full of handwriting too small to read lies on the table edge; on the lower right, the glass-topped box of the painting. Soft warm diffuse light, a muted palette of olive green, ivory, grey and skin tones, the gentle sheen of oil-painting light. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Only one woman appears. No text, no signature, no logos, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/malczewski_kajdany.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "5t3h6hp8b9rmw0d2ctvtd27g9m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.284756394,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.298982919,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

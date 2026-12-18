@@ -1,0 +1,30 @@
+{
+ "still": "P-operacja-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-16 15:31:43",
+ "prompt": "Edit the first image, a photograph: the same operating room, the same two people, the same moment, the same light and colours, but the camera has moved further back, so the frame is wider and shows much more of the room. Both people now appear about two thirds of their current size, their whole upper bodies down to below the table edge visible, with clear space around them. Keep the surgeon exactly as he is: his face, cap, glasses with loupes, mask, gown, gloves and his open right hand held out palm up. Keep the woman exactly as she is: her face, eyes and freckles, her black bob with heavy bangs, the one clay-orange streak and the clay-orange star clip, her mask, gown and gloves; her face is the face on the reference sheet in the second image. Change one detail of the handover: she now holds the scalpel by its blade end and places its handle into the surgeon's open palm, the blade pointing back toward her and down, away from him. Around them, the wider view shows more of a modern operating room: the large round surgical lamp fully visible above the table, a second lamp, an anaesthesia machine with tubes and the dark monitors with soft green lines in the background, a steel instrument trolley with neatly laid instruments beside her, tiled walls in cool blue-green, a glass door to a corridor at the back. The patient lies on the table in the foreground, completely covered by blue surgical drapes; the camera stays low enough that the surgical field is hidden behind the drapes and the table edge, so no wound, no blood, no organs and no body are visible at all. Exactly two people in the room. Natural anatomy, five fingers on each hand. No text, no numbers on the monitors, no logos, no brand names anywhere.",
+ "images": [
+  "frames/P-operacja.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-operacja",
+ "usd_est": 0.128,
+ "id": "5yaqjhscc9rmy0d2fx288pfx9g",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 63.501549333,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 63.519784627,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

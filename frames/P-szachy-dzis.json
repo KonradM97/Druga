@@ -1,0 +1,29 @@
+{
+ "still": "P-szachy-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 21:54:41",
+ "prompt": "Edit the first image. Do not touch the chessboard or any chess piece at all: every piece must stay exactly where it is, the same number of pieces, the same squares, the same light and dark pieces, the same board; also keep the woman's right hand holding the light queen exactly as it is. Keep her face, expression, gaze, hair, streak and star clip, her pose and both hands exactly as they are, and keep the background with the tree, the lake, the villa and the mountains. Change only two things. First, her clothes become modern: a simple, elegant, fitted white long-sleeved top with a high neck in soft fine knit, plain, no lace, no pearls, no puffed sleeves, the sleeves ending at her wrists. Second, remove the red patterned carpet: the board now stands directly on a plain, smooth, dark walnut wooden table top, and the single fallen dark pawn lies on the bare wooden table on the right. No text, no logos.",
+ "images": [
+  "frames/P-szachy-b.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-szachy-b",
+ "usd_est": 0.128,
+ "id": "56ndyh2cr1rmr0d2dg4s3wqxqr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 32.274363807,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 32.288238759,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

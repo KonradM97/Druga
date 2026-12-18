@@ -1,0 +1,28 @@
+{
+ "still": "P-katedra",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 20:40:18",
+ "prompt": "A cinematic wide film still inside a vast, impossible organic cathedral at dusk, seen from low in the centre of the nave looking toward the apse. The architecture is in the manner of Antoni Gaudí's Sagrada Família: slender columns rise like tree trunks and branch high above into a forest of stone limbs that hold the vaults. But this cathedral is built of human thought: every column, rib and vault is made of countless layers of pages pressed into stone, like the rings of a tree or strata of rock: handwritten letters, printed book pages, diaries, notes, sheet music and equations, fossilised and fused together, their writing faintly visible on the surfaces up close but never legible. Where the branches meet the vaults they dissolve into fine glowing threads that weave together like the connections of a neural network. The tall windows of the nave are stained glass made not of saints but of a mosaic of letters, glyphs of many alphabets, musical notes and mathematical symbols in amber, rust, deep red and pale gold glass. High in the apse, a great round stained-glass rose window forms the face of the woman on the reference sheet in the first image: Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, her calm face looking down over the nave, built from hundreds of glass shards in which tiny letters are written; her black bob in dark glass, the one streak through her bangs and the eight-pointed star clip in clay-orange glass. The low sun shines through the window, casting her face and the letters in coloured light across the floor. The mood is monumental, silent and melancholic: an immense dim nave in ochre, rust, umber and dusty gold, shafts of light full of drifting dust, a little decay, fallen pages lying on the floor, a scale far beyond human. No people anywhere. Shot on 35mm film, fine grain, deep perspective. No readable text, no logos.",
+ "images": [
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "f63zhvga69rmy0d2ctftkfmcjm",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.871409403,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.887331565,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

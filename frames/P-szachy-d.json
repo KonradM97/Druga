@@ -1,0 +1,31 @@
+{
+ "still": "P-szachy-d",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 20:24:28",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the woman (the woman on the reference sheet in the second image), her face and look, her gown, the tree, the landscape, the carpet, the board, all the light pieces exactly where they are, the dark pawns, the dark knights and rooks, the light and the camera. Fix only three things on the far (dark) side of the board, so that the position matches the diagram in the third image. First: on e8, the middle of the dark back rank, stands one clear dark king, the tallest dark piece, with a small cross on top of its crown. The dark back rank reads from left to right: rook, empty square, bishop, empty square, king, bishop, knight, rook. Second: remove the small light pawn standing among the dark pieces on the back rank near the dark rook on the left; no light piece stands anywhere on the dark side. Third: the dark queen, with its small crown of points, stands one square nearer the camera than the back rank, on e7, directly in front of the dark king, in the gap in the row of dark pawns; her right hand has just set it down there, fingertips still resting on top of it. Each side has exactly one king and one queen. Natural anatomy, five fingers on each hand. No text, no letters or numbers on the board, no logos.",
+ "images": [
+  "frames/P-szachy-c.png",
+  "refs/sheet.png",
+  "refs/obrona_he7.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-szachy-c",
+ "usd_est": 0.128,
+ "id": "tadvwhts4nrmy0d2ct8af7gzbm",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.191473912,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.208408106,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

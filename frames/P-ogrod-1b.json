@@ -1,0 +1,30 @@
+{
+ "still": "P-ogrod-1b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 18:51:36",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the orchard, the apples, the flower garlands, the hollyhocks, the light, the camera, and the woman in the deep blue gown with the black bob reaching for the apple, unchanged; she is the woman on the reference sheet in the second image. Change only the two children. Their clothes become identical institutional jumpsuits, the same uniform on both, like clothing issued in a sterile facility: a fitted one-piece jumpsuit in the same faded brick red as now, made of smooth technical fabric, with a high stand-up collar and a zip up the front, clean contrasting panels of a slightly darker brick red down the sides of the torso and along the outer sleeves, cuffed sleeves, a plain white identification band on one wrist, and plain white soft slip-on shoes; the uniforms look manufactured and identical, so the children seem raised in a facility rather than at home. The girl in the background with the flower garland becomes younger: a girl of about twelve, slim, childlike face, the same pose holding the garland, smiling. The small blond child in front keeps the same pose and the red hollyhocks in each hand. No text or lettering on the uniforms, no logos. Natural anatomy, five fingers on each hand.",
+ "images": [
+  "frames/P-ogrod-1.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-ogrod-1",
+ "usd_est": 0.128,
+ "id": "qvwr3wttwsrmr0d2crxv6p7k00",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.271631821,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.288696393,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

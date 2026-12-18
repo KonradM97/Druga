@@ -1,0 +1,29 @@
+{
+ "still": "P-ogrod-kopuly-szary",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-16 16:27:20",
+ "prompt": "Edit the first image, a painterly picture. Keep the composition, the camera and the painterly realistic style exactly as they are: the large glass dome of hexagonal panels in the foreground with the bright green apple orchard, the flower garlands and the winding path inside it and the blue sky with white clouds projected on its glass; the rows of warmly glowing glass domes with orchards stretching to the horizon; the pipes between them; the big silver mechanical dragonfly with the red eye on the right and the smaller dragonflies in the sky. Change only these things. Remove all chimneys and all smoke and steam completely. Remove the tall dark masts with red lights completely; there are no red lights anywhere except the big dragonfly's eye. The dragonflies have no beams of light: just silver bodies and glass wings. The ground between the domes is bare, dry, cracked grey earth, lifeless, without grass or plants, so that the glowing domes are the only living places in a barren land. The sky is a cold, overcast, pale grey-blue dusk with heavy flat clouds, quiet and still, not stormy. The contrast stays strong: the warm green life inside the glass, and the cold, empty grey world outside. No people, no text, no logos.",
+ "images": [
+  "film_kadry/39_melodia_ogrod-kopuly.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "film_kadry/39_melodia_ogrod-kopuly.png",
+ "usd_est": 0.128,
+ "id": "w3ngrjrphxrmr0d2fxvshsnrpg",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 46.484771749,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 46.499968516,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

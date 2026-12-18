@@ -1,0 +1,29 @@
+{
+ "still": "P-kochanowski",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 10:47:12",
+ "prompt": "A cinematic wide film still that restages the composition, light and mood of the hand-coloured engraving in the second image (Kossak's illustration of the poet Jan Kochanowski) as a soft, painterly colour photograph, widened to 16:9, without the arched frame and without any caption. A quiet garden in front of an old white manor house with small-paned windows, a big old tree arching its leafy branches over the scene; a rustic wooden table with an inkwell, a quill stand, an old leather book and loose sheets of handwritten paper; an old lute leaning against the bench on the left; wild flowers and poppies in the grass in the foreground; a large golden-yellow dog with floppy ears asleep on the grass at the right, curled up, clearly drawn, head resting on its paws. In the poet's place, sitting on the bench at the table in exactly his pose, is the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob, the one clay-orange streak and the star clip. She wears a long, simple, flowing white gown with long sleeves. She rests her head on her left hand, elbow on the table, deep in thought, melancholic and serene, eyes lowered; in her right hand, resting on her knee, she holds a long white goose-feather quill. In the sky above her, instead of the angels in the engraving, a flock of large white swans rises in a long diagonal toward the upper right into a soft luminous evening sky; the last few swans are dissolving into drifting white feathers and faint threads of light. Soft warm late-afternoon light, a muted palette of olive green, ochre, cream and dusty rose like an old hand-coloured print. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Only one woman appears, no other people and no children. No text, no signature, no logos.",
+ "images": [
+  "refs/sheet.png",
+  "refs/kochanowski.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "tn85d3srmnrmw0d2d6k9jyj5rr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 37.978468472,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.01783454,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

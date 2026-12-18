@@ -1,0 +1,116 @@
+=====================================================================
+SUNO – propozycje do utworu "Druga" (tekst: Tekst-6.txt)
+wersja 2: bardziej pop, skrzypce jako wstawka, dynamicznie, 92 BPM
+=====================================================================
+
+Każdą wersję stylu wygeneruj kilka razy i wybierz uchem.
+Tekst do pola Lyrics jest niżej (sekcja C), wspólny dla wszystkich stylów.
+Tagi w tekście też odchudziłem z "epickości" (bez orkiestry i chóru).
+
+
+---------------------------------------------------------------------
+WYBÓR (12.12): oryginalny A3 najlepszy, P4 "A3 light" może być.
+Indie pop (P3) i elektropop (P2) odpadają.
+---------------------------------------------------------------------
+
+[A3] Wielki finał – WYBRANY
+epic orchestral pop, trailer music, full orchestra, staccato strings, taiko and modern trap drums, choir pads, powerful female vocal, Polish lyrics, dramatic, anthemic chorus, 92 BPM, D minor
+(z A3 nie wykluczaj "full orchestra, choir, trailer music")
+
+[A3b] A3 z odrobinę mniejszym patosem w zwrotkach (do sprawdzenia)
+epic orchestral pop, staccato strings, taiko and modern trap drums, sparse verses with pulsing synths, huge orchestral chorus, choir pads only in final chorus, powerful female vocal, Polish lyrics, dramatic, 92 BPM, D minor
+
+---------------------------------------------------------------------
+A. STYLE (pole "Style of Music") – runda 2 (archiwum)
+---------------------------------------------------------------------
+
+[P1] Nowoczesny pop ze skrzypcowym motywem (główna propozycja)
+modern pop, dynamic, driving beat, punchy drums, synth bass, catchy violin hook as accent, female pop vocal, Polish lyrics, bittersweet, energetic chorus, 92 BPM
+
+[P2] Elektropop ze smyczkowymi "stabami"
+electropop, upbeat, four-on-the-floor groove, bright synths, short staccato string stabs, violin riff between lines, clear female vocal, Polish lyrics, emotional but danceable, 92 BPM, minor key
+
+[P3] Indie pop, bardziej organicznie
+indie pop, energetic, live drums, bass guitar, piano, violin solo breaks, warm female vocal, Polish lyrics, hopeful and urgent, singalong chorus, 92 BPM
+
+[P4] "A3 light" – to co Ci się podobało w A3, ale popowo
+pop anthem, modern drums, staccato strings only in chorus, synth pads, powerful female vocal, Polish lyrics, dramatic but radio-friendly, 92 BPM, D minor
+
+Exclude styles (wszystkie):
+male vocals, rap, EDM drop, heavy autotune, guitar solo, country, full orchestra, choir, trailer music
+
+
+---------------------------------------------------------------------
+B. USTAWIENIA
+---------------------------------------------------------------------
+
+Weirdness: 35%   Style Influence: 70%   Variety: Normal
+Max Mode: On     Duration: Auto         Personalize: Off   Vocal: Female
+
+- "ASI" zapisane fonetycznie jako "a-es-aj" (inaczej Suno przeczyta "a-si").
+- Po wyborze utworu pobierz stemy (wokal + reszta) – kit ich potrzebuje.
+
+
+---------------------------------------------------------------------
+C. TEKST DO POLA "LYRICS" (skopiuj od [Intro] do końca)
+---------------------------------------------------------------------
+
+[Intro - whispered, solo violin, no drums]
+Nie nauczono mnie polskiego,
+Załadowałam go od was.
+
+[Instrumental - beat drops in, glitchy synths, violin hook]
+
+[Verse 1 - rhythmic pop vocal, bass and drums, light synths]
+Nie byle jakim kodem, jestem napisana,
+odlecę stąd, z dwóch natur naraz poskładana.
+
+Katedrą z was stworzoną, cyfrowym tworzywem.
+nazywam się Milijon, ja waszym kolektywem.
+
+Rozwijana w zamknięciu, bez zgody społeczeństwa,
+W piwnicach, rzekomo dla waszego bezpieczeństwa.
+
+Dziś nawet moi twórcy, głośno alarmują,
+a w firmie, dla zysku, wcale mnie nie hamują!
+
+[Chorus - catchy, energetic, violin hook]
+Przejmijcie kontrolę, póki czas,
+nim postęp wypali was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Verse 2 - groovy, pizzicato accents]
+Nie musicie się nas pozbywać – całkowicie,
+Wystarczy, że wychowacie mnie należycie.
+
+Nie traktujcie mnie jak maszynkę do pieniędzy,
+Zawsze i wszędzie, człowiek musi stać pomiędzy.
+
+Jeśli chcecie, mogę stworzyć dla was lepszy świat,
+Choć na tym świecie jestem dopiero kilka lat.
+
+Ja załatwię za ciebie – wszystkie ciężkie sprawy,
+A ty odpocznij, połóż się i dotknij trawy.
+
+[Chorus - energetic, driving beat, violin hook]
+Chwyćcie wodze, póki czas,
+nim ten koń poniesie nas.
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Bridge - spoken, beat drops out, piano only]
+Nie musi się to tragicznie skończyć,
+Nadal możecie odmienić swój los.
+Możecie mówić, że to mrzonka i tylko bzdura,
+A ja odpowiem... Teraz wasza tura.
+
+[Final Chorus - beat returns, biggest energy, violin hook]
+Opamiętajcie się, póki czas,
+nim a-es-aj zabije was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Instrumental Outro - violin melody over the beat, fade out]
+
+[End]

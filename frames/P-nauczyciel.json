@@ -1,0 +1,29 @@
+{
+ "still": "P-nauczyciel",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 09:47:02",
+ "prompt": "A cinematic wide film still, horizontal 16:9, that faithfully restages the composition, poses, light and warm earthy colours of the oil painting in the second image (Grottger's Village School, 1860s) as a painterly colour photograph, widened at the sides. The flat grey area in the middle of the painting is simply a bare whitewashed plaster wall of the schoolroom: nothing hangs on it. A modest nineteenth-century village schoolroom in soft daylight from a window on the right. On the left, the young village teacher, an ordinary invented man of about 30 with tousled auburn hair and a short beard, leans his elbow on the top of a large dark slate blackboard standing on the floor, his hand in his hair, his other hand on his hip, exactly as in the painting, looking down at his pupils, thoughtful, kind and responsible, searching for the right answer. He is a lay schoolteacher in ordinary civilian clothes: an open brown tweed jacket, a waistcoat, a soft open-collared cream shirt and a loosely tied dark green neckerchief, no clerical collar and no cassock. The blackboard is empty. In front of him, as in the painting, stand five village schoolchildren of about 8 to 12, fully dressed in simple linen shirts, wool jackets and long skirts: in the foreground a blond child seen from behind in a white shirt, then a blond child holding a book to the chest, a tall child with long dark brown hair in a dark red-brown coat, and two brown-haired boys, all looking up at the teacher, attentive and trusting. On the far right, in place of the last child at the wooden desk, sits the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, unmistakably a grown woman of about 30 with adult features and full adult proportions, larger than the children. She sits on a low bench behind the wooden desk and leans forward with both forearms resting on the desk top, so that her head is level with the heads of the standing children, and she looks up at the teacher like the others, listening with calm, open, serious attention. She wears a plain cream-white woollen dress with long sleeves and a high neckline, and a large soft ivory wool headscarf laid loosely over her hair and shoulders, pushed back far enough that her straight black bangs with the one clay-orange streak and the small flat clay-orange star clip with eight points are clearly visible. There is a clear gap between her and the nearest child. An open book lies on the desk. The light from the window falls on her ivory scarf, on the children's faces and on the teacher's face. Palette of warm grey, umber, ochre, dark slate and cream. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Exactly seven people: the teacher, five children and the one grown woman. No other woman, nobody else with a black bob. Nothing orange except her streak and clip. No pictures on the walls, no religious images, no crosses, no text, no letters, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/szkolka_bez_obrazu.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "1s85d8434xrmt0d2dtarvz3bc8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 66.618647286,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 66.634406425,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

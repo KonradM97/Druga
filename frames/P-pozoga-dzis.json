@@ -1,0 +1,29 @@
+{
+ "still": "P-pozoga-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 21:46:06",
+ "prompt": "Edit the first image into a present-day version. Keep exactly as they are: the woman sitting on the rock, her face, pose, head resting on her hand, her black bob, streak and glowing star clip, her pale ivory draped gown and sandals; the rocky hillside at night; the composition, the camera, the dark blue night and the red and amber firelight. Change three things only. First, the young man lying against her knees, same face, hair and pose, now wears modern clothes: a torn, dirty white button-down shirt with rolled sleeves, dark jeans and modern boots instead of the old cloak. Second, the rolled paper scroll lying on the rocks in the foreground becomes a modern smartphone with a cracked screen, lying face up, its screen dark. Third, the burning town in the valley becomes a slightly more modern small town: concrete apartment blocks, modern houses with flat roofs, a few street lamps and power line poles, all on fire, thick smoke rising, the line of people fleeing along the road now in modern clothes carrying bags and backpacks. No text, no logos.",
+ "images": [
+  "frames/P-pozoga-b.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-pozoga-b",
+ "usd_est": 0.128,
+ "id": "bf1d7d3f11rmw0d2dg0scmcvyr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 44.627277311,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 44.664899432,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

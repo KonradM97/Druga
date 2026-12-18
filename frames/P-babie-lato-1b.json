@@ -1,0 +1,30 @@
+{
+ "still": "P-babie-lato-1b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 18:15:45",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the lying woman in the white linen dress and yellow headscarf with her raised arm and the gossamer thread, the blanket, the shepherd's stick, the pasture, the herd on the horizon, the sky, the light, the painterly texture and the camera. Change only one thing: the seated woman with the black bob and the laptop on the left now sits closer to the camera, so that she appears about one and a half times larger in the frame, still on the left side of the picture behind the lying woman, still in the same pose: sitting cross-legged on the grass in her white knit sweater and wide white linen trousers, the open plain silver laptop on her lap, typing, seen in profile from slightly behind, looking away to the left across the pasture toward the herd, never toward the lying woman. Her face is the face on the reference sheet in the second image: Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30; the clay-orange streak in her bangs and the star clip stay clearly visible, nothing else on her orange. Her face reads clearly. No text, no logos.",
+ "images": [
+  "frames/P-babie-lato-1.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-babie-lato-1",
+ "usd_est": 0.128,
+ "id": "xwmaqrc795rmt0d2crd9p1g98m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 30.499230335,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 30.515565176,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

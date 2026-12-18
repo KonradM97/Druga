@@ -1,0 +1,30 @@
+{
+ "still": "P-kochanowski-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 15:48:08",
+ "prompt": "Edit the first image to make it more faithful to the engraving in the second image. Keep exactly as they are: the woman in the white gown, her face, pose, hair, streak, star clip and the white quill in her hand, the bench, the table with the inkwell, book and papers, the lute, the white manor house, the poppies and wild flowers, the soft warm light and the painterly hand-coloured-print palette. Change three things only. First, the tree: make it a big, full old tree like in the engraving, whose dense leafy crown and many branches arch over the whole scene, curving from the trunk on the left across the whole top of the picture and down the right side, framing the scene like a green arch of leaves, with an open patch of luminous sky in the upper middle; not a single bare branch. Second, the birds: replace the swans with a flock of small white doves, flying in a loose diagonal stream through the open sky toward the upper left, like the procession of figures in the engraving, a few white feathers drifting down. Third, the dog: replace the golden retriever with a beagle, a tricolour beagle with a white muzzle, white paws, tan head and long floppy brown ears and a black-and-tan back, asleep on the grass in the same place, curled up with its head on its paws, clearly drawn. No other people, no text, no logos.",
+ "images": [
+  "frames/P-kochanowski.png",
+  "refs/kochanowski.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-kochanowski",
+ "usd_est": 0.128,
+ "id": "99ynak5t6hrmt0d2dawsmq1n10",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 40.527934978,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 40.566664532,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

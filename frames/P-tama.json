@@ -1,0 +1,29 @@
+{
+ "still": "P-tama",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 09:21:58",
+ "prompt": "A cinematic wide film still in full colour that takes the low viewpoint, the crowded upward-rising composition, the timber scaffolding and the energy of the monochrome woodcut in the second image (Andriolli's Building of Gediminas' Castle, 1882) and restages it in the present day as a dark, painterly colour photograph, recomposed for a horizontal 16:9 frame, without the paper margins. Instead of a castle, ordinary people are together building a great dam. Seen from below, the massive pale wall of stone and concrete rises across the whole middle of the frame, where the castle walls stand in the woodcut, almost finished, with one last open notch in its top edge; tall timber posts and scaffolding lashed with rope stand in front of it. Behind and above the wall, held back by it, towers an enormous dark wave of black-blue water, higher than the dam, with pale foam along its crest, only a little spray coming over the notch. On both sides, as in the woodcut, wooden cranes lift large stone blocks on ropes toward the notch; on the right a team of about eight people leans back with all their weight, hauling together on one long thick rope that runs up over a pulley to the hanging block. On top of the wall small figures of builders reach out to guide the block. In the foreground, large and sharp, slightly right of centre, exactly like the kneeling master builder in the woodcut, a present-day engineer, an ordinary invented man of about 45 in a rain jacket and jeans, kneels on one knee on a stone and unrolls a big paper plan toward the people in front of him; the plan shows a simple clear line drawing of the same curved dam wall, without any letters or numbers. Around him, leaning in over the plan, stand present-day people of different ages and trades, all free volunteers, determined and hopeful: an old man in a flat cap, a young man in a hoodie, a nurse of about 50 with short blonde hair in a blue uniform and a jacket, a farmer, a grey-haired woman in a red headscarf. In the left foreground, a step apart from the group, stands the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, the streak and the star clip visible, in a simple long white wool coat blown by the wind. She touches neither the plan nor the rope; her arms hang relaxed at her sides, and she looks up at the people on the dam with a gentle, hopeful expression. No nobles, no priests, no soldiers, no weapons, no fire. Stormy dusk light: cold blue-grey from the wave and the clouds, a warm low break of gold light in the sky on the left falling on the people, the plan and the fresh stone. Palette of slate blue, black-green water, pale stone, raw timber and warm gold. Shot on 35mm film, fine grain, spray in the air. Natural anatomy, five fingers on each hand. Nobody else looks like the woman in white: only she has a black bob, and only she wears white. Nothing orange except her streak and clip. No text, no letters, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/Andriolli_Budowa_zamku_Giedymina_1882.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "evr9wnmghhrmt0d2dszbk0zak8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 41.009019701,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 41.023496885,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

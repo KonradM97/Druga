@@ -1,0 +1,30 @@
+{
+ "still": "P-kazanie",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:41:05",
+ "prompt": "A cinematic wide film still that restages, in the present day, the composition, staging and mood of the painting in the second image (Matejko's Sermon of Piotr Skarga), the way a modern remake would. The setting is a vast, dim, solemn modern hall that keeps the grandeur of the cathedral in the painting: dark stone and wood, tall columns, a big contemporary chandelier of hanging light rods in the centre top, deep red and purple velvet drapes and tablecloths, an ornate red carpet on the floor, with cold white LED light. On the right, exactly where the preacher stands, the woman on the reference sheet in the first image stands raised on a few stone steps above everyone: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob, the one clay-orange streak and the star clip; she wears a long, severe, plain white high-necked gown with long sleeves and a narrow embroidered gold stole hanging from her neck, like the preacher's stole; both her arms are raised high above her head, palms open, in the preacher's impassioned gesture; her face is grave, urgent and pleading, mouth open as she speaks; she is backlit by a strong cold white light from behind that rims her figure and catches her raised hands and face. In the centre-left, in the king's chair, sits the CEO from the third image: the same man, short curly hair, nerd glasses, in his cobalt-blue suit, slumped in a gilded armchair with his legs stretched out, distracted and bored, not looking at her, idly holding a closed phone in his lap. Behind and around him, as in the painting: board members, an older man in a fur-trimmed coat, women in dark elegant dresses praying or covering their eyes, a young assistant peeking from behind the chair. In the centre stand three men in expensive suits shoulder to shoulder, like the rebel magnates, their faces full of anger and wounded pride; one of them is the investor in the red suit from the third image. On the lower left, an old grey-bearded man in a purple coat sits bent behind a red velvet table, his hands clasped at his lips. On the lower right, in the cardinal's place, a powerful official in a deep crimson robe sits turned toward her. Lower centre, on the red carpet in the empty space between the groups, lies a single dropped black leather glove that belongs to no one, clearly visible, lit by a small pool of light. The audience is frozen and silent. Rich dark palette of crimson, purple, black and gold, with pools of hard spotlight and deep shadows. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Only one woman with a black bob appears. No text, no logos, no brands, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/kazanie.jpg",
+  "frames/P-rejtan-dzis-e2.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "172pkxbnw5rmw0d2cvb8yyg168",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 47.596488905,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 47.610653863,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,29 @@
+{
+ "still": "P-fortepian-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 23:52:55",
+ "prompt": "Edit the first image into a present-day version of the same scene. Keep the composition, the camera angle and the two people exactly where they are. Keep the woman's face, her enchanted expression with eyes half-closed and the small tender smile, her hair, heavy bangs, the one clay-orange streak and the star clip exactly as they are, and keep her pose: one hand pressed softly to her chest, the other resting on the back of the man's chair, leaning in behind his shoulder. Keep the man's pose, seen from behind and in profile, absorbed in playing. Change the rest into a modern home music studio at evening: in place of the upright piano, a long 88-key digital stage keyboard on a stand, and on top of it a smaller analogue synthesizer with knobs and sliders, a few small glowing LEDs, a pair of studio monitor speakers, an audio interface and a laptop with a dark unreadable screen beside it; his hands play the stage keyboard, one hand reaching up to a synth knob is also fine. Over-ear headphones hang around his neck. The wallpaper becomes acoustic foam panels and a warm wooden wall, the gilt-framed picture becomes a simple framed poster with no text, the oil lamp becomes a modern warm desk lamp and a strip of soft warm LED light, the bouquet of red poppies and white blossoms stays, now in a glass vase on a shelf. His clothes become modern: a dark navy overshirt over a white t-shirt, same hair and short beard. Her clothes become modern: a simple cream-white knit dress with a pale golden-yellow cardigan loosely over her shoulders (yellow, not orange). Keep the warm, slightly muted colour and the 35mm film grain. Natural anatomy, five fingers on each hand, a correct keyboard with proper black and white keys. Only one woman and one man appear. Nothing on her orange except the streak and the clip. No text, no logos, no brand names on any equipment.",
+ "images": [
+  "frames/P-fortepian.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-fortepian",
+ "usd_est": 0.128,
+ "id": "10fyhs41z5rmr0d2dhtsxxsmxc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.077845284,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.091942679,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,1 @@
+Wybrane: take-1.mp4 (720p, 8 s, spiewane, kamera nieruchoma). W filmie take-1_tempo.mp4 (tools/tempo.py, wezly take-1.wezly.txt; korelacja 0,47 -> 0,84), od klatki 1 (0,04 s) -> 113,0-120,0. Podpis: Józef Mehoffer  Czerwona parasolka.

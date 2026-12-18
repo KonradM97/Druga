@@ -1,0 +1,29 @@
+{
+ "still": "P-rejtan-0",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-15 23:26:13",
+ "prompt": "The same photograph from the same camera, two seconds EARLIER, just before the drama breaks out. Keep everything exactly as it is: the room, the light, the camera, the framing, every person's face, hair, clothes and place, the large painted portrait of the woman in the white gown in the gold frame (it is a painting on the wall: it stays exactly the same, she does not move), the curtains, the overturned office chair, the briefcase of money and the papers on the floor. Change only these poses, nothing else:\n1. The man in the bright cobalt blue suit and glasses in the centre: both arms hang down at his sides, the smartwatch on his lowered wrist; he is not yet looking at it.\n2. The man in the charcoal grey suit who points at the doorway: his arm is lowered, not pointing yet; he holds the gold coin in his closed hand, nothing falls.\n3. The man lying on the floor in the doorway on the right: his white shirt is still whole and buttoned, not torn; he grips its front with both hands, as if about to rip it open.\n4. The man in the crowd with his arm raised high in the air: his arm is still down.\n5. The young man in the crowd holding up a smartphone: his hands are hidden behind his back with the phone, no phone visible.\n6. The man just to the left of that young man stands a little lower, slightly crouched.\n7. The seated man in the dark suit on the left, next to the old man in the armchair, who gestures with an open palm: his hand rests on his knee, no gesture yet.\n8. The man on the right who covers his face with both hands: his hands are only rising toward his face, at chest height.\n9. The old man with long grey curly hair in the long dark coat: his arms are bent at the elbows in front of his chest, palms forward, as if about to push something away; not stretched out yet.\n10. The steel doors on the right are more closed, only a narrow gap open, the two guards still visible in it.\n11. The rest of the crowd on the left stands more upright, less bent forward toward the centre.\n12. Up in the glass box: the heavy man in the red suit sits exactly as he is; the blonde woman on the right beside him sits more upright, not yet leaning toward him.\nEverything else stays identical, pixel for pixel where possible. No text, no logos.",
+ "images": [
+  "film_kadry/10_zwrotka1_rejtan.png"
+ ],
+ "aspect_ratio": "2048x1152",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "film_kadry/10_zwrotka1_rejtan.png",
+ "usd_est": 0.128,
+ "id": "59wcjcgym9rmy0d2fg3rbbjw38",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 36.806244475,
+  "resolution_target": "2048x1152",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 36.843102971,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

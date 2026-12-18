@@ -1,0 +1,29 @@
+{
+ "still": "P-rejtan-dzis-e1",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-09 21:40:27",
+ "prompt": "Edit this photograph. Keep everything exactly as it is, every person, face, pose, the portrait, the money, the papers, the light and the camera, and change only two things. First: the old man with long grey curly hair and a beard in the long dark patterned coat, in the middle left of the crowd, now stands upright and tall, his back straight and his head held high, legs close together, taking a slow stiff step forward, both arms held straight out in front of him at chest height with his fingers spread, groping ahead like a blind man walking; dignified and stiff, not crouching, not bent, not lunging. Second: the steel doors on the right become tall double doors of pale light oak wood with a simple wooden frame and plain brass handles, standing half open exactly as before with the same security guards in black suits in the opening; clearly the doors of a boardroom, nothing metallic or like an elevator. Everything else stays identical. No text, no logos.",
+ "images": [
+  "frames/P-rejtan-dzis.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-rejtan-dzis",
+ "usd_est": 0.128,
+ "id": "bep1qfhsa5rmw0d2bj4s10med8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 36.100429881,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 36.112843215,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

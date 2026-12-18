@@ -1,0 +1,31 @@
+{
+ "still": "P-szachy-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 20:18:32",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the woman (the woman on the reference sheet in the second image), her face, her look straight at the viewer, her gown, the lace, the pearls, the tree, the landscape, the red carpet on the table, the wooden board with its frame, the light and the camera. Change only the chess pieces and her right hand. Set up a full, correct chess position on the board, exactly the position in the diagram in the third image: the end of Scholar's Mate. Each side has a king. White: king on e1, the white queen on f7, rooks on a1 and h1, knights on b1 and g1, bishops on c1 and c4, pawns on a2, b2, c2, d2, f2, g2, h2 and e4. Black: king on e8, queen on d8, rooks on a8 and h8, knights on c6 and f6, bishops on c8 and f8, pawns on a7, b7, c7, d7, g7, h7 and e5. Use classic Staunton-shaped carved wooden pieces, light boxwood for white and dark wood for black, every piece clearly recognisable, the kings tallest with a cross on top, the queens with a crown. The white pieces stand on the side of the board nearest her, the black pieces on the far side, toward the empty place where the viewer sits. Her right hand has just set the white queen down on f7, right in front of the black king: her fingertips still rest on top of the white queen. The captured black pawn from f7 lies on the carpet beside the board. Natural anatomy, five fingers on each hand. No text, no letters or numbers on the board, no logos.",
+ "images": [
+  "frames/P-szachy.png",
+  "refs/sheet.png",
+  "refs/mat_szewski.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-szachy",
+ "usd_est": 0.128,
+ "id": "vbqp8nz7vhrmy0d2ct58vdycc8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 37.155397123,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 66.921943563,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

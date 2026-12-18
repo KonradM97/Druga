@@ -1,0 +1,29 @@
+{
+ "still": "P-ogrod-wazka-pusty",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-16 16:16:35",
+ "prompt": "Edit the first image, a painterly photograph of an apple orchard. Keep everything exactly as it is: the woman in the long dark blue dress with her raised hand on an apple, her face, her black bob, the orange streak and the star clip, her pose; the huge mechanical dragonfly above; the apple trees, the flower garlands, the hollyhock stems, the white wildflowers, the grass, the light and shadows, the hexagonal glass wall in the background, the colours, the painterly texture and the camera. Change only one thing: remove the two other figures in rust-red suits completely, the one standing by the garland in the middle and the one walking in the grass on the right with the flowers. Where they stood there is now just the same sunlit grass, the tree trunks and the garlands behind them, continuing naturally. The two tall stems of red hollyhocks that were held on the right now grow from the grass on their own. Only one person in the picture: the woman in blue. No text, no logos.",
+ "images": [
+  "film_kadry/38_melodia_ogrod-wazka.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "film_kadry/38_melodia_ogrod-wazka.png",
+ "usd_est": 0.128,
+ "id": "w8qf8yj30srmt0d2fxpt54h3yr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 41.880279504,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 41.927181088,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,5 @@
+# Pliki wideo
+*.mp4
+
+# Pliki audio (nieskompresowane)
+*.wav

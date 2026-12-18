@@ -1,0 +1,29 @@
+{
+ "still": "P-ogrod-kopuly-zmierzch",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-16 16:24:58",
+ "prompt": "Edit the first image, a painterly picture. Keep the composition, the camera and the painterly realistic style exactly as they are: the large glass dome of hexagonal panels in the foreground with the apple orchard, the flower garlands and the winding path inside it and the blue sky with white clouds projected on its glass; the rows of glowing glass domes with orchards stretching to the horizon; the pipes between them; the big silver mechanical dragonfly with the red eye on the right and the smaller dragonflies in the sky. Change only the mood around the domes, so that it feels calm and dreamlike rather than threatening. Remove all chimneys and all smoke and steam completely; where they stood there are low glass greenhouses and small hedges. The tall dark masts become slim silver lamp posts with small warm golden lights, no red lights anywhere except the big dragonfly's eye. The black storm sky becomes a calm, clear twilight sky in deep blue and violet with a soft band of warm amber light along the horizon and a few delicate clouds. The ground between the domes is dark but calm, with soft grass and paths, no rubble. The dragonflies have no beams of light: just their silver bodies and glass wings catching the twilight glow. No people, no text, no logos.",
+ "images": [
+  "film_kadry/39_melodia_ogrod-kopuly.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "film_kadry/39_melodia_ogrod-kopuly.png",
+ "usd_est": 0.128,
+ "id": "dhbnrjfdzhrmr0d2fxtan5d7f8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 50.032376716,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 50.04748774,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

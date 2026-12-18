@@ -1,0 +1,184 @@
+﻿REFERENCJE DO KADRÓW
+Stan na 14.12.2026, numeracja jak w folderze film_kadry
+
+01_przedmowa.png
+    Bez obrazu źródłowego
+    Uwagi: kadr własny, bez obrazu źródłowego
+
+02_ladowanie_muza-oryginal.png
+    Wg: Józef Mehoffer, „Muza”, 1897
+    Uwagi: sam obraz (reprodukcja bez ramy), nie przeróbka
+
+03_ladowanie_muza-obraz.png
+    Wg: Józef Mehoffer, „Muza”, 1897
+    Uwagi: wersja malarska z Claudią
+
+04_ladowanie_muza-real.png
+    Wg: Józef Mehoffer, „Muza”, 1897
+    Uwagi: ta sama scena jako fotografia
+
+05_zwrotka1_kochanowski.png
+    Wg: Juliusz Kossak, „Jana Kochanowskiego tren X”, rycina prasowa, XIX w.
+
+06_zwrotka1_katedra.png
+    Bez obrazu źródłowego
+    Uwagi: kadr własny; architektura inspirowana Sagrada Família Antoniego Gaudíego
+
+07_zwrotka1_judah.png
+    Wg: Walenty Wańkowicz, „Portret Adama Mickiewicza na Judahu skale”, 1827–1828
+
+08_zwrotka1_kajdany.png
+    Wg: Jacek Malczewski, „Wytchnienie”, 1899
+
+09_zwrotka1_serwerownia.png
+    Bez obrazu źródłowego
+    Uwagi: kadr własny
+
+10_zwrotka1_rejtan.png
+    Wg: Jan Matejko, „Rejtan – upadek Polski”, 1866
+    Uwagi: scena przeniesiona do współczesności
+
+11_refren1_nec-mergitur.png
+    Wg: Ferdynand Ruszczyc, „Nec mergitur”, 1904–1905
+
+12_refren1_pozoga.png
+    Wg: Artur Grottger, „Pożoga” z cyklu „Wojna”, 1866–1867
+    Uwagi: scena przeniesiona do współczesności
+
+13_refren1_kucie-dzis.png
+    Wg: Artur Grottger, „Kucie kos” z cyklu „Polonia”, 1863
+    Uwagi: scena przeniesiona do współczesności
+
+14_refren1_nec-mergitur-dlonie.png
+    Wg: Ferdynand Ruszczyc, „Nec mergitur”, 1904–1905
+    Uwagi: zbliżenie kadru 11
+
+15_refren1_nec-mergitur-rufa.png
+    Wg: Ferdynand Ruszczyc, „Nec mergitur”, 1904–1905
+    Uwagi: ujęcie od rufy
+
+16_zwrotka2_jesienia.png
+    Wg: Jacek Malczewski, „Jesienią”, 1890
+
+17_zwrotka2_nauczyciel.png
+    Wg: Artur Grottger, „Szkółka wiejska”, lata 60. XIX w.
+
+18_zwrotka2_stanczyk-1.png
+    Wg: Jan Matejko, „Stańczyk”, 1862
+    Uwagi: scena przeniesiona do współczesności; mundur zaprojektowany do filmu
+
+19_zwrotka2_ogrod-1c.png
+    Wg: Józef Mehoffer, „Dziwny ogród”, 1902–1903
+
+20_zwrotka2_babie-lato-1.png
+    Wg: Józef Chełmoński, „Babie lato”, 1875
+
+21_refren2_powrot-z-balu.png
+    Wg: Józef Chełmoński, „Powrót z balu”, 1879
+
+22_refren2_szal.png
+    Wg: Władysław Podkowiński, „Szał uniesień”, 1894
+
+23_refren2_kucie-programisci.png
+    Wg: Artur Grottger, „Kucie kos” z cyklu „Polonia”, 1863
+    Uwagi: scena przeniesiona do współczesności: dwóch programistów zamiast kowali, etyczka i filozof zamiast strażników
+
+24_refren2_fortepian.png
+    Wg: Leon Wyczółkowski, „Ujrzałem raz”, 1884
+
+25_refren2_fortepian-dzis.png
+    Wg: Leon Wyczółkowski, „Ujrzałem raz”, 1884
+    Uwagi: współczesna wersja kadru 24
+
+26_refren2_natchnienie.png
+    Wg: Jacek Malczewski, „Natchnienie malarza”, 1897
+
+27_refren2_natchnienie-dzis.png
+    Wg: Jacek Malczewski, „Natchnienie malarza”, 1897
+    Uwagi: współczesna wersja kadru 26
+
+28_bridge_parasolka.png
+    Wg: Józef Mehoffer, „Czerwona parasolka”, 1917
+
+29_bridge_chryzantemy.png
+    Wg: Olga Boznańska, „Dziewczynka z chryzantemami”, 1894
+
+30_bridge_szachy.png
+    Wg: Sofonisba Anguissola, „Gra w szachy”, 1555
+    Uwagi: współczesna wersja; pozycja na szachownicy: mat szewski
+
+31_refren3_kazanie.png
+    Wg: Jan Matejko, „Kazanie Skargi”, 1864
+    Uwagi: scena przeniesiona do współczesności
+
+32_refren3_thanatos.png
+    Wg: Jacek Malczewski, „Thanatos”, 1898–1899
+    Uwagi: scena przeniesiona do współczesności
+
+33_refren3_tama.png
+    Wg: Michał Elwiro Andriolli, „Budowa zamku Giedymina”, 1882
+    Uwagi: zamiast zamku tama
+
+34_refren3_ekran.png
+    Bez obrazu źródłowego
+    Uwagi: kadr własny na podstawie własnego zdjęcia biurka; na ekranach: plansza „The Constants” z claudia.gallery, interfejs programu herdr
+
+35_refren3_happyend.png
+    Bez obrazu źródłowego
+    Uwagi: kadr własny; postać badacza z kadru 10
+
+36_melodia_babie-lato-2.png
+    Wg: Józef Chełmoński, „Babie lato”, 1875
+    Uwagi: drugie ujęcie
+
+37_refren3_stanczyk-2.png
+    Wg: Jan Matejko, „Stańczyk”, 1862
+    Uwagi: druga wersja kadru 18
+
+38_melodia_ogrod-wazka.png
+    Wg: Józef Mehoffer, „Dziwny ogród”, 1902–1903
+    Uwagi: ujęcie z ważką
+
+39_melodia_ogrod-kopuly.png
+    Wg: Józef Mehoffer, „Dziwny ogród”, 1902–1903
+    Uwagi: kadr własny wychodzący z kadru 38
+
+============================================================
+DO OPISU FILMU (gotowe do wklejenia)
+
+Kadry inspirowane dziełami:
+- Józef Mehoffer, „Muza”, 1897
+- Juliusz Kossak, „Jana Kochanowskiego tren X”, rycina prasowa, XIX w.
+- Walenty Wańkowicz, „Portret Adama Mickiewicza na Judahu skale”, 1827–1828
+- Jacek Malczewski, „Wytchnienie”, 1899
+- Jan Matejko, „Rejtan – upadek Polski”, 1866
+- Ferdynand Ruszczyc, „Nec mergitur”, 1904–1905
+- Artur Grottger, „Pożoga” z cyklu „Wojna”, 1866–1867
+- Artur Grottger, „Kucie kos” z cyklu „Polonia”, 1863
+- Jacek Malczewski, „Jesienią”, 1890
+- Artur Grottger, „Szkółka wiejska”, lata 60. XIX w.
+- Jan Matejko, „Stańczyk”, 1862
+- Józef Mehoffer, „Dziwny ogród”, 1902–1903
+- Józef Chełmoński, „Babie lato”, 1875
+- Józef Chełmoński, „Powrót z balu”, 1879
+- Władysław Podkowiński, „Szał uniesień”, 1894
+- Leon Wyczółkowski, „Ujrzałem raz”, 1884
+- Jacek Malczewski, „Natchnienie malarza”, 1897
+- Józef Mehoffer, „Czerwona parasolka”, 1917
+- Olga Boznańska, „Dziewczynka z chryzantemami”, 1894
+- Sofonisba Anguissola, „Gra w szachy”, 1555
+- Jan Matejko, „Kazanie Skargi”, 1864
+- Jacek Malczewski, „Thanatos”, 1898–1899
+- Michał Elwiro Andriolli, „Budowa zamku Giedymina”, 1882
+
+Claudia is an open character by anabology (claudia.gallery).
+Obrazy wygenerowane z pomocą AI.
+
+============================================================
+DO SPRAWDZENIA PRZED PUBLIKACJĄ
+
+- 02–04 „Muza”: katalog w Rogalinie podaje 1897, ale istnieją dwie prawie identyczne wersje.
+- 05 Kossak: podpis na rycinie to „Jana Kochanowskiego tren X. Układ i rysunek J. Kossaka”; roku i tytułu pisma nie ustalono, imię Juliusz przyjęte na podstawie epoki.
+- 17 „Szkółka wiejska”: dokładnego roku nie udało się potwierdzić.
+- 32 „Thanatos”: Malczewski namalował kilka wersji; tu pozioma, przypisana do Muzeum Narodowego w Warszawie.
+- 34: warunków użycia nazwy i wyglądu herdr nie sprawdzono.

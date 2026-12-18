@@ -1,0 +1,29 @@
+{
+ "still": "P-szachy",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 20:10:25",
+ "prompt": "A cinematic film still that restages the painting in the second image, Sofonisba Anguissola's The Chess Game of 1555, as a photograph, widened to 16:9, with one change: only one person is in it. The woman sits alone on the left, exactly where the elder sister sits in the painting, seen at half length, close to the camera so her face is large and clear: she is the woman on the reference sheet in the first image, the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob smooth and glossy, the one clay-orange streak and the star clip visible, nothing else on her orange. She wears a gown of white silk damask in the style of the 1550s, with rich period details: a high standing collar with a fine white lace ruff, white lace cuffs, puffed slashed sleeves, fine gold embroidery, strings of small pearls across the bodice and a thin gold chain. Like the sister in the painting, she looks straight at the viewer with a calm, quietly confident look, the hint of a smile in her eyes, her lips closed and relaxed; one hand rests on the table beside the board, the other lightly holds a chess piece she has just moved. In front of her a table covered with a richly patterned red oriental carpet, and on it a wooden chessboard with pale yellow and dark squares and carved wooden pieces in mid-game, the board turned toward the viewer. The place opposite her, across the board, is empty: nobody sits there, the other side of the board waits for the viewer's move. Behind her, as in the painting, a tree trunk and dark green leaves, and to the right a soft distant landscape of blue mountains, a lake and a small town under a pale sky. Warm soft Renaissance daylight, rich reds, greens and her white gown standing out. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand. Only one person appears. No text, no letters on the board's frame, no signature, no logos, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/szachy.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "67mgz0vw1drmw0d2ct1rk9q8y4",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 42.611089724,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 42.625764718,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

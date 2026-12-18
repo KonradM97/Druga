@@ -1,0 +1,29 @@
+{
+ "still": "P-ogrod-kopuly-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:26:09",
+ "prompt": "Edit this photograph. Keep everything exactly as it is: the night sky, the rows of glowing biodomes to the horizon, the black plain, the pipes, masts and smoke, the silver dragonfly drones with red eyes and searchlights outside, the camera height and angle. Change only what is seen through the glass of the large dome in the foreground. Remove the people and the dragonfly inside it completely. Through the glass we now see the orchard truly from above, in correct top-down perspective from this high camera: the round crowns of apple trees seen from above with green apples among the leaves, a sunlit winding path of bright grass between them, flower garlands of red, orange and white strung between the crowns, small patches of meadow, all glowing warmly from within. The faint hologram of a blue summer sky with soft scan lines stays on the inside of the glass. No people visible anywhere. No text, no logos.",
+ "images": [
+  "frames/P-ogrod-kopuly.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-ogrod-kopuly",
+ "usd_est": 0.128,
+ "id": "z2q54v7qksrmw0d2csd98434mw",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.916629474,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.929978809,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

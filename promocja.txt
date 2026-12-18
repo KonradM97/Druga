@@ -1,0 +1,64 @@
+PROMOCJA „STER” — HARMONOGRAM (Druga)
+Stan na 17.12.2026. Widz: polski. Premiera: sobota 19.12 (ostatni weekend przed świętami).
+Teksty postów na X: promocja_x.txt. Dane do YouTube: opis_yt.txt.
+Do sprawdzenia: wszystko w [nawiasach kwadratowych].
+
+=====================================================================
+ZASADY GODZIN
+=====================================================================
+- YouTube: publikować 2–3 h przed szczytem oglądania. W Polsce w weekend szczyt jest ok. 19–22.
+- X: wieczorem, ok. 19:00, kiedy film na YT jest już publiczny i ma pierwsze wyświetlenia.
+- Nie publikować w sobotę rano: przed świętami ludzie robią wtedy zakupy i wyjeżdżają, a do wieczora film zestarzeje się dla algorytmu.
+- Pierwsze godziny po publikacji decydują o tym, czy algorytm zacznie polecać film. Trzeba być wtedy online i odpowiadać na komentarze (urlop pomaga).
+- Przed publikacją sprawdzić: YouTube Studio → Analityka → Odbiorcy → „Kiedy twoi widzowie są na YouTube”. Jeśli szczyt wypada np. o 20, przesunąć publikację na 18:00.
+- Funkcja Premiera (odliczanie) opłaca się dopiero przy większej liczbie subskrybentów. Tu zwykła publikacja.
+
+=====================================================================
+HARMONOGRAM
+=====================================================================
+PT 18.12
+  19:00  X: zapowiedź, mem bonus/mem_razem.png + w odpowiedzi link do części 1
+
+SOB 19.12 — PREMIERA
+  przed 17:00  YouTube: sprawdzić tytuł, opis, miniaturę, ekran końcowy, przypięty komentarz (opis_yt.txt)
+  17:00        YouTube: Niepubliczny → Publiczny, przypiąć komentarz z petycją
+  17:00–21:00  odpowiadać na komentarze na YT
+  19:00        X: wątek 7 postów + odpowiedź z linkiem do YT i petycji, przypiąć wątek na profilu
+  19:00–21:00  odpowiadać na komentarze na X
+  (LinkedIn nie w sobotę: w weekend ma słabe zasięgi, patrz poniedziałek)
+
+ND 20.12
+  19:00  X: klip z sekwencji ładowania (0:18–0:28)
+  19:00  X: post po angielsku z fragmentem z napisami (albo 19.12)
+
+PN 21.12
+  8:00   LinkedIn: post z teledyskiem (osobna sesja). Poniedziałek rano to szczyt LinkedIn, a weekend już nabił wyświetlenia na YT.
+  19:00  X: klip Stańczyka, wersja 2 (alarm)
+
+WT 22.12 — HISTORIA TWORZENIA
+  przed  GitHub Pages: opublikować historię tworzenia [link do strony]
+  8:00   LinkedIn: post o kulisach z linkiem do strony (osobna sesja). Na LinkedIn kulisy i proces działają lepiej niż sam teledysk. Jeśli strona nie zdąży na wtorek, połączyć oba posty w jeden w poniedziałek albo przesunąć kulisy na 28.12.
+  19:00  X: kulisy powstawania (narzędzia, 23 obrazy, oryginał obok kadru), link do strony w odpowiedzi, nie w poście
+
+ŚR 23.12
+  19:00  X: przedmowa „Nie nauczono mnie polskiego…”
+
+24–26.12
+  przerwa (słabe zasięgi w święta), najwyżej jeden spokojny post (Babie lato)
+
+29–30.12
+  19:00  X: przypomnienie o petycji, cytat wątku z 19.12
+
+PO 31.12
+  YouTube: usunąć albo podmienić link do petycji w opisie i w przypiętym komentarzu
+  X: odpiąć wątek albo zaktualizować bio
+
+=====================================================================
+DO UZUPEŁNIENIA
+=====================================================================
+[link do YT po publikacji, do wpisania w promocja_x.txt]
+[dane do posta o kulisach: liczba ujęć, czas pracy, koszt]
+[link do historii tworzenia na GitHub Pages]
+[na stronie: link do teledysku na YT i do petycji (do 31.12)]
+[klipy do pojedynczych postów: ładowanie, Stańczyk wersja 2, fragment z angielskimi napisami]
+Gotowe: montaz/film_x_2m20.mp4 — wersja na X bez Premium (2:19,5)

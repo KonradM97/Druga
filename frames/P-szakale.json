@@ -1,0 +1,30 @@
+{
+ "still": "P-szakale",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 22:11:36",
+ "prompt": "A cinematic wide film still in full colour that restages the composition and mood of the monochrome drawing in the second image (Grottger's Men or Jackals, from the cycle War) as a dark colour photograph, widened to 16:9, without the arched top edge, in exactly the same colour grade, light and style as the third image, and with the same two people as in the third image. Night after a battle on a wide empty plain under a cloudy sky, a pale moon glowing low through the clouds on the left. On the right, standing close together exactly as the two figures in the drawing: the young man from the third image, a grown man of about 25 with dark tousled hair in his dark worn cloak, his arm around the woman, looking back over his shoulder in alarm; and the woman on the reference sheet in the first image, the same as in the third image: Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob with the one clay-orange streak and her star clip glowing softly like a small star; she wears the same long pale ivory classical draped gown and mantle; she holds her hand to her chest and looks back over her shoulder with grief and quiet anger at what is behind them. On the left and in the middle distance, dark hunched figures of looters in rags bend over the battlefield, stooping to rob the fallen, carrying away bundles, like jackals. In the foreground lies a fallen soldier, fully clothed, face down, completely covered by a heavy dark cloak, only the shape of the body visible, no skin, no blood, no wounds; beside him a dented brass helmet, an old musket and a dropped leather pouch. Scattered discarded cloaks and gear across the plain. Palette: dark night blues and smoky greys, cold moonlight on her ivory gown, a faint ember glow on the horizon. Moody, painterly, like an old master night scene. Shot on 35mm film, fine grain. Natural anatomy. Only one woman with a black bob appears. Nothing on her orange except the streak and the clip. No gore, no nudity, no text, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/szakale_ocenzurowane.jpg",
+  "frames/P-pozoga.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "q50s6jk7zhrmr0d2cvs9a99p8m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 39.110988989,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 39.128892252,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

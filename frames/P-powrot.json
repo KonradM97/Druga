@@ -1,0 +1,29 @@
+{
+ "still": "P-powrot",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 19:26:15",
+ "prompt": "A cinematic wide film still that restages, faithfully, the composition, motion, light and mood of the oil painting in the second image (Chełmoński's Return from the Ball, 1879) as a painterly colour photograph, 16:9: a flat snowy plain under a heavy grey winter sky, snow spraying up in a white storm; two powerful dark brown horses gallop wildly to the right, manes flying, nostrils flaring, foam at their mouths, harnessed to a low old wooden sleigh covered with a dark blue fringed net blanket over their backs. Standing in the middle of the sleigh, leaning back with all his weight, the coachman, a weathered peasant man of about 40 in a sheepskin coat and a fur cap, his light canvas cloak blowing behind him like a flag, fights to rein in the runaway horses: his face strained, teeth clenched, and both his strong bare hands grip the taut leather reins tightly, clearly visible and in sharp focus, the reins pulled hard toward his chest. In the back of the sleigh, exactly where the lady from the ball sits in the painting, reclines the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob, heavy bangs, the one clay-orange streak and the star clip visible under a small dark fur hat; she is wrapped in a long white winter coat with a white fur collar and a fur blanket over her knees, her hands in a white fur muff. She leans back calmly against the side of the sleigh, eyes half closed, serene and unbothered, as if not noticing the wild speed at all. Muted palette of greys, whites, dark browns and the deep blue of the net. Shot on 35mm film, fine grain, motion blur in the snow spray. Natural anatomy, five fingers on each hand, horses with four legs each. Only one woman appears. Nothing on her orange except the streak and the clip. No text, no signature, no logos.",
+ "images": [
+  "refs/sheet.png",
+  "refs/powrot_z_balu.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "3h1n2qvh15rmt0d2de0tcb5hjg",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 39.492111966,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 39.528435563,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

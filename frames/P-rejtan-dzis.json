@@ -1,0 +1,29 @@
+{
+ "still": "P-rejtan-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-09 21:30:54",
+ "prompt": "A cinematic film still that restages the composition, crowding, gestures and drama of the oil painting in the second image, a nineteenth-century history painting of a parliament session where a man lies across a doorway to stop the signing of a treaty, moved to the present day as a photograph. Keep the painting's layout: a dense crowd on the left, an open floor in the middle, a doorway on the right, a viewing box high on the upper left and a large portrait hanging high in the centre over everyone. The place is a large modern corporate boardroom in deep navy blue, dark glass, brushed steel and grey stone floor, and it shows signs of struggle: a cracked glass panel, a broken designer light fixture, dark navy curtains half torn. High on the wall in the centre, exactly where the empress's portrait hangs in the painting, a large portrait in a simple, plain gold frame: an oil portrait of the woman on the reference sheet in the first image, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, standing in a long white gown, calm and regal, looking down over the room with quiet authority; nothing on her is orange except the one streak and the star clip. She appears only in that portrait. Upper left, in place of the painting's viewing box, a glass VIP box above the room where a heavy-set rich shareholder in an expensive suit sits with a thick cigar in his mouth, surrounded by elegant fashion models in evening dresses leaning toward him and fawning over him. Centre, in place of the king, a man in his early forties, the company's CEO, stands pensive and helpless, looking down at the smartwatch on his wrist: short curly dark hair, thin rectangular glasses, a dark navy blazer with only its top button done up over a white open-collar shirt, no tie. Next to him, in place of the man in red, an executive in a bright crimson suit leans over the floor and points with his outstretched arm at the guards in the doorway, a gold coin falling from his pocket. On the left, executives in dark suits in poses like the painting's nobles: one older man slumped in a leather office chair, one covering his face with both hands in shame, one in a long dark coat walking forward blindly with his arms outstretched, others watching. Behind them a crowd of office staff: one man raises his arm high in protest, and a young man in a hoodie holds up his smartphone, filming everything. On the floor in the middle an overturned black office chair and an open briefcase spilling bundles of banknotes, with scattered papers and contracts around it, all their print too small and blurred to read. On the right, the doorway stands half open and security guards in black suits with earpieces look in. Lying on the floor across the threshold, exactly where the man lies in the painting, a researcher of about 35 in a rumpled white shirt and dark trousers with a blank ID badge on a lanyard: he lies on his back propped on one elbow, his other hand tearing open his shirt collar to bare his chest, his body blocking the door, his eyes wide open and fierce, his face full of desperate defiance, the gesture of someone who says over my dead body; clearly sober and conscious, a man making a stand, not a man who has fallen. Low-key dramatic light, as in the painting: a strong light from the left falling across the crowd and the researcher, deep shadows in the corners. Shot on 35mm film, fine grain, rich deep blues with the crimson suit, the white gown and the gold frame standing out. Natural anatomy, five fingers on each hand. Only one woman with a black bob appears, and only in the portrait. No text, no letters, no logos, no brand names anywhere, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/rejtan.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "bt8t2x3vzsrmt0d2bj08pbf708",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 53.069528611,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 53.108010426,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

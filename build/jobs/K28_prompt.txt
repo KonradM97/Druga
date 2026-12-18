@@ -1,0 +1,28 @@
+【Audio Policy】 The soundtrack is @Audio1 itself, copied with the same timing and level; add no music, other voices or sound effects.
+
+【Generation Goal】 In a sunny summer garden, Claudia sits on a low white stone wall under a red paper parasol and sings @Audio1 in Polish straight to the camera, warmly and sincerely, with quiet hope, as if gently encouraging us.
+
+【Reference Asset Roles】
+Use @Image1 as the first frame. It defines the look, the warm sunny colours and light, her pose, her clothes, the parasol, the garden and the camera's view.
+@Image2 is Claudia's character reference sheet: use it for her face, her hair and her skin. It is never shown as a shot; its layout and its plain background are not used.
+@Audio1 is Claudia's own singing voice. Her mouth follows @Audio1.
+
+【Subject】 Claudia: a 28-year-old woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange five-pointed star hair clip, wearing a cream lace dress with a green sash, and a sheer pink floral shawl over her shoulders. She sits on the wall, her right hand holding the bamboo handle of the red parasol over her shoulder, her left hand resting on an open book in her lap. Only one Claudia appears.
+
+【Performance Timeline】
+0-0.76s: @Audio1 is silent; her lips are slightly parted as in @Image1; she looks into the camera with a warm look.
+0.76-2.76s: in @Audio1 she sings "Nie musi się to tragicznie skończyć,"; she tilts her head slightly, her eyebrows lift softly.
+2.77-3.94s: @Audio1 is silent; her lips close into a gentle smile; she turns the parasol slowly a little in her hand.
+3.95-6.25s: in @Audio1 she sings "Nadal możecie odmienić swój"; a warm, hopeful look into the camera.
+6.26-6.61s: @Audio1 is silent for a short breath; her lips close briefly.
+6.62-7.09s: in @Audio1 she sings "los."; a small smile on the word.
+7.09-8s: @Audio1 is silent; she smiles softly, still looking into the camera.
+
+【World】 A light summer breeze: the sheer pink shawl stirs gently, the tips of her hair move a little, the willow branches, the flowers in the beds and the red geraniums sway softly; sunlight flickers through the leaves. The wall, the path and the hills stay in place.
+
+【Camera】 Completely static, locked off on a tripod, exactly the framing of @Image1: no zoom, no push-in, no pan, no movement; one continuous shot, no cuts.
+
+【Core Requirements】
+1. Lip sync word by word to @Audio1 with natural singing mouth shapes.
+2. Her face, hair and clothes stay as in @Image1 and @Image2; she stays seated on the wall holding the parasol, the book on her lap; natural anatomy, five fingers on each hand.
+3. No on-screen text, captions or subtitles appear.

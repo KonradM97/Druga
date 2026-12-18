@@ -1,0 +1,28 @@
+{
+ "id": "K28",
+ "kind": "sung",
+ "model": "seedance-2.5",
+ "form": "seedance",
+ "mode": "reference",
+ "prompt": "【Audio Policy】 The soundtrack is @Audio1 itself, copied with the same timing and level; add no music, other voices or sound effects.\n\n【Generation Goal】 In a sunny summer garden, Claudia sits on a low white stone wall under a red paper parasol and sings @Audio1 in Polish straight to the camera, warmly and sincerely, with quiet hope, as if gently encouraging us.\n\n【Reference Asset Roles】\nUse @Image1 as the first frame. It defines the look, the warm sunny colours and light, her pose, her clothes, the parasol, the garden and the camera's view.\n@Image2 is Claudia's character reference sheet: use it for her face, her hair and her skin. It is never shown as a shot; its layout and its plain background are not used.\n@Audio1 is Claudia's own singing voice. Her mouth follows @Audio1.\n\n【Subject】 Claudia: a 28-year-old woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange five-pointed star hair clip, wearing a cream lace dress with a green sash, and a sheer pink floral shawl over her shoulders. She sits on the wall, her right hand holding the bamboo handle of the red parasol over her shoulder, her left hand resting on an open book in her lap. Only one Claudia appears.\n\n【Performance Timeline】\n0-0.76s: @Audio1 is silent; her lips are slightly parted as in @Image1; she looks into the camera with a warm look.\n0.76-2.76s: in @Audio1 she sings \"Nie musi się to tragicznie skończyć,\"; she tilts her head slightly, her eyebrows lift softly.\n2.77-3.94s: @Audio1 is silent; her lips close into a gentle smile; she turns the parasol slowly a little in her hand.\n3.95-6.25s: in @Audio1 she sings \"Nadal możecie odmienić swój\"; a warm, hopeful look into the camera.\n6.26-6.61s: @Audio1 is silent for a short breath; her lips close briefly.\n6.62-7.09s: in @Audio1 she sings \"los.\"; a small smile on the word.\n7.09-8s: @Audio1 is silent; she smiles softly, still looking into the camera.\n\n【World】 A light summer breeze: the sheer pink shawl stirs gently, the tips of her hair move a little, the willow branches, the flowers in the beds and the red geraniums sway softly; sunlight flickers through the leaves. The wall, the path and the hills stay in place.\n\n【Camera】 Completely static, locked off on a tripod, exactly the framing of @Image1: no zoom, no push-in, no pan, no movement; one continuous shot, no cuts.\n\n【Core Requirements】\n1. Lip sync word by word to @Audio1 with natural singing mouth shapes.\n2. Her face, hair and clothes stay as in @Image1 and @Image2; she stays seated on the wall holding the parasol, the book on her lap; natural anatomy, five fingers on each hand.\n3. No on-screen text, captions or subtitles appear.",
+ "first_frame": "film_kadry/28_bridge_parasolka.png",
+ "last_frame": null,
+ "images": [
+  "film_kadry/28_bridge_parasolka.png",
+  "refs/sheet.png"
+ ],
+ "audio": [
+  "build/windows/K28.wav"
+ ],
+ "duration": 8,
+ "resolution": "720p",
+ "aspect_ratio": "16:9",
+ "generate_audio": true,
+ "sync": "sound",
+ "w0": 112.96,
+ "show": [
+  113.0,
+  120.0
+ ],
+ "window": "build/windows/K28.wav"
+}

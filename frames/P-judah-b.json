@@ -1,0 +1,30 @@
+{
+ "still": "P-judah-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 17:48:06",
+ "prompt": "Edit the first image, a painterly photograph. Keep everything exactly as it is: the rocks, the gnarled tree, the ivy, the wooden lyre, the clouds, the sunset over the sea, the light, the camera, the painterly texture, and the woman with the black bob (the woman on the reference sheet in the second image), her face, her dreamy gaze up into the sky, her hair, the clay-orange streak and the star clip, her pose with her chin resting on her hand, and the heavy dark brown fur cloak over her shoulders and over the rock. Change only her shirt and what is at her neck. She wears a clean, bright white linen shirt, buttoned all the way up to the top button, its white collar closed neatly around her neck, a straight row of small white buttons down the front, the full white sleeves as before. Her neck and chest at the collar show only the closed white shirt, plain white linen all the way down between the edges of the cloak. Her lower hand, in the same place as before, now holds the fur edge of the cloak at her chest. Natural anatomy, five fingers on each hand. No text, no logos.",
+ "images": [
+  "frames/P-judah.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-judah",
+ "usd_est": 0.128,
+ "id": "4f9j27eychrmw0d2e16r4fw5ym",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 24.789765311,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 24.829310578,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

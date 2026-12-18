@@ -1,0 +1,2 @@
+Wybrane: take-1.mp4 (720p, 6 s, nieme, tylko pierwsza klatka; wazka opisana jako 'sculpture' - przeszlo filtr). 0-1,5 s stoi, potem kamera w gore przez korony, konczy pod szklanym dachem. Do filmu 158,0-164,0. Bez podpisu.
+W filmie: montaz/k38-wazka.mp4 od GPT (K38 take-1 z poprawiona wazka) przez tools/k38_39_koniec.py -> montaz/k38_39_koniec_v2.mp4.

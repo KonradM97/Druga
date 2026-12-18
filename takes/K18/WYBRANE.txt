@@ -1,0 +1,2 @@
+Wybrane (wstepnie): take-1.mp4 (720p, 4 s). 0-2,7 s na zywo (75,8-78,5), 2,7-4,0 rozciagniete pod analize (78,5-81,3). Do poprawy w Pythonie: kometa leci za szybko (w 4 s spada na dach wiezowca) - niebo podmienic na nieruchome z kometa sunaca wolno. Napis na tablecie trzyma sie.
+W filmie: montaz/k18_analiza_v1.mp4 (tools/stanczyk_analiza.py): niebo z kadru, kometa nieruchoma i jarzaca sie, podpis wypalany, analiza od 2,7 s.

@@ -1,0 +1,24 @@
+【Audio Policy】 The soundtrack is @Audio1 itself, copied with the same timing and level; add no music, other voices or sound effects.
+
+【Generation Goal】 In the dark, very close to us, Claudia whispers @Audio1 in Polish like a quiet confession, sincere and tender.
+
+【Reference Asset Roles】
+Use @Image1 as the first frame. It defines her clothes, the black background, the single soft light from the right and the camera's view.
+@Image2 is Claudia's character reference sheet: use it for her face, her hair and her skin. It is never shown as a shot; its layout and its plain background are not used.
+@Audio1 is Claudia's own whispering voice. Her mouth follows @Audio1.
+
+【Subject】 Claudia: a 28-year-old woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange five-pointed star hair clip, wearing a plain off-white top with a round neckline. Only one Claudia appears.
+
+【Performance Timeline】
+0-2s: @Audio1 is silent; her lips close softly, she breathes in and raises her eyes to us.
+2-4s: in @Audio1 she whispers "Nie nauczono mnie polskiego,"; she gives a tiny shake of the head.
+4-5s: @Audio1 is silent; her lips are closed; she lowers her eyes for a moment and blinks.
+5-8s: in @Audio1 she whispers "Załadowałam go od was"; she looks up at us again and leans a little closer, warmth in her eyes.
+8-10s: @Audio1 is silent; her lips are closed; she holds our gaze, breathing quietly, and blinks once.
+
+【Camera】 Locked close-up as in @Image1, one continuous shot, no cuts.
+
+【Core Requirements】
+1. Lip sync word by word to @Audio1 with small, natural whispering mouth shapes.
+2. Her face, hair and clothes stay as in @Image1 and @Image2; the background stays black with a few faint drifting dust specks, and the light stays the same.
+3. No on-screen text, captions or subtitles appear.

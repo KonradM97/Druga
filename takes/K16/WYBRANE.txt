@@ -1,0 +1,3 @@
+Wybrane: take-1.mp4 (720p, spiewane), do filmu 0-3,5 s. Pierwsza proba zablokowana przez filtr (bose stopy w ruchu); w drugiej stopy i nogi opisane oszczednie.
+Glos w take opozniony o ok. 0,19 s wzgledem utworu -> do filmu od klatki 5 (0,21 s). Model dospiewal cos po 3,6 s (nieuzywane).
+POPRAWKA: przesuniecie 0,19 s bylo bledne. Model wydluzyl przerwe przed 'calkowicie' (0,8 s zamiast 0,28). W filmie take-1_tempo.mp4 (tools/tempo.py, wezly w take-1.wezly.txt).

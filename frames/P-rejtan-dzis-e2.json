@@ -1,0 +1,29 @@
+{
+ "still": "P-rejtan-dzis-e2",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 16:59:42",
+ "prompt": "Edit this photograph. Keep everything exactly as it is: every person, every face, every pose and gesture, the portrait in the gold frame, the glass box, the steel doors and the guards, the curtains, the overturned chair, the briefcase of money, the papers, the light and the camera. Change only the colour of three people's suits, nothing else about them. First: the heavy-set man with the cigar sitting in the glass box at the upper left, among the women in evening dresses, now wears a bright crimson red suit, the same red as the suit of the pointing man below; his cigar, pose and the women around him stay the same. Second: the man who points his outstretched arm at the doorway, in the middle of the room, now wears an ordinary dark charcoal grey business suit like the other executives; his pose, his pointing arm and the gold coin falling from his hand stay exactly the same. Third: the man with glasses and short curly dark hair standing under the portrait and looking at the smartwatch on his wrist, with one hand in his pocket, now wears a saturated cobalt blue suit, clearly brighter than the dark navy room, so that he stands out as the centre of the picture; his white shirt, glasses, watch and pose stay the same. Keep the young man holding up his smartphone in the crowd, the man with his raised arm, the man covering his face, the old man with outstretched arms and the researcher lying across the doorway exactly as they are. No text, no logos.",
+ "images": [
+  "frames/P-rejtan-dzis.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-rejtan-dzis",
+ "usd_est": 0.128,
+ "id": "4vcyzbzd8xrmt0d2cqa985b6km",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 33.144954031,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 33.207627193,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

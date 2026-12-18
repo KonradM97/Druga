@@ -1,0 +1,30 @@
+{
+ "still": "M-kawiarnia-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-17 23:24:18",
+ "prompt": "Edit the first image, a photograph: the same cafe, the same table, the cappuccino and the empty plate with crumbs, the same window light, colours, background and camera. The same woman, her face exactly as on the reference sheet in the second image, the same black bob with heavy bangs, the one clay-orange streak and the clay-orange star clip, the same burgundy knitted sweater. Change only her pose and expression: she now leans forward toward the camera over the table, her forearms resting on the table edge, and smiles sincerely and warmly with a wide, happy, genuinely delighted smile showing her teeth, her eyes slightly squinted with joy, as if blissfully remembering something delicious. Natural anatomy, five fingers on each hand. Only one woman appears. No text, no letters, no logos, no brand names anywhere.",
+ "images": [
+  "frames/M-kawiarnia-a.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "1:1",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "M-kawiarnia-a",
+ "usd_est": 0.128,
+ "id": "y49hpf17tdrmt0d2grdvg0gay8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 37.693421217,
+  "resolution_target": "1:1",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 41.979066862,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

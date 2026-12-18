@@ -1,0 +1,30 @@
+{
+ "still": "P-rejtan-0d",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-15 23:34:34",
+ "prompt": "Edit the first image. Keep everything exactly as it is, every other person, face, pose, the portrait, the doors, the light and the camera. Change only one person: the man in the grey suit with a dark tie standing in the crowd on the left, directly behind and to the left of the old man with long grey curly hair in the dark coat. He becomes the young man shown in the second image (a close-up crop for reference only): the same young face, the same short dark curly hair, the same light grey jacket over a light shirt with an open collar and no tie. He stands upright in the same place and at the same size as the man he replaces, looking toward the centre of the room, both hands hidden behind his back; no phone is visible. Everything else stays identical. No text, no logos.",
+ "images": [
+  "frames/P-rejtan-0c.png",
+  "rejtan/ref_mlody_2s.png"
+ ],
+ "aspect_ratio": "2048x1152",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "frames/P-rejtan-0c.png",
+ "usd_est": 0.128,
+ "id": "6vcvyny335rmt0d2fg7aqx81b0",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.209179817,
+  "resolution_target": "2048x1152",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.223365224,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,29 @@
+{
+ "still": "P-nec-mergitur",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 19:46:41",
+ "prompt": "A cinematic wide film still set aboard the ship from the oil painting in the second image (Ruszczyc's Nec Mergitur, 1904-05), as a dark, painterly colour photograph, 16:9. We are now on the raised stern deck of that same fantastic old galleon at night, seen from the side at chest height, the ship sailing to the right. On the left edge, the carved, gilded stern rail with its three large glowing ornate lanterns, as in the painting; on the right, rigging and huge billowing deep crimson sails with faint gold embroidery, lit from within by the lantern light. Beyond the rail, a heaving dark sea of enormous swells in deep green, violet and black with pale foam, and a night sky full of falling blue and violet points of starlight, as in the painting. In the centre, the clear subject of the frame, a present-day man stands at a large wooden ship's wheel, facing right, in three-quarter view: an ordinary, invented man of about 45 with short dark greying hair and stubble, in a plain modern navy-blue waterproof jacket, a grey jumper, jeans and worn leather boots, wet from the spray. He has just taken the wheel: feet braced wide on the wet planks, both bare hands gripping the wooden spokes firmly, clearly visible and in sharp focus, his face tense, awake and determined, eyes fixed on the sea ahead. One step behind him, on the left, stands the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her bob blown by the wind, the streak and the star clip visible. She wears a long, plain, long-sleeved white gown moving in the wind. She has just let go of the wheel and stepped back: her hands are empty, lowered and open at her sides, well away from the wheel, and she watches him calmly, with quiet trust. Warm gold lantern light on both faces against the cold dark sea, the white gown and his hands on the wheel as the brightest points. Palette of crimson, old gold, deep sea green and night violet, rich but not oversaturated. Shot on 35mm film, fine grain, spray in the air. Natural anatomy, five fingers on each hand, one round wheel with evenly spaced spokes. Exactly two people: one man and one woman. Nothing on her orange except the streak and the clip. No text, no signature, no logos, no flags, no frame.",
+ "images": [
+  "refs/sheet.png",
+  "refs/nec_mergitur.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "1bzf8qs43nrmr0d2deab9nsyz8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.103432216,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.122006298,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

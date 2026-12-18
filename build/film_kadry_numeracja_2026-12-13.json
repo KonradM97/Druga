@@ -1,0 +1,192 @@
+[
+ {
+  "nowy": "01_przedmowa.png",
+  "zrodlo": "film_kadry/01_przedmowa.png",
+  "sha256": "acba93731a948e590bd6038d0ec6c2a326b3e2344b9280a988859fe4349c765d"
+ },
+ {
+  "nowy": "02_ladowanie_muza-oryginal.png",
+  "zrodlo": "film_kadry/02_ladowanie_muza-oryginal.png",
+  "sha256": "d52ab5aafba7085e953045c96fd2f39b498031f332fcb32d737116a109138a49"
+ },
+ {
+  "nowy": "03_ladowanie_muza-obraz.png",
+  "zrodlo": "film_kadry/03_ladowanie_muza-obraz.png",
+  "sha256": "d25ef06dd9c8b1ce98e153dfb9766807ba05561d94ff4e1572f2de3dcd219ef7"
+ },
+ {
+  "nowy": "04_ladowanie_muza-real.png",
+  "zrodlo": "film_kadry/04_ladowanie_muza-real.png",
+  "sha256": "51d8f184b9fb58240f02943005789f702250e24de1036d62e86ec82c89cbc908"
+ },
+ {
+  "nowy": "05_zwrotka1_kochanowski.png",
+  "zrodlo": "film_kadry/05_zwrotka1_kochanowski.png",
+  "sha256": "e06dd3a7169a58adfa2de6f510ed3f5667ebf041163c2c49ea943929d024eb83"
+ },
+ {
+  "nowy": "06_zwrotka1_katedra.png",
+  "zrodlo": "film_kadry/06_zwrotka1_katedra.png",
+  "sha256": "d024d73894a68c4365e8c2576a05f87d0fd9528c62330a179be99d7283a0b88f"
+ },
+ {
+  "nowy": "07_zwrotka1_judah.png",
+  "zrodlo": "film_kadry/07_zwrotka1_judah.png",
+  "sha256": "ed7a5379ff4a3d62a4087c9452d8c3c6c8d62922ff092c33ea3fb45fb27ebe04"
+ },
+ {
+  "nowy": "08_zwrotka1_kajdany.png",
+  "zrodlo": "film_kadry/08_zwrotka1_kajdany.png",
+  "sha256": "638c97520780a47fe646b406ffe0c59a2f7f9d5a0946d04f074caae8c6ca49ba"
+ },
+ {
+  "nowy": "09_zwrotka1_rejtan.png",
+  "zrodlo": "film_kadry/09_zwrotka1_rejtan.png",
+  "sha256": "83064b6e6edf6495a57762e70ca84fe5f3f24a03a0050b7154b00c0093cfe990"
+ },
+ {
+  "nowy": "10_refren1_nec-mergitur.png",
+  "zrodlo": "film_kadry/10_refren1_nec-mergitur.png",
+  "sha256": "3fde3864d5eb1fe0af1675c7b47e4be712ae500704f04e752d07b8313df8a8a7"
+ },
+ {
+  "nowy": "11_refren1_pozoga.png",
+  "zrodlo": "film_kadry/11_refren1_pozoga.png",
+  "sha256": "a366140c16132538a175460f493a1303a0367f47bbe5d9085b9c71081fc3f022"
+ },
+ {
+  "nowy": "12_refren1_kucie-dzis.png",
+  "zrodlo": "frames/P-kucie-dzis.png",
+  "sha256": "db52832825153225dde79f2c53d89c3b7d05e32038b8f50014168c7f9dbfcba8"
+ },
+ {
+  "nowy": "13_refren1_nec-mergitur-dlonie.png",
+  "zrodlo": "frames/P-nec-mergitur-dlonie.png",
+  "sha256": "40ab34f3d6c51267343ec97f2619da69c29443521580b465b7756c0b1f086541"
+ },
+ {
+  "nowy": "14_refren1_nec-mergitur-rufa.png",
+  "zrodlo": "frames/P-nec-mergitur-rufa.png",
+  "sha256": "277437f2bb6142b3cda0fa1875c9ec9bf0f218ed69a107f9d02ad5fca31ebeee"
+ },
+ {
+  "nowy": "15_zwrotka2_jesienia.png",
+  "zrodlo": "film_kadry/14_zwrotka2_jesienia.png",
+  "sha256": "0b4345de962cbe879981687b731f784df354b83c3857e3e8ba6599833ef3dbff"
+ },
+ {
+  "nowy": "16_zwrotka2_nauczyciel.png",
+  "zrodlo": "frames/P-nauczyciel.png",
+  "sha256": "783a80c52bcc856181242417657e8e812ab180b352a2bc396cf014a007f5be36"
+ },
+ {
+  "nowy": "17_zwrotka2_stanczyk-1.png",
+  "zrodlo": "film_kadry/15_zwrotka2_stanczyk-1.png",
+  "sha256": "1d9c1af2d7092bd572746d5e0ff4d40022157faf6846e60eef1fb4291c552b4a"
+ },
+ {
+  "nowy": "18_zwrotka2_ogrod-1c.png",
+  "zrodlo": "film_kadry/16_zwrotka2_ogrod-1c.png",
+  "sha256": "a4d66630f85dda73c60ee390b194fef95448705c99bef704217b969e96e9c483"
+ },
+ {
+  "nowy": "19_zwrotka2_babie-lato-1.png",
+  "zrodlo": "film_kadry/17_zwrotka2_babie-lato-1.png",
+  "sha256": "65e3e20df21d098f6436aaf29065a56ed29c218202c7245a1951e14d3f2a55ed"
+ },
+ {
+  "nowy": "20_refren2_powrot-z-balu.png",
+  "zrodlo": "film_kadry/18_refren2_powrot-z-balu.png",
+  "sha256": "6e9dac167190292ad74f8520a7781479df5f8446e93c3e02e0423fc6769575e1"
+ },
+ {
+  "nowy": "21_refren2_szal.png",
+  "zrodlo": "film_kadry/19_refren2_szal.png",
+  "sha256": "5e30914bcfdaa6cad95d8a8d68427cc7cdb12e63c3517a334fa88f1dee4a2cbc"
+ },
+ {
+  "nowy": "22_refren2_kucie-dzis-tarcza.png",
+  "zrodlo": "frames/P-kucie-dzis-tarcza.png",
+  "sha256": "dd35ef401a3bdbcac704c881363b3729f0ce9fc362cf70222e75a6440e0579e8"
+ },
+ {
+  "nowy": "23_refren2_fortepian.png",
+  "zrodlo": "film_kadry/12_refren1_fortepian.png",
+  "sha256": "207c5c54b258c6a29c229075b602f025ff72b7e164747158c3e3f20750b270f2"
+ },
+ {
+  "nowy": "24_refren2_fortepian-dzis.png",
+  "zrodlo": "film_kadry/13_refren1_fortepian-dzis.png",
+  "sha256": "19c008186a97f3b6a188905f1918fb76ec6b737d0c7bb081295aaa9bef0252eb"
+ },
+ {
+  "nowy": "25_refren2_natchnienie.png",
+  "zrodlo": "film_kadry/20_refren2_natchnienie.png",
+  "sha256": "782731c0ab75c71ed4e415c83a47ba5f9aa0fb9cc85ccada1cf7f838d19e2c5d"
+ },
+ {
+  "nowy": "26_refren2_natchnienie-dzis.png",
+  "zrodlo": "frames/P-natchnienie-dzis.png",
+  "sha256": "7aa2e37d48dfb74654cc22db31782fa12de5d1a0b82d3ec575980dd95f586f49"
+ },
+ {
+  "nowy": "27_bridge_parasolka.png",
+  "zrodlo": "film_kadry/21_bridge_parasolka.png",
+  "sha256": "770279659e300335b840ae28ad733a06770bee2d66beba15bcfb5c49ab08134e"
+ },
+ {
+  "nowy": "28_bridge_chryzantemy.png",
+  "zrodlo": "film_kadry/22_bridge_chryzantemy.png",
+  "sha256": "ead2be9ef37a5b9fc0f4ed07b885caacda64c54017f3cefea6a17c84eaf56da4"
+ },
+ {
+  "nowy": "29_bridge_szachy.png",
+  "zrodlo": "film_kadry/23_bridge_szachy.png",
+  "sha256": "5b304249bcede3e2940737b5327aa7ac3a322cc3af2d48e0418b9ddd3e2287af"
+ },
+ {
+  "nowy": "30_refren3_kazanie.png",
+  "zrodlo": "film_kadry/24_refren3_kazanie.png",
+  "sha256": "e388f22b534e9758eff5a2b96c39149388338471ed1906bd55883913231249eb"
+ },
+ {
+  "nowy": "31_refren3_thanatos.png",
+  "zrodlo": "film_kadry/25_refren3_thanatos.png",
+  "sha256": "d47dc2a66bcf7cd3c77a7ba0f34a44e96d2563ef76f7df79f738de0ba4d86c92"
+ },
+ {
+  "nowy": "32_refren3_stanczyk-2.png",
+  "zrodlo": "film_kadry/26_refren3_stanczyk-2.png",
+  "sha256": "9226abf6832b5ddd0816057a680c656c2af5f9dc5a2b2f551ef6ad07b8597765"
+ },
+ {
+  "nowy": "33_refren3_tama.png",
+  "zrodlo": "frames/P-tama.png",
+  "sha256": "7b67030c38061ffc4b053394e44103a0a445aac56e124ad5b3426c12b7be5ca8"
+ },
+ {
+  "nowy": "34_refren3_ekran.png",
+  "zrodlo": "film_kadry/27_refren3_ekran.png",
+  "sha256": "a2fb8a3557881c4b3136306a6bc4f027485418d34454f7c32603c860d8de05bf"
+ },
+ {
+  "nowy": "35_refren3_happyend.png",
+  "zrodlo": "film_kadry/28_refren3_happyend.png",
+  "sha256": "08b48ea3f8ef9ebc15d7f0dfae041e97f31b0b6351311a3c307279cf2fa87911"
+ },
+ {
+  "nowy": "36_melodia_babie-lato-2.png",
+  "zrodlo": "film_kadry/29_melodia_babie-lato-2.png",
+  "sha256": "26de783c39d7e83722af0153ff8ba2a325c814295ec5d7d3fc722ecf0d084965"
+ },
+ {
+  "nowy": "37_melodia_ogrod-wazka.png",
+  "zrodlo": "film_kadry/30_melodia_ogrod-wazka.png",
+  "sha256": "b29bfa9f6bb53633558a23d1619d97868314f83b905a4db20fc23e59ab5cb58d"
+ },
+ {
+  "nowy": "38_melodia_ogrod-kopuly.png",
+  "zrodlo": "film_kadry/31_melodia_ogrod-kopuly.png",
+  "sha256": "5a35681322dc8ec0164287ed2aec0cf200b67ec0513e8b464ec26bc9d9b9e250"
+ }
+]

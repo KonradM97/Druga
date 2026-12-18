@@ -1,0 +1,29 @@
+{
+ "still": "P-pozoga",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:50:12",
+ "prompt": "A cinematic wide film still in full colour that restages, faithfully, the composition and mood of the monochrome drawing in the second image (Grottger's Conflagration, from the cycle War) as a dark colour photograph, widened to 16:9, without the arched top edge. Night on a rocky hillside above a burning town: on the left, the woman on the reference sheet in the first image sits on a rock exactly like the guardian figure in the drawing: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob with the one clay-orange streak, and her eight-pointed star clip catching the light so that it glows softly like the small star above the guardian's brow. She wears a long, flowing, pale ivory classical draped gown and mantle and simple sandals, as in the drawing. She leans her head on her raised hand, elbow up, and looks down with grief and tenderness at the young man lying against her knees. He is a grown man of about 25 with dark tousled hair in a dark worn cloak and boots, exhausted, half-lying on the rocks with his head resting at her side, looking up at her. Behind them, across the valley, the town is burning: houses and church-less roofs on fire, tall poplars, thick smoke rising into the sky, sparks and flares arcing through the night, and a long line of small dark silhouettes of people fleeing along the road below the town, carrying bundles. A rolled paper scroll lies on the rocks in the foreground. Colour palette: dark and dramatic, deep charcoal blues and smoky greys in the night and the rocks, the fire glowing in deep ember red and amber across the smoke, her ivory gown catching the cool moonlight on one side and the warm firelight on the other. Moody, painterly, like an old master night scene. Shot on 35mm film, fine grain. Natural anatomy. Only one woman appears. Nothing on her orange except the streak and the clip. No text, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/pozoga.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "k2pk7s6df1rmy0d2cvf83twg50",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 43.082833062,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 43.099439905,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

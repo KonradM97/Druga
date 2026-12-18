@@ -1,0 +1,1 @@
+Wideo z GPT 6.3: montaz/Srebrne-wazki.mp4 (1600x900, 30 kl./s, 4 s) z klatki 39. W filmie przez tools/k38_39_koniec.py -> montaz/k38_39_koniec_v1.mp4 (164,0-168,0 + stop-klatka do 172,4; napis 'Pomóż utrzymać ludziom ster!' od 166,0, QR od 167,4). Higgsfield odrzucal klatke 39 filtrem (najpewniej 'mechaniczne wazki/drony' w tekscie).

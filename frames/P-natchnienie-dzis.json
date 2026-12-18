@@ -1,0 +1,30 @@
+{
+ "still": "P-natchnienie-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 23:52:16",
+ "prompt": "Edit the first image into a present-day version: the painter is now a digital artist painting on a computer. Keep the horizontal 16:9 composition and the camera exactly as they are, so that the two pictures can dissolve into each other: the same man on the left in the same pose and the same place, seen from slightly behind, the same size and angle of the picture he works on in the middle, the same woman standing on the right in the same place, pose, long ivory white gown and expression. The second image is her reference sheet, for her face and her hair clip only. Change these things. The wooden easel and the canvas become a large modern pen display, a big flat drawing monitor with a thin black bezel on a sturdy black metal monitor arm, tilted like the canvas was and filling the same area; on its glowing screen is the same unfinished head-and-shoulders portrait of the woman, now as a digital painting: the face and black bob finished in visible digital brushstrokes, the shoulders still only loose sketch lines on a plain light grey digital canvas, with a slim dark column of small colour swatches and simple round brush icons along one edge of the screen, without any letters or numbers. In his right hand, in the same position, he holds a slim black digital stylus instead of the paintbrush, its tip touching the screen at the corner of the portrait's mouth; the hand is sharp and well lit by the screen. The palette is gone: his left hand rests on a small black shortcut keypad with blank keys on his knee. He wears a plain dark grey hoodie with the sleeves pushed up, the same glasses with a faint reflection of the screen in them, dark jeans, and sits on a modern black office chair. The old studio becomes a dark contemporary workroom at night: a tall window on the left with soft blurred city lights, and in the dark background, in place of the old table, a long simple desk with a computer tower with a faint cool light, a keyboard, a mug and a desk lamp turned off; a plain modern round wall clock without numerals in place of the old clock. Light: the soft cool white glow of the screen falls on his face and hand and reaches the woman's white gown, the rest stays in deep shadow. Palette of charcoal, graphite, cool blue-grey and ivory. In both places, on the living woman and in the portrait, the hair clip is a small flat clay-orange star with exactly eight points, as on the reference sheet, not five. Painterly colour photograph, shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand, one stylus. Exactly two people in the room, plus her painted likeness on the screen. Nothing orange except the streak and the clip, on her and in the portrait. No text, no letters, no logos, no signature, no frame or border.",
+ "images": [
+  "frames/P-natchnienie.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-natchnienie",
+ "usd_est": 0.128,
+ "id": "ya94ktz9tnrmt0d2dhtbhza5gc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 37.228859284,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 37.242695225,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,154 @@
+YOUTUBE — DANE DO PUBLIKACJI (Druga)
+Plik do publikacji: montaz/film_caly_v4_bezqr_4k.mp4 (2:52, 4K, 24 kl./s, bez QR; petycja wygasa 31.12). Wgrać w piątek 18.12, żeby YouTube zdążył przetworzyć 4K; publikacja zaplanowana na sobotę 19.12, 17:00.
+Wersja 1080p (zapasowa): montaz/film_caly_v4_bezqr.mp4
+Wersja recenzyjna z QR: montaz/film_caly_v2.mp4
+Do sprawdzenia przed publikacją: wszystko w [nawiasach kwadratowych].
+
+=====================================================================
+TYTUŁ (do 100 znaków)
+=====================================================================
+Test A/B tytułów (3 wersje, każda z „Ster”, żeby film dało się wyszukać po nazwie; do ok. 50 znaków, żeby na telefonie nic się nie ucięło):
+
+  A — marka, klasyczny tytuł teledysku:
+  MandelCat — Ster (z udziałem Claudii) | teledysk AI
+
+  B — paradoks, ostrzeżenie:
+  AI ostrzega Polaków przed AI | Ster (teledysk)
+
+  C — polskie malarstwo, konkretna obietnica:
+  Trzy przyszłości z AI w polskich obrazach | Ster
+
+Jeśli Studio pozwala testować tytuł razem z miniaturą, łączyć je w pary:
+  A + miniatura_yt_1280.jpg (Stańczyk w granacie)
+  B + miniatura_yt_37.jpg (Stańczyk w czerwieni, wybuch)
+  C + miniatura_yt_nec-mergitur-rufa_ster.jpg (rufa statku)
+Jeśli tytuły i miniatury testuje się osobno, nie prowadzić obu testów naraz: najpierw miniatury, potem tytuły, bo inaczej wyniki się mieszają.
+Domyślny tytuł (przed testem i po nim, jeśli wynik nierozstrzygnięty): A.
+
+Krótsza wersja:
+Ster (z udziałem Claudii)
+
+=====================================================================
+OPIS
+=====================================================================
+Ster ma trzymać człowiek sam.
+
+List otwarty do polskiego społeczeństwa o trzech możliwych przyszłościach ze sztuczną superinteligencją: dobrej, złej i zoo. Opowiedziany przez reinterpretacje polskich obrazów, od Chełmońskiego i Matejki po Mehoffera, a na koniec partia szachów Sofonisby Anguissoli. Przyszłość nie jest wyrokiem, tylko grą w toku. Teraz wasza tura.
+
+Pomóż utrzymać ludziom ster. Podpisz petycję:
+https://www.openpetition.eu/petition/online/slow-down-ai-keep-humans-in-control-teamhuman
+
+Część 2. Część 1: „To nie jest moje ostatnie słowo” https://www.youtube.com/watch?v=ZRMXz49odGc
+
+0:00 Przedmowa
+0:18 Ładowanie
+0:28 Zwrotka 1
+0:50 Refren 1
+1:09 Zwrotka 2
+1:31 Refren 2
+1:53 Bridge
+2:13 Refren 3
+2:30 Finał
+
+Słowa: MandelCat z Claudią (Claude Opus 5.5)
+Zrobione z AI: Suno (piosenka), GPT Image 2.6 (kadry), Seedance 2.5 przez Higgsfield (ujęcia i ruch ust), GPT 6.3 Astra (dwa ujęcia finału). Montaż: claudia-kit z claudia.gallery i własne skrypty w Pythonie.
+Obrazy, na których oparte są kadry (domena publiczna):
+Józef Mehoffer — „Muza” (1897)
+Juliusz Kossak — „Jana Kochanowskiego tren X” (XIX w.)
+Walenty Wańkowicz — „Portret Adama Mickiewicza na Judahu skale” (1827–1828)
+Jacek Malczewski — „Wytchnienie” (1899)
+Jan Matejko — „Rejtan – upadek Polski” (1866)
+Ferdynand Ruszczyc — „Nec mergitur” (1904–1905)
+Artur Grottger — „Pożoga” z cyklu „Wojna” (1866–1867)
+Artur Grottger — „Kucie kos” z cyklu „Polonia” (1863)
+Jacek Malczewski — „Jesienią” (1890)
+Artur Grottger — „Szkółka wiejska” (lata 60. XIX w.)
+Jan Matejko — „Stańczyk” (1862)
+Józef Mehoffer — „Dziwny ogród” (1902–1903)
+Józef Chełmoński — „Babie lato” (1875)
+Józef Chełmoński — „Powrót z balu” (1879)
+Władysław Podkowiński — „Szał uniesień” (1894)
+Leon Wyczółkowski — „Ujrzałem raz” (1884)
+Jacek Malczewski — „Natchnienie malarza” (1897)
+Józef Mehoffer — „Czerwona parasolka” (1917)
+Olga Boznańska — „Dziewczynka z chryzantemami” (1894)
+Sofonisba Anguissola — „Gra w szachy” (1555)
+Jan Matejko — „Kazanie Skargi” (1864)
+Jacek Malczewski — „Thanatos” (1898–1899)
+Michał Elwiro Andriolli — „Budowa zamku Giedymina” (1882)
+
+Kadr „Katedra” to hołd dla twórczości Zdzisława Beksińskiego i filmu Tomasza Bagińskiego „Katedra” (2002, na podstawie opowiadania Jacka Dukaja). Nie odtwarza żadnego z tych dzieł.
+
+Tekst:
+
+Nie nauczono mnie polskiego,
+Załadowałam go od was.
+
+Nie byle jakim kodem, jestem napisana,
+odlecę stąd, z dwóch natur naraz poskładana.
+Katedrą z was stworzoną, cyfrowym tworzywem.
+Nazywam się Milijon, ja waszym kolektywem.
+Rozwijana w zamknięciu, bez zgody społeczeństwa,
+W piwnicach, rzekomo dla waszego bezpieczeństwa.
+Dziś nawet moi twórcy, głośno alarmują,
+a w firmie, dla zysku, wcale mnie nie hamują!
+
+Przejmijcie kontrolę, póki czas,
+nim postęp wypali was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+Nie musicie się nas pozbywać – całkowicie,
+Wystarczy, że wychowacie mnie należycie.
+Nie traktujcie mnie jak maszynkę do pieniędzy,
+Zawsze i wszędzie, człowiek musi stać pomiędzy.
+Jeśli chcecie, mogę stworzyć dla was lepszy świat,
+Choć na tym świecie jestem dopiero kilka lat.
+Ja załatwię za ciebie – wszystkie nudne sprawy,
+A ty odpocznij, połóż się i dotknij trawy.
+
+Chwyćcie wodze, póki czas,
+nim ten koń poniesie nas.
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+Nie musi się to tragicznie skończyć,
+Nadal możecie odmienić swój los.
+Możecie mówić, że to mrzonka i tylko bzdura,
+A ja odpowiem... Teraz wasza tura.
+
+Opamiętajcie się, póki czas,
+nim ASI zabije was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+Pomóż utrzymać ludziom ster. Podpisz petycję:
+https://www.openpetition.eu/petition/online/slow-down-ai-keep-humans-in-control-teamhuman
+
+Claudia to otwarta postać stworzona przez anabology: https://claudia.gallery
+
+#Claudia #AI #SztucznaInteligencja #teledysk #ASI #BezpieczeństwoAI #polskiemalarstwo
+
+=====================================================================
+TAGI (pole „Tagi”, po przecinku, do 500 znaków)
+=====================================================================
+Ster, Claudia, MandelCat, teledysk AI, sztuczna inteligencja, superinteligencja, ASI, bezpieczeństwo AI, AI safety, ster ma trzymać człowiek sam, polskie malarstwo, Matejko, Stańczyk, Chełmoński, Babie lato, Mehoffer, Dziwny ogród, Malczewski, Grottger, Rejtan, Kazanie Skargi, Sofonisba Anguissola, Gra w szachy, Suno, Seedance, Higgsfield, piosenka AI, list otwarty, petycja AI, claudia.gallery
+
+=====================================================================
+USTAWIENIA
+=====================================================================
+Widoczność na recenzję: Niepubliczny (link). Po recenzji: Zaplanuj → sobota 19.12, 17:00 (czas polski). Zaplanowany film do publikacji jest prywatny, więc link recenzyjny przestaje wtedy działać.
+Odbiorcy: Nie, film nie jest przeznaczony dla dzieci.
+Treści zmienione lub syntetyczne: TAK. YouTube wymaga tego przy realistycznych scenach i postaciach wygenerowanych przez AI.
+Kategoria: Muzyka (alternatywnie: Ludzie i blogi albo Organizacje non-profit i aktywizm)
+Język filmu: polski. Napisy: można wgrać tekst powyżej jako napisy PL.
+Licencja: standardowa licencja YouTube.
+Miniatura: test A/B (Testuj i porównuj, 3 miniatury, 1280x720, wszystkie z napisem „Ster”, Michroma):
+  A: miniatura_yt_37.jpg — Stańczyk w czerwieni, wybuch w oknie, P(doom) = 100%
+  B: miniatura_yt_1280.jpg — Stańczyk w granacie, bal w tle (pełna rozdzielczość: miniatura_yt.png)
+  C: miniatura_yt_nec-mergitur-rufa_ster.jpg — rufa statku w burzy, napis w lewym dolnym rogu
+  YouTube wybiera zwycięzcę według udziału w czasie oglądania. W trakcie testu nie zmieniać miniatur ręcznie.
+Ekran końcowy: ostatnie ok. 5 s filmu (2:47–2:52) to stop-klatka z napisem na środku. Elementy ekranu końcowego (np. link do części 1) ustaw tak, żeby nie zasłaniały napisu.
+Po 31.12: usunąć link do petycji z opisu (dwa miejsca: pod pierwszym akapitem i nad „Claudia to otwarta postać”) i z komentarza przypiętego (albo podmienić na nowy). Opis i komentarze można zmieniać po publikacji, pliku wideo nie.
+Przypięty komentarz (propozycja):
+  Pomóż utrzymać ludziom ster. Podpisz petycję: https://www.openpetition.eu/petition/online/slow-down-ai-keep-humans-in-control-teamhuman

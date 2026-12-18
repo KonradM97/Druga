@@ -1,0 +1,29 @@
+{
+ "still": "P-muza-obraz",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:38:47",
+ "prompt": "A faithful repainting of the oil painting in the second image, Mehoffer's Muse, in exactly its style: loose, confident oil brushwork on canvas, flat simplified areas of colour, a dark green birch grove at dusk with white birch trunks, a pale yellow-green evening sky, a strip of sunset glowing orange over a lake behind the trees, oak leaves and a purple thistle with a white seed head in the foreground, the same full-length composition and pose: a woman in a long, loose, flowing white gown with wide sleeves and white sandals steps forward, her right arm raised high, reaching toward the trees, her head tilted up, looking up and away. Paint the woman as the woman on the reference sheet in the first image: her face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, painted in Mehoffer's brushwork but clearly recognisable, her lips slightly parted as if about to sing; a slim wreath of dark blue flowers sits on her black bob behind her bangs, as the dark blue wreath in the painting, leaving the bangs, the one clay-orange streak and the star clip visible; nothing else on her orange. In place of the turquoise lyre she holds against her hip a vintage silver stage microphone, held in her lowered left hand the way the Muse holds her lyre, with the same long turquoise silk ribbon tied to it in a bow and trailing down along her gown. Keep the painting's palette of whites, dark greens, turquoise and the orange strip of sunset. No frame, no colour chart, no signature, no text.",
+ "images": [
+  "refs/sheet.png",
+  "refs/muza.jpg"
+ ],
+ "aspect_ratio": "3:4",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "mttg794615rmt0d2csk98q54e0",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 41.711860115,
+  "resolution_target": "3:4",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 41.729126211,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

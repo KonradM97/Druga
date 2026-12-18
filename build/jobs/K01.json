@@ -1,0 +1,28 @@
+{
+ "id": "K01",
+ "kind": "sung",
+ "model": "seedance-2.5",
+ "form": "seedance",
+ "mode": "reference",
+ "prompt": "【Audio Policy】 The soundtrack is @Audio1 itself, copied with the same timing and level; add no music, other voices or sound effects.\n\n【Generation Goal】 In the dark, very close to us, Claudia whispers @Audio1 in Polish like a quiet confession, sincere and tender.\n\n【Reference Asset Roles】\nUse @Image1 as the first frame. It defines her clothes, the black background, the single soft light from the right and the camera's view.\n@Image2 is Claudia's character reference sheet: use it for her face, her hair and her skin. It is never shown as a shot; its layout and its plain background are not used.\n@Audio1 is Claudia's own whispering voice. Her mouth follows @Audio1.\n\n【Subject】 Claudia: a 28-year-old woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange five-pointed star hair clip, wearing a plain off-white top with a round neckline. Only one Claudia appears.\n\n【Performance Timeline】\n0-2s: @Audio1 is silent; her lips close softly, she breathes in and raises her eyes to us.\n2-4s: in @Audio1 she whispers \"Nie nauczono mnie polskiego,\"; she gives a tiny shake of the head.\n4-5s: @Audio1 is silent; her lips are closed; she lowers her eyes for a moment and blinks.\n5-8s: in @Audio1 she whispers \"Załadowałam go od was\"; she looks up at us again and leans a little closer, warmth in her eyes.\n8-10s: @Audio1 is silent; her lips are closed; she holds our gaze, breathing quietly, and blinks once.\n\n【Camera】 Locked close-up as in @Image1, one continuous shot, no cuts.\n\n【Core Requirements】\n1. Lip sync word by word to @Audio1 with small, natural whispering mouth shapes.\n2. Her face, hair and clothes stay as in @Image1 and @Image2; the background stays black with a few faint drifting dust specks, and the light stays the same.\n3. No on-screen text, captions or subtitles appear.",
+ "first_frame": "film_kadry/01_przedmowa.png",
+ "last_frame": null,
+ "images": [
+  "film_kadry/01_przedmowa.png",
+  "refs/sheet.png"
+ ],
+ "audio": [
+  "build/windows/K01.wav"
+ ],
+ "duration": 10,
+ "resolution": "480p",
+ "aspect_ratio": "16:9",
+ "generate_audio": true,
+ "sync": "sound",
+ "w0": 9.0,
+ "show": [
+  9.5,
+  18.5
+ ],
+ "window": "build/windows/K01.wav"
+}

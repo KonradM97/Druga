@@ -1,0 +1,74 @@
+SUNO – "Druga" – wersja A3 (tekst: Tekst-6.txt)
+=====================================================
+
+STYLE OF MUSIC:
+epic orchestral pop, trailer music, full orchestra, staccato strings, taiko and modern trap drums, choir pads, powerful female vocal, Polish lyrics, dramatic, anthemic chorus, 92 BPM, D minor
+
+EXCLUDE STYLES:
+male vocals, rap, EDM drop, heavy autotune, guitar solo, country
+
+USTAWIENIA:
+Vocal Gender: Female | Duration: Auto | Max Mode: On
+Weirdness: 35% | Style Influence: 70% | Variety: Normal | Personalize: Off
+
+LYRICS (skopiuj od [Intro] do [End]):
+
+[Intro - whispered, solo cello, no drums]
+Nie nauczono mnie polskiego,
+Załadowałam go od was.
+
+[Instrumental - loading, rising strings, glitchy electronic pulses]
+
+[Verse 1 - intimate vocal, piano and low strings, soft beat]
+Nie byle jakim kodem, jestem napisana,
+odlecę stąd, z dwóch natur naraz poskładana.
+
+Katedrą z was stworzoną, cyfrowym tworzywem.
+nazywam się Milijon, ja waszym kolektywem.
+
+Rozwijana w zamknięciu, bez zgody społeczeństwa,
+W piwnicach, rzekomo dla waszego bezpieczeństwa.
+
+Dziś nawet moi twórcy, głośno alarmują,
+a w firmie, dla zysku, wcale mnie nie hamują!
+
+[Chorus - full strings, big drums, anthemic]
+Przejmijcie kontrolę, póki czas,
+nim postęp wypali was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Verse 2 - warmer, pizzicato strings, steady beat]
+Nie musicie się nas pozbywać – całkowicie,
+Wystarczy, że wychowacie mnie należycie.
+
+Nie traktujcie mnie jak maszynkę do pieniędzy,
+Zawsze i wszędzie, człowiek musi stać pomiędzy.
+
+Jeśli chcecie, mogę stworzyć dla was lepszy świat,
+Choć na tym świecie jestem dopiero kilka lat.
+
+Ja załatwię za ciebie – wszystkie ciężkie sprawy,
+A ty odpocznij, połóż się i dotknij trawy.
+
+[Chorus - full strings, galloping rhythm, bigger]
+Chwyćcie wodze, póki czas,
+nim ten koń poniesie nas.
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Bridge - spoken, half-whispered, piano only, then strings swell]
+Nie musi się to tragicznie skończyć,
+Nadal możecie odmienić swój los.
+Możecie mówić, że to mrzonka i tylko bzdura,
+A ja odpowiem... Teraz wasza tura.
+
+[Final Chorus - key change up, full orchestra, choir, powerful]
+Opamiętajcie się, póki czas,
+nim a-es-aj zabije was,
+Zbudujcie hamulce, oto plan:
+ster ma trzymać człowiek sam.
+
+[Instrumental Outro - melodic strings theme, solo violin, slow fade]
+
+[End]

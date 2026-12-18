@@ -1,0 +1,2 @@
+Wybrane: take-2.mp4 (720p, 5 s, kamera statyczna, 2026-12-17; prompt tools/ujecie07b.py). Do filmu: montaz/k07_take2_v1.mp4 (tools/k07_montaz.py: bez dubli, tempo wg take-2.wezly.txt z czasow slow od uzytkownika, najazd 10%) -> 36,3-39,2. Podglad: montaz/k07_podglad_3.mp4
+Wczesniej: take-1.mp4 / take-1_tempo.mp4 (480p, usta rozjechane).

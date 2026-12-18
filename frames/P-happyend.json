@@ -1,0 +1,29 @@
+{
+ "still": "P-happyend",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 23:59:30",
+ "prompt": "A warm, calm present-day film still, 16:9, a quiet happy ending. A bright, simple modern room in soft morning daylight from a large window: light wooden floor, a few green plants, a bookshelf, a mug of coffee on a low table. On the left, seated comfortably in an armchair and seen in three-quarter view facing right, is the researcher who lies across the doorway in the second image: the same man of about 35, the same face, hair and build, now rested and at peace, in a clean, neatly buttoned white shirt with the sleeves rolled up and dark trousers, the blank ID badge on a lanyard. He holds a tablet on his knee, its screen turned slightly toward the camera, showing simple calm charts: a smooth rising green line graph and a few steady bar charts in soft colours, no readable numbers or words. He looks up from the tablet at the woman opposite him with a genuine, warm, relieved smile, the smile of someone whose fight turned out well. On the right, standing opposite him a couple of steps away and seen in three-quarter view facing left, is the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob, heavy bangs, the one clay-orange streak and the star clip clearly visible. She wears a simple, elegant white long-sleeved dress. She looks back at him with a calm, gentle, quietly glad expression, a soft closed-lip smile, not a big grin, her hands loosely clasped in front of her. Both are clearly in the same room, at eye contact. Soft natural light, gentle contrast, slightly muted warm colours, shot on 35mm film, fine grain, shallow depth of field. Natural anatomy, five fingers on each hand. Only these two people appear. Nothing on her orange except the streak and the clip. No text, no logos, no brand names.",
+ "images": [
+  "refs/sheet.png",
+  "frames/P-rejtan-dzis-e2.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "bhzzgzmc1srmt0d2dhxt6pt2g8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 34.434228145,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 34.44847034,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

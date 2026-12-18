@@ -1,0 +1,30 @@
+{
+ "still": "P-nec-mergitur-rufa",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 10:38:23",
+ "prompt": "A cinematic wide film still, horizontal 16:9, that restages as faithfully as possible the oil painting in the second image (Ruszczyc's Nec Mergitur, 1904-05), keeping its viewpoint, composition, colours and thick painterly light, as a dark, painterly colour photograph, only widened at the sides with more sea and sky. As in the painting, we are low on the water behind the ship and look up at its stern: the fantastic old galleon, right of centre, rides over the crest of an enormous swell and sails away from us into the night; its high, rounded, richly carved golden stern with glowing windows, garlands and hanging chains, the three big ornate lanterns on top, the dark hull, the masts and the huge glowing crimson sails with faint gold embroidery; in the foreground the massive dark rolling waves in deep green, violet and black, the pale foaming wake running from the stern toward us, red reflections of the sails on the water; on the left the night sky with falling curtains of blue, violet and green points of starlight. The large wooden rudder is visible at the foot of the stern, cutting the foam. One thing is added: on the open top deck of the stern, just below and between the three lanterns, above the carved golden rail, two people stand, seen from behind, small in the great picture but clearly readable against the lit crimson sail: the same two people as in the third image. In the centre the man with short dark greying hair in the navy-blue waterproof jacket, his back to us, feet apart, both arms spread wide, holding the big round wooden ship's wheel with both hands, the upper half of the wheel and its spokes visible in front of him. A step to his left stands the woman from the first and third images, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, seen from behind with her face turned slightly toward him in profile, her black bob and her long white gown blown by the wind, her hands empty, away from the wheel. Lantern gold outlines both figures, and her white gown is a small bright accent. Nobody else is on board. Keep the painting's rich palette of crimson, old gold, deep sea green and night violet. Shot on 35mm film, fine grain, spray in the air. Exactly two people. One ship, one wheel. Nothing orange except the woman's streak and clip and the lantern light. No text, no signature, no logos, no flags, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/nec_mergitur.jpg",
+  "frames/P-nec-mergitur.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "e5zwxnw2kdrmr0d2dv28968dhc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 47.905253913,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 47.977268061,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

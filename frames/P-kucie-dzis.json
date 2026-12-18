@@ -1,0 +1,29 @@
+{
+ "still": "P-kucie-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 09:04:21",
+ "prompt": "A cinematic wide film still in full colour that restages the composition, poses, light and energy of the monochrome drawing in the second image (Grottger's Forging of the Scythes, 1863) in the present day, as a dark, painterly colour photograph, widened at the sides to a horizontal 16:9 frame, without the arched top edge. A present-day metal workshop at night with old heavy timber ceiling beams, brick walls, hand tools hanging on a rack, a steel workbench and a modern gas forge glowing on the far left. In the centre, on a big anvil, lies the thing they are forging together: one large round car brake disc, clearly recognisable, flat, with a raised hub in the middle and a ring of small holes, glowing yellow-white to deep red with heat, the brightest point of the frame, sparks bursting from it and lighting every face from below. Around it, in the same places and poses as in the drawing, ordinary, invented present-day men: right of the anvil, seen from the side in a wide lunging stance, a bearded man of about 40 in a worn grey T-shirt, leather apron, jeans and work boots, holding the disc by its edge with long steel tongs in one hand and raising a hammer high in the other; behind the anvil on the left, a man of about 30 in a dark T-shirt and leather apron with both arms raised above his head, swinging a sledgehammer; on the far left, seen from behind, a man in work overalls at the forge. In place of the soldiers, people of today: behind the anvil in the centre, a standing man of about 35 in a shirt with rolled sleeves and glasses, an engineer, one hand on his hip, the other holding a long rolled paper plan upright; on the right, seated on a stool and leaning forward, an older man of about 65 in a tweed jacket and scarf, a teacher, watching the disc intently. At the back on the right, an open door with two men looking out into the night. In the background on the left, exactly where the hooded woman stands in the drawing, stands the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, the streak and the star clip visible, in a simple long white wool coat. She stands back from the work, her empty hands folded, and watches them calmly and gravely, the glow of the metal on her face and coat. In the foreground a wooden water bucket, hammers lying on the floor, and a few finished dark steel brake discs stacked where the finished blades lie in the drawing. There are no weapons, no blades and no uniforms anywhere. Palette of charcoal, umber, steel grey and the deep red-gold of hot metal. Shot on 35mm film, fine grain. Natural anatomy, two arms and five fingers on each hand, each hammer with one head. Only one woman appears. No text, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/Kucie_kos_(5579011).jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "kefdt5kke1rmy0d2dsqad7pgrc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 43.224678436,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 43.262034282,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

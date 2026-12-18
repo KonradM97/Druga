@@ -1,0 +1,29 @@
+{
+ "still": "P-ekran-g",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-14 14:57:19",
+ "prompt": "Edit the first image, a photograph. Keep the room, the man, his curly hair, headphones, plaid shirt, chair, both hands, the keyboard, the mouse, the white enamel mug, the lamp, the window, the curtain, the bed, the plant, the bookshelf, the wooden desk, the light and the camera exactly as they are. Change only the screens on the desk. Remove the small open laptop completely; nothing stands in its place. Move the two flat monitors together into the middle of the desk so that they stand side by side as one dual-monitor setup, their inner edges touching with only the two thin black bezels between them, the same size and the same height, each angled very slightly inward toward the man. The pair is centred above the keyboard, to the right of the man's head: the whole of both monitors is visible and unobstructed, and his head and headphones do not cover any part of either screen. Each monitor stands on its own slim black stand on the desk behind the keyboard, with a few thin cables behind. Where the laptop and the monitors used to be there is now just the plain plaster wall with the same warm lamp light and the bare wooden desktop. Both screens show nothing but one perfectly flat, uniform, solid pure blue, the same saturated blue from edge to edge, with no image, no text, no gradient and no reflections. Exactly two screens in the picture, no laptop, no tablet, no phone. No text, no logos, no brand names anywhere.",
+ "images": [
+  "frames/P-ekran-b.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-ekran-b",
+ "usd_est": 0.128,
+ "id": "917h8fq1pdrmr0d2em7aagf300",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 30.306626826,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 30.354204264,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

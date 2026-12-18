@@ -1,0 +1,29 @@
+{
+ "still": "P-thanatos",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:19:41",
+ "prompt": "A cinematic film still that restages, faithfully, the composition, light and mood of the oil painting in the second image, Malczewski's Thanatos, as a photograph, widened to 16:9 with more of the same garden and wall at both sides: the dark red-brown wooden wall of an old manor house with a mossy roof, big lilac bushes in full pink, mauve and pale blue bloom, an open window on the left with lace curtains where a white-haired old man leans his head and arms on the sill, looking out calmly, almost with relief; flower beds with white and yellow flowers, a brass basin, clay flower pots, a stone column on the right and a small black-and-white dog by the door; a wet reddish earth path in the foreground. In the place of the figure of Death walks the woman on the reference sheet in the first image, seen from behind, walking slowly away from the camera toward the house and the window, exactly where the figure stands in the painting. She wears a full-length, long-sleeved gown of flowing blood-red crimson silk that covers her completely, its long train and loose drapery moving in the air behind her like the red cloth in the painting. Over her right shoulder she carries a long old scythe, its curved dark blade arching above her shoulder. Her head is turned just slightly to her left, a three-quarter back view, so that only the edge of her cheek is seen and her face stays hidden; her black bob is smooth and her clay-orange eight-pointed star clip is clearly visible in her hair at the side of her head. Nothing orange on her except the clip and the hair streak. The red of the gown is deep crimson, never orange. Soft overcast spring daylight, rich painterly colour, lush lilac, red, green and brown. Shot on 35mm film, fine grain. Natural anatomy. Only one woman appears. No text, no signature, no logos, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/Malczewski_Thanatos.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "0vpr7apz55rmy0d2cv18cgnr8m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 42.846860169,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 42.862531733,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

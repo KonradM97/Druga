@@ -1,0 +1,30 @@
+{
+ "still": "P-stanczyk-dzis-2",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:59:35",
+ "prompt": "Edit the first image, a photograph: the same room, the same camera, the same woman in the same pose a few minutes later, after everything has happened. She still sits deep in the dark-blue armchair in exactly the same pose, her legs stretched out, her hands folded in her lap, her white and gold stage costume, white tights and boots unchanged, the microphone still lying on the carpet at her feet. She is the woman on the reference sheet in the second image: Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip; the clay-orange streak and the star clip stay visible, nothing else on her orange. Her expression changes: bitter and weary, the look of someone who warned everyone and was not heard, an 'I told you so' face: a faint cynical half-smile at one corner of her closed lips, her eyes open, tired and knowing, a single tear running down one cheek. Not laughing, not grinning: still, bitter, dignified. On the tablet on the glass table the screen now reads exactly: P(doom) = 100% . Through the tall window on the left, the comet's trail now ends over the horizon of the night city: far away behind the skyscrapers a huge atomic mushroom cloud rises in a blinding white-orange glare that lights the sky; the window glass is still intact. The bright room through the doorway on the right is now empty and bathed in red emergency light from flashing red alarm beacons: overturned champagne glasses, a spilled bottle and an abandoned suit jacket on the floor, nobody left. The red alarm light spills through the doorway into her dark room and mixes with the white glare from the window; she sits in that light, alone. Shot on 35mm film, fine grain. No other text anywhere, no logos.",
+ "images": [
+  "frames/P-stanczyk-dzis.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-stanczyk-dzis",
+ "usd_est": 0.128,
+ "id": "5n4cwmcgqnrmy0d2cswrxjz9jc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 34.990734445,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.006151786,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

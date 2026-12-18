@@ -1,0 +1,29 @@
+{
+ "still": "P-natchnienie",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 23:39:29",
+ "prompt": "A cinematic wide film still that takes its studio, easel, light and mood from the second image, a detail of an oil painting (Malczewski's The Painter's Inspiration, 1897), as a dark, painterly colour photograph in a horizontal 16:9 frame: a dim old painter's studio in deep umber and grey-brown shadow, the painter on the left, a tall heavy wooden easel in the middle, a standing woman on the right. One thing is reversed: in the painting the artist is slumped with his face in his hand; here he has raised his head and is painting. The painter, an ordinary, invented present-day man of about 50 with short greying dark hair and glasses, in a paint-stained dark grey knitted sweater with the sleeves pushed up and dark trousers, sits upright on the old wooden chair, leaning toward the canvas, seen in three-quarter view from slightly behind his shoulder so that his concentrated face is visible in profile. His right hand, the sharpest and brightest point of the frame, holds a thin paintbrush and touches its tip to the canvas; his left hand holds a wooden palette. The easel is turned about three-quarters toward the camera so that the painted side of the large canvas is clearly visible: on it an unfinished oil portrait, head and shoulders, of the same woman who stands on the right, her face and black bob finished in visible brushstrokes, her shoulders and the background still only loose charcoal lines on bare primed canvas. On the right, a few steps beyond the easel, stands the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, the streak and the star clip visible. She stands tall and still, posing for her portrait, in a long, draped, long-sleeved ivory white gown with a high neckline, her empty hands relaxed at her sides, a few steps away from the easel. She looks at the painter, calm, attentive, waiting. In the dark background, an empty long table with paint jars and an old tall clock in the gloom. A single soft cool daylight from the upper left falls on the painter's hand, the canvas and her white gown. Palette of umber, grey-brown, old wood, dull gold and ivory. Shot on 35mm film, fine grain. Natural anatomy, five fingers on each hand, one brush in his hand. Exactly two people in the room, the painter and the woman, plus her painted likeness on the canvas. Nothing orange except the streak and the clip, on her and in the portrait. No text, no signature, no logos, no frame or border.",
+ "images": [
+  "refs/sheet.png",
+  "refs/natchnienie_sztalugi.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "7mc32x9kkxrmt0d2dhms5k8h64",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 33.958481171,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 33.973738393,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

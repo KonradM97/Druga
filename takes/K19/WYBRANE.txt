@@ -1,0 +1,2 @@
+Wybrane (wstepnie): take-1.mp4 (720p, 4 s). 0-2,2 s na zywo (81,3-83,5), 2,2-4,0 rozciagniete pod analize (83,5-86,3). Jablko zerwane ok. 1,5 s, potem powoli opuszcza reke; polusmiech od ok. 1 s.
+W filmie: montaz/k19_analiza_v1.mp4 (tools/ogrod_analiza.py): podpis Jozef Mehoffer Dziwny ogrod, analiza od 2,2 s (jablko, niebieski, czerwony, kwiaty), ramki sledzone.

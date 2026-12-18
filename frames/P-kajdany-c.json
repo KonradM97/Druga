@@ -1,0 +1,30 @@
+{
+ "still": "P-kajdany-c",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:16:03",
+ "prompt": "Edit the first image. Keep everything exactly as it is: the woman, her face, hair, streak, star clip, white shirt, her slender hands, the shackles, chain and padlock, the stone table, the notebook, the glass box, the olive-green background and the painterly light. Keep the same silver-haired man in his fifties with the grey cardigan, white shirt, blank ID badge and the tablet held in both hands with its back toward us and its glow on his face. Change only his posture, to match the figure on the right in the second image (the painting): he now leans in close over her right shoulder from behind and to the right, his body bent forward, his head lowered and tilted toward her, nearer to her and partly overlapping the background behind her shoulder, as if peering over her shoulder. But his eyes stay down on the tablet in his hands, not on her; she keeps looking down at the table. Natural anatomy, five fingers on each hand. No text, no logos.",
+ "images": [
+  "frames/P-kajdany-b.png",
+  "refs/malczewski_kajdany.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-kajdany-b",
+ "usd_est": 0.128,
+ "id": "stj107cbyxrmr0d2ctztw2h8zr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 38.656220021,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 38.66961935,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,29 @@
+{
+ "still": "P-parasolka",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 18:05:36",
+ "prompt": "A cinematic medium shot, 16:9, that restages the scene of the painting in the second image (Mehoffer's The Red Parasol, 1917) as a soft, painterly colour photograph, framed closer so that the seated woman is the clear subject and her face is large and well lit: a sunny summer garden on a terrace above a valley, white sandy paths curving between flower beds of red geraniums, pink and purple flowers and clipped green borders, weeping willows and tall trees behind, a pale hazy sky and distant blue hills. On the low white stone ledge of the terrace, in the place of the woman in the painting, sits the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob, heavy bangs, the one clay-orange streak and the star clip clearly visible. She wears a light flowing white summer dress with a soft pale-pink shawl and a long emerald-green silk sash, like the dress in the painting, and holds over her shoulder a large silk parasol in deep scarlet red (red, not orange), its light glowing softly on her. An open book rests on her lap. She has just looked up from the book and turned her face toward the camera, calm and warm, speaking softly, lips slightly parted as if in the middle of a sentence, eyes looking straight into the lens. Framed from the knees up, her face in the upper third, the garden paths and flowers spreading behind her. Bright soft summer daylight, Mehoffer's fresh greens, whites and reds, slightly muted, not oversaturated. Shot on 35mm film, fine grain, shallow depth of field. Natural anatomy, five fingers on each hand. Only one woman appears. Nothing on her orange except the streak and the clip. No text, no signature, no logos.",
+ "images": [
+  "refs/sheet.png",
+  "refs/parasolka.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "3snj8fmzp9rmy0d2dcvvsfrq2m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 33.508073484,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 33.547574996,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

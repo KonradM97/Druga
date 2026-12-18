@@ -1,0 +1,31 @@
+{
+ "still": "P-szachy-c",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 20:22:18",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the woman (the woman on the reference sheet in the second image), her face, her look straight at the viewer, her gown, lace and pearls, the tree, the landscape, the red carpet, the wooden board, its orientation (the light pieces on the near side toward the camera, the dark pieces on the far side), the piece style, the light and the camera. Change only the position and her hand. Set the pieces exactly as in the diagram in the third image, a defence against Scholar's Mate: light (white) pieces: king on e1, queen on h5, rooks on a1 and h1, knights on b1 and g1, bishops on c1 and c4, pawns on a2, b2, c2, d2, f2, g2, h2 and e4. Dark (black) pieces: king on e8, queen on e7, rooks on a8 and h8, knights on c6 and g8, bishops on c8 and f8, pawns on a7, b7, c7, d7, f7, g7, h7 and e5. The dark pawn on f7 is back in place and nothing lies on the carpet beside the board. She plays the dark pieces: her right hand has just set the dark queen down on e7, directly in front of her dark king, guarding the pawn on f7; her fingertips still rest on top of the dark queen. The light queen stands on h5 on the light side of the board, its attack now blocked. Each side has exactly one king and one queen. Natural anatomy, five fingers on each hand. No text, no letters or numbers on the board, no logos.",
+ "images": [
+  "frames/P-szachy-b.png",
+  "refs/sheet.png",
+  "refs/obrona_he7.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-szachy-b",
+ "usd_est": 0.128,
+ "id": "w8qrae2ssdrmr0d2ct7b5jv8tc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 33.941963768,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 33.956241341,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

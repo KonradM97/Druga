@@ -1,0 +1,31 @@
+{
+ "still": "P-stanczyk-dzis-6",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-14 11:14:55",
+ "prompt": "Edit the first image, a photograph. Change only her costume: every piece of the old outfit is gone, the cropped jacket, the bare midriff, the stiff shoulder plates, the tassels, the diamond shapes, the skirt, the hip chain, the tights and the ankle boots. Instead she wears exactly the white parade uniform from the second image, which shows the same woman in the same armchair earlier the same night: the same long white satin tunic with rows of gold braid across the chest, the same high collar, fringed epaulettes, white cord on her right shoulder, cuffs with gold knots, white sash tied at the waist with its gold-fringed ends hanging down, white trousers with the gold stripe and tall white boots, every detail the same, in the same places and the same folds. Take only the uniform from the second image, not its light, its face or its room. The uniform is lit by the light of the first image: warm orange glare from the window on the left and deep red alarm light from the doorway on the right, falling on the white satin and the gold. Keep everything else in the first image exactly as it is, in exactly the same place and size: her head, her face (the woman on the reference sheet in the third image), her bitter knowing half-smile, the tear on her cheek, her gaze, freckles, black bob, orange streak and star clip, her pose, her folded hands, the armchair, the glass table, the tablet with its screen text exactly 'P(doom) = 100%', the mushroom cloud over the city in the window, the curtains, the empty red room through the doorway with the overturned glasses, the microphone on the carpet, the camera. Natural anatomy, five fingers on each hand. No other text, no logos.",
+ "images": [
+  "frames/P-stanczyk-dzis-2.png",
+  "frames/P-stanczyk-dzis-5.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-stanczyk-dzis-2",
+ "usd_est": 0.128,
+ "id": "mfey3mj26srmy0d2eh1r1k83vr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 36.115668303,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 36.130624183,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

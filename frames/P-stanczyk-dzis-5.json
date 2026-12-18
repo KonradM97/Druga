@@ -1,0 +1,30 @@
+{
+ "still": "P-stanczyk-dzis-5",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-14 11:14:01",
+ "prompt": "Edit the first image, a photograph. Change only her costume, completely: every piece of the old outfit is gone, the cropped jacket, the bare midriff, the stiff shoulder plates, the tassels, the diamond shapes, the skirt, the hip chain, the tights and the ankle boots. Instead she wears a flamboyant white parade uniform of an imaginary marching band, an original design in the spirit of nineteenth-century Polish uhlan and hussar dress uniforms: a long fitted tunic of heavy ivory-white satin with a soft sheen, reaching to mid-thigh and covering her waist completely, buttoned to the neck with a high stand-up collar edged in gold cord; across the whole chest seven horizontal rows of thick twisted gold braid ending in trefoil loops and small round gold buttons; broad soft fringed epaulettes in white and gold on rounded natural shoulders; one looped white aiguillette cord hanging from her right shoulder; deep turned-back cuffs with a gold Hungarian knot embroidered on each sleeve; a wide white satin sash tied at the waist; slim straight white satin trousers with a narrow gold stripe down the outer seam; and tall polished white riding boots to just below the knee. Theatrical and a little eccentric, beautifully made, worn with dignity. Everything is white and gold only, no other colour, nothing orange on the clothes, no medals, no badges, no lettering. Keep everything else exactly as it is, in exactly the same place and size: the woman herself (the woman on the reference sheet in the second image), her head, face, expression, gaze down into empty space, freckles, black bob, the clay-orange streak and the star clip, her seated pose with her arms on the armrests, her hands folded in her lap and her legs stretched out, the dark-blue armchair, the glass table, the tablet with its screen text exactly 'P(doom) = ~70%', the city and the comet in the window, the curtains, the party seen through the doorway, the microphone on the carpet, the cold blue night light and deep shadows, the camera. The white satin sits in the same low light as before, not glowing. Natural anatomy, five fingers on each hand. No other text, no logos.",
+ "images": [
+  "frames/P-stanczyk-dzis-4.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-stanczyk-dzis-4",
+ "usd_est": 0.128,
+ "id": "6fs0n3ker1rmr0d2eh1bwh5vwc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 33.513425263,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 33.526626699,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

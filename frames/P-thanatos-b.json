@@ -1,0 +1,29 @@
+{
+ "still": "P-thanatos-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:24:53",
+ "prompt": "Edit the first image. Keep everything else exactly as it is: the house, the window with the old man, the lilacs, the flower beds, the basin, the pots, the column, the wet path, the light, and the woman in the flowing blood-red gown seen from behind with her black bob and orange star clip. Change two things only. First, the scythe: she carries it the natural way a reaper carries a scythe home from the field. The long straight wooden shaft rests on her right shoulder, angled up and back; her right hand, bent at the elbow in front of her chest, grips the shaft firmly near her shoulder, her arm relaxed and anatomically natural; the shaft continues behind her and up, and the curved steel blade sits at the high back end of the shaft, above and behind her head, its edge pointing down and back, clearly connected to the shaft. One scythe, one continuous shaft, nothing floating. Second, the dog by the porch on the right: replace it with a clearly drawn, well-proportioned medium-sized dog with a short smooth black-and-white coat, sitting calmly upright on the porch step beside the column, seen in clean side profile with its head turned toward the woman, four legs, a clear head, ears, muzzle and tail, sharply readable against the background. Natural anatomy. No text, no logos.",
+ "images": [
+  "frames/P-thanatos.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-thanatos",
+ "usd_est": 0.128,
+ "id": "8vey946dg9rmw0d2cv3t75zws8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.463708305,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.481183024,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

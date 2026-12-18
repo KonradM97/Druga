@@ -1,0 +1,1 @@
+Wybrane: take-1.mp4 (720p, 9 s, spiewane, kamera nieruchoma). Model zaczal spiewac 0,85 s za wczesnie; w filmie take-1_tempo.mp4 (tools/tempo.py, take-1.wezly.txt; korelacja 0,34 -> 0,96), 0-8,4 s -> 120,0-128,4. Podpis: Olga Boznańska  Dziewczynka z chryzantemami.

@@ -1,0 +1,26 @@
+{
+ "still": "P-serwerownia",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-14 15:54:19",
+ "prompt": "A cinematic wide film still, 16:9, a dark, painterly colour photograph: a secret computing cluster hidden in a deep cellar, at night, with no people. A long, low underground room with an old vaulted brick ceiling and thick masonry walls, completely closed: no windows, no daylight, no openings to the outside. Two long rows of tall black server racks, dense high-performance computing clusters, run away from the camera on both sides of a narrow central aisle in strong one-point perspective, rack after rack, until they dissolve into blackness. The room lights are off. The only light comes from the machines themselves: hundreds of tiny status lights, mostly deep amber and clay orange with a few cold white ones, glowing through perforated steel doors and reflected in the dark, slightly wet concrete floor. Heavy bundles of black cables hang from steel trays under the vault and run down into the racks like roots; thick pipes for cooling along the walls; a thin cold mist lies low over the floor. At the far end of the aisle, small in the picture, a closed heavy steel door like the door of a vault, barely touched by a faint amber glow. The camera stands low, in the middle of the aisle. The mood is quiet, secret and oppressive: something large is being kept down here out of sight, and it is awake. Deep blacks with detail still readable in the shadows, palette of black, charcoal, umber, old brick and amber. Believable real equipment, straight and regular racks, no science fiction holograms, no blue neon. Shot on 35mm film, fine grain, natural contrast. No people, no figures, no silhouettes. No text, no letters, no numbers, no signs, no logos, no screens, no frame or border.",
+ "images": [],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "kq4z8w0by9rmy0d2en1smc6wnc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 27.350177732,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 27.365722937,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

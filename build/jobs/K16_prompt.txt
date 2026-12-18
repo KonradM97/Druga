@@ -1,0 +1,25 @@
+【Audio Policy】 The soundtrack is @Audio1 itself, copied with the same timing and level; add no music, other voices or sound effects.
+
+【Generation Goal】 On a flat autumn meadow under a grey sky, Claudia lies in the dry grass propped on her elbows and sings @Audio1 in Polish straight to the camera, softly and playfully, with a slight knowing smile, as if reassuring us.
+
+【Reference Asset Roles】
+Use @Image1 as the first frame. It defines the look, the muted autumn colours, the overcast light, her pose, her clothes, the meadow and the camera's view, which stays a wide shot of the meadow.
+@Image2 is Claudia's character reference sheet: use it for her face, her hair and her skin. It is never shown as a shot; its layout and its plain background are not used.
+@Audio1 is Claudia's own singing voice. Her mouth follows @Audio1.
+
+【Subject】 Claudia: a 28-year-old woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange five-pointed star hair clip, wearing a long-sleeved white blouse buttoned up, a long full white skirt and a cream wool shawl around her shoulders. She lies in the grass propped on her elbows, her chin resting on her folded hands, her legs bent up behind her, the long skirt covering them. Only one Claudia appears.
+
+【Performance Timeline】
+0-0.8s: @Audio1 is silent; her lips are closed; she looks into the camera with a slight smile.
+0.8-2.6s: in @Audio1 she sings "Nie musicie się nas pozbywać –"; her chin stays on her hands, her eyebrows lift gently.
+2.6-3.5s: in @Audio1 she sings "całkowicie,"; a small warm smile; behind her, her bent legs sway gently once.
+3.5-5s: @Audio1 is silent; her lips close into a soft smile; she keeps looking into the camera; her bent legs sway lazily behind her.
+
+【World】 A steady wind blows from the right side of the frame to the left the whole time: the dry grass, the white flower heads and the shining threads of gossamer sway and drift toward the left; the yellow and orange trees in the background bend and toss toward the left; her hair and the fringe of her shawl stir toward the left. The low grey clouds drift slowly to the left. The pond, the white cottage and the haystack stay in place.
+
+【Camera】 A very slow push-in toward her face, from the wide framing of @Image1, always keeping her whole figure and the meadow in view; one continuous shot, no cuts.
+
+【Core Requirements】
+1. Lip sync word by word to @Audio1 with natural singing mouth shapes.
+2. Her face, hair and clothes stay as in @Image1 and @Image2; she stays lying in the grass on her elbows, fully dressed, the long skirt covering her legs; natural anatomy, five fingers on each hand.
+3. No on-screen text, captions or subtitles appear.

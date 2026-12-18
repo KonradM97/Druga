@@ -1,0 +1,18 @@
+[
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-16 02:28:32",
+  "usd_est": 2.311,
+  "id": "01a27c77-2495-7735-b5b6-19e0cf611f31",
+  "status": "nsfw",
+  "error": "The generated result was blocked by content safety checks. Try a different prompt or reference media."
+ },
+ {
+  "provider": "higgsfield",
+  "at": "2026-12-16 02:32:30",
+  "usd_est": 2.311,
+  "id": "01a27c7a-c427-78e1-8815-3f65d227254f",
+  "status": "done",
+  "file": "takes\\K16\\take-1.mp4"
+ }
+]

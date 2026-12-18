@@ -1,0 +1,30 @@
+{
+ "still": "P-stanczyk-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-08 22:57:48",
+ "prompt": "A cinematic film still that restages the composition and mood of the oil painting in the second image, a nineteenth-century history painting of a court jester sitting alone and troubled in a dark palace chamber while a ball goes on in the next room, moved to the present day as a photograph. The woman in the jester's place is the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her bob smooth and glossy. From the third image take only the stage outfit, never that woman's face or hair: a white and gold pop-star stage costume, a short white cropped jacket with long sleeves, a high gold collar, stiff white shoulder pieces edged in gold with small gold studs and small gold tassels, a white high-waisted skirt reaching just above the knee with a gold diamond-pattern band and a thin gold chain at the hip, opaque white tights and white ankle boots. Nothing on her is orange except the one streak and the star clip; the tassels are gold. She sits exactly where the jester sits in the painting, seated deep in a modern dark-blue designer armchair, her hips at the back of the seat and her back resting fully against the backrest, sunk into it heavily but not sliding down, her legs stretched out in front of her, her forearms on the armrests and her hands loosely folded in her lap, her head bowed slightly forward and turned a little to the side. She does not look at the camera: her eyes are wide open, awake and alert, staring fixedly to the side and downward at the empty floor a few steps in front of her, lost in thought, the gaze of someone who sees the coming disaster that no one else sees; her brows drawn slightly together in worry, not in anger. Her face is still and grave, lips closed, soft rather than sullen or defiant: deep sorrow and worry, quiet dignity, not comic in any way. The room is a modern corporate boardroom in deep navy blue, dark glass and brushed steel, sleek and expensive, and it is dark: no lamps are lit in it. Beside her, where the letter lies in the painting, a low glass table with a tablet lying on it, its screen showing in large clean white characters on a dark screen exactly this text: P(doom) = ~70% . Behind her on the left, a tall floor-to-ceiling window with a heavy dark-blue curtain half drawn, and through it a night metropolis of glass skyscrapers with lit windows under a deep blue night sky, a faint comet streaking across it. On the right, through a wide open doorway, a brightly lit room in neutral white LED light, neither warm nor cold, where blurred corporate executives in dark suits are celebrating, one popping a bottle of champagne, others raising glasses, unaware of her. Her handheld silver stage microphone lies dropped on the floor a little way from her feet, its cable-free body on the dark carpet. The only light in her room comes from the white light spilling through the doorway and the blue glow of the city through the window, plus the faint glow of the tablet; she sits in rich deep shadow like the old master painting. Her whole figure from head to boots fits in the frame, the camera a little closer than in the painting, so her face reads clearly. Shot on 35mm film, fine grain, low-key light, a palette of deep blues with her white and gold costume standing out. Only one woman with a black bob appears. No other text anywhere, no logos, no brand names, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/stanczyk.jpg",
+  "refs/pop-star.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "qarrcpdebsrmr0d2aymrmesg5m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.956286726,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.969476642000004,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

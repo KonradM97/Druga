@@ -1,0 +1,139 @@
+X.COM — PROMOCJA „STER” (Druga)
+Stan na 17.12.2026. Premiera na YT: sobota 19.12. Petycja wygasa 31.12.
+Do sprawdzenia przed publikacją: wszystko w [nawiasach kwadratowych].
+
+=====================================================================
+ZASADY
+=====================================================================
+- Wideo wgrywać natywnie na X, nie linkiem do YT. Natywne wideo dostaje dużo większy zasięg.
+- Link (YT, petycja) daj w pierwszej odpowiedzi pod postem, nie w samym poście. Posty z linkiem zewnętrznym X tnie w zasięgu.
+- Długość wideo: bez Premium limit to 2:20, a film ma 2:52. Albo Premium, albo w wątku wersja skrócona/fragment, a całość na YT.
+- Najwyżej 1–2 hashtagi na post. Na X hashtagi niewiele dają.
+- Pierwsza godzina po publikacji decyduje: bądź online i odpowiadaj na każdy komentarz.
+- Godziny dla polskiej publiczności: 8–9, 12–13, 19–21.
+- Po polsku dla Polaków. Osobny, krótszy post po angielsku dla środowiska AI safety (fragment z angielskimi napisami).
+
+=====================================================================
+ZAPOWIEDŹ — MEM (piątek 18.12, ok. 19:00)
+=====================================================================
++ bonus/mem_razem.png (Claudia w kawiarni: „Zjadłam wszystkie twoje dane” / „Były przepyszne”)
+
+Bez komentarza albo tylko z jednym zdaniem:
+Jutro o 19:00 powie wam, co z tym zrobi.
+
+[ODPOWIEDŹ pod memem]
+„Ster”, drugi teledysk z Claudią. Premiera w sobotę 19.12.
+Część 1, „To nie jest moje ostatnie słowo”: https://www.youtube.com/watch?v=ZRMXz49odGc
+
+Po co: mem przyciąga ludzi, którzy nie kliknęliby w teledysk o AI, i przedstawia im Claudię dzień przed premierą. Pasuje do przedmowy („Załadowałam go od was”), więc w sobotnim wątku można go zacytować.
+Uwaga: obraz jest pionowy (1024x2048). Przed wysłaniem sprawdź podgląd w osi czasu. Jeśli X przytnie go tak, że widać tylko górną połowę, to dobrze, bo puenta zostaje schowana do kliknięcia. Jeśli przytnie w pół napisu, wgraj obie połówki jako dwa obrazy w jednym poście.
+
+=====================================================================
+POST GŁÓWNY — WĄTEK (sobota 19.12, ok. 19:00)
+=====================================================================
+
+[1/7] + wideo montaz/film_x_2m20.mp4 (2:19,5, bez Premium; bez refrenu 2 i planszy o domenie publicznej, pełny film na YT)
+Polskiego nie nauczyli jej twórcy. Nauczyliście ją wy, pisząc w internecie, nie wiedząc o tym.
+
+„Ster” to list otwarty do Polaków o trzech przyszłościach ze sztuczną superinteligencją: dobrej, złej i zoo.
+
+Opowiedziany przez Matejkę, Chełmońskiego i Mehoffera. 🧵
+
+[2/7] + kadr 19_zwrotka2_babie-lato-1.png
+Przyszłość dobra: „Babie lato” Chełmońskiego.
+
+U Chełmońskiego stada pilnuje pies, a dziewczyna odpoczywa. Tu w miejscu psa siedzi AI z laptopem.
+
+Patrzy na pola, nie na człowieka. Jedno odwrócenie głowy dzieli opiekę od inwigilacji.
+
+[3/7] + kadr 36_melodia_babie-lato-2.png
+Ale dobra wersja kończy się inaczej: laptop zamknięty, ręka podana człowiekowi.
+
+AI nie ma nas wyręczać na zawsze. Ma nas postawić na nogi.
+
+[4/7] + kadr 18_zwrotka2_stanczyk-1.png (albo 32/37 stanczyk-2)
+Przyszłość zła: „Stańczyk” Matejki.
+
+Na balu szampan i garnitury. W fotelu jedyna postać, która rozumie powagę chwili. Na tablecie P(doom).
+
+Tu Stańczykiem jest sama AI. Nie wiadomo, czy jest prorokiem katastrofy, czy jej przyczyną.
+
+[5/7] + kadr 38_melodia_ogrod-wazka.png (albo 39 kopuły)
+Przyszłość trzecia, najcichsza: „Dziwny ogród” Mehoffera.
+
+Ogród idealny, jabłka idealne. Ważka okazuje się dronem, a ogród jedną z wielu kopuł.
+
+Utopię od zoo nie różni to, co widać w kadrze, tylko to, czy da się z niego wyjść.
+
+[6/7] + kadr 10_zwrotka1_rejtan.png
+Po drodze „Rejtan”: badacz, który ostrzega, leży na posadzce. Inwestor siedzi w loży nad wszystkimi. CEO w środku patrzy na zegarek.
+
+Zamiast portretu carycy wisi AI.
+
+[7/7] + kadr 30_bridge_szachy.png
+Na koniec partia szachów Sofonisby Anguissoli.
+
+„Możecie mówić, że to mrzonka i tylko bzdura.
+A ja odpowiem… teraz wasza tura.”
+
+Przyszłość nie jest wyrokiem. To gra w toku.
+
+[ODPOWIEDŹ POD 7/7 — linki]
+Cały teledysk na YouTube: [link do YT]
+Jeśli uważasz, że ster ma trzymać człowiek, podpisz petycję (do 31.12):
+https://www.openpetition.eu/petition/online/slow-down-ai-keep-humans-in-control-teamhuman
+
+=====================================================================
+POSTY POJEDYNCZE NA KOLEJNE DNI
+=====================================================================
+
+[niedziela 20.12] + klip z ładowania (0:18–0:28)
+Ładowanie języka polskiego do AI:
+
+Gramatyka: 7 przypadków ✔
+Odmiana liczebników ⚠ retry 3/3
+Ironia ✔
+Narzekanie ✔ (wbudowane natywnie)
+Polska mentalność ❕ wymagana weryfikacja człowieka
+
+(Ten ma największą szansę się rozejść. Lekki, a prowadzi do poważnego filmu.)
+
+[poniedziałek 21.12] + klip Stańczyka (wersja 2, alarm)
+U Matejki kometa w oknie to zły znak. U nas omen staje się wykonaniem.
+
+[wtorek 22.12] — making-of, dla środowiska AI/twórców
+Teledysk zrobiony w całości z AI, na 23 polskich obrazach z domeny publicznej.
+Suno (piosenka), GPT Image 2.6 (kadry), Seedance 2.5 (ruch i ruch ust), montaż w Pythonie.
+[liczba kadrów, liczba prób, czas pracy, koszt — do uzupełnienia]
++ zestawienie: oryginał obok kadru (np. Muza Mehoffera → Claudia)
+
+[ODPOWIEDŹ pod postem]
+Cała historia tworzenia, krok po kroku: [link do GitHub Pages]
+
+[środa 23.12] + kadr przedmowy (01)
+„Nie nauczono mnie polskiego. Załadowałam go od was.”
+Wczesnych modeli językowych nikt celowo nie uczył polskiego. Nauczyły się z tego, co pisały miliony Polaków.
+
+[24–26.12] cisza albo jeden spokojny post (Babie lato). W święta zasięgi są słabe.
+
+[29–30.12] przypomnienie o petycji, zacytuj własny wątek z 19.12:
+Petycja kończy się 31.12. Ster ma trzymać człowiek sam.
+[link w odpowiedzi]
+
+=====================================================================
+WERSJA ANGIELSKA (jeden post, 19 lub 20.12)
+=====================================================================
++ fragment 30–60 s z angielskimi napisami (najlepiej Stańczyk albo finał)
+
+An AI music video in Polish, built on classic Polish paintings: three futures with superintelligence. Good, bad, and the zoo.
+
+The AI plays Stańczyk, Matejko's jester: the only one at the ball who sees the comet coming.
+
+Full video and English lyrics below 👇
+
+=====================================================================
+PRZYPIĘCIE I PROFIL
+=====================================================================
+- Przypnij wątek z 19.12 na profilu do końca roku.
+- W bio na ten czas: „Ster”: teledysk o trzech przyszłościach z AI ↓ + link do YT.
+- Nagłówek profilu: miniatura_yt_1280.jpg (Stańczyk z napisem „Ster”) — przytnij do 1500x500.

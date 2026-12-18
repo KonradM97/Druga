@@ -1,0 +1,22 @@
+{
+ "id": "K09",
+ "kind": "silent",
+ "model": "seedance-2.5",
+ "form": "seedance",
+ "mode": "image",
+ "prompt": "A cinematic scene comes to life, as in @Image1: a long, dark brick-vaulted cellar turned into a server room. Keep the look, the colours and the composition of @Image1 throughout.\n\nTwo rows of black server racks behind mesh doors lead toward a closed round-handled steel vault door at the far end. Hundreds of small amber status LEDs and a few white ones blink and flicker irregularly on the racks, quickly and independently, like busy machines at work. A low, thin mist creeps slowly along the wet floor, swirling gently and drifting toward the vault door; the amber lights shimmer in the reflections on the wet floor. The cables and pipes under the vault stay still.\n\nCamera: a slow, steady push-in straight down the corridor toward the vault door; one continuous shot, no cuts.\n\nRequirements: no people; the vault door stays closed; no on-screen text; silent.",
+ "first_frame": "film_kadry/09_zwrotka1_serwerownia.png",
+ "last_frame": null,
+ "images": [],
+ "audio": [],
+ "duration": 4,
+ "resolution": "480p",
+ "aspect_ratio": "16:9",
+ "generate_audio": false,
+ "sync": "none",
+ "w0": 41.6,
+ "show": [
+  42.0,
+  44.7
+ ]
+}

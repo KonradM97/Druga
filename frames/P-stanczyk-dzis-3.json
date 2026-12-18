@@ -1,0 +1,30 @@
+{
+ "still": "P-stanczyk-dzis-3",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 09:16:35",
+ "prompt": "Edit the first image. Keep exactly as they are: the woman, her face, expression, pose, hair, streak, star clip, white and gold costume, white tights and boots, the armchair, the glass side table, the tablet with its screen text exactly 'P(doom) = ~70%', the microphone on the carpet, the curtains, the camera angle, and the calm cold blue night mood with white LED light. Change only two things so that this picture matches the second image, which shows the same room later the same night. First, the city in the window on the left: make the skyline exactly the same as in the second image, the same buildings in the same places, including the tall lit skyscraper at the right edge of the window and the dense low city stretching to the horizon, but at peaceful blue night with lit windows, a dark blue starry sky, and a small bright comet with a long thin tail high in the upper left sky; no explosion, no fire, no red. Second, the party room seen through the open doorway on the right: give it exactly the same architecture as in the second image, the same polished floor, the same high round cocktail tables, the same column and the same round wall lamps and ceiling light strips, but lit in bright cool white light and full of people: men in dark suits and women in evening dresses laughing and celebrating, raising champagne glasses, one man spraying a bottle of champagne. No text other than the tablet screen, no logos.",
+ "images": [
+  "frames/P-stanczyk-dzis.png",
+  "frames/P-stanczyk-dzis-2.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-stanczyk-dzis",
+ "usd_est": 0.128,
+ "id": "5rhqcj2809rmt0d2d59vq6r3vc",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 29.011121925,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 29.044155183,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

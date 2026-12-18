@@ -1,0 +1,30 @@
+{
+ "still": "P-ogrod-1c",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:10:59",
+ "prompt": "Edit the first image, a photograph. Keep everything else exactly as it is: the trees in front, the apples, the garlands, the path, the light, the camera, the woman in the deep blue gown (the woman on the reference sheet in the second image), the girl with the garland and the little child with the hollyhocks, their brick-red uniforms, poses and faces. Change only the far background: the orchard is not endless. Behind the last rows of trees, at the far end of the sunlit path and glimpsed between the trunks, the garden ends at the curved wall of a huge biodome: tall panels of clear glass in a hexagonal lattice of thin pale steel frames, curving upward and away, catching faint reflections and a slight glare of the sun, with only a hazy, pale, featureless brightness beyond it. It is subtle and partly hidden by leaves and trunks, so that only an attentive viewer notices that this is an enclosed garden, but once seen it is unmistakable. No text, no logos.",
+ "images": [
+  "frames/P-ogrod-1b.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-ogrod-1b",
+ "usd_est": 0.128,
+ "id": "8pm85q8m21rmw0d2cs6rkzfb6m",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 34.840425484,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 34.854171473,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

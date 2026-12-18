@@ -1,0 +1,29 @@
+{
+ "still": "P-szal",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 22:07:35",
+ "prompt": "A cinematic wide film still that restages the composition, light and mood of the oil painting in the second image (Podkowiński's Frenzy of Exultations, 1894) as a dark, painterly colour photograph, widened to 16:9: on the left a pale misty light of grey-gold haze, on the right an immense swirling darkness of black and umber, the enormous flowing black mane and tail of the horse dissolving into it like smoke. In the middle, a huge wild black horse rears up and leaps diagonally upward toward the upper left, forelegs bent high, its head thrown back, its mouth open and foaming, its eye wild, dust and flecks flying from its muzzle. On its back, exactly where the rider is in the painting, the woman on the reference sheet in the first image clings to the horse: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, her black bob blown back by the wind, the one clay-orange streak and the star clip visible. She wears a long, fully covering, long-sleeved white silk gown that streams and billows behind her in the wind. She embraces the horse's neck with both arms, her cheek pressed against its mane, her eyes closed, her face calm and surrendered, as if she has given herself up to the gallop. Soft light from the left catches her white gown and face against the dark. Palette of ivory, grey-gold, umber and black with the white of her gown as the brightest point. Shot on 35mm film, fine grain, motion in the mane and the gown. Natural anatomy, a horse with four legs. Only one woman appears. No text, no signature, no logos, no frame.",
+ "images": [
+  "refs/sheet.png",
+  "refs/szal_bez_aktu.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "gykb1xdpydrmw0d2cvq8eftzz0",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 41.158699042,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 41.181435554,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

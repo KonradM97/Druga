@@ -1,0 +1,28 @@
+{
+ "still": "M-kawiarnia-a",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-17 23:23:21",
+ "prompt": "A candid present-day photograph, realistic, warm and cosy: a small cafe in the afternoon. The woman on the reference sheet in the first image sits alone at a small wooden table by the window, the same eyes, brows and face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30. She wears a soft, chunky knitted burgundy sweater. She looks straight into the camera with a calm, slightly mischievous, matter-of-fact expression, her lips slightly parted as if in the middle of saying something, a quiet confession. In front of her on the table: a cup of cappuccino on a saucer and an empty white plate with a few crumbs and a fork laid across it. Behind her, softly out of focus: the cafe counter with a coffee machine, shelves with jars, warm hanging bulbs, a few plants, window light falling from the side. Medium close-up from the chest up, eye level, shallow depth of field, shot on 35mm film, fine grain, natural colours. Natural anatomy, five fingers on each hand. Only one woman with a black bob appears; nothing on her is orange except the streak and the clip. No text, no letters, no logos, no brand names anywhere.",
+ "images": [
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "1:1",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "bnmhp2t9b5rmr0d2grd9ahwb0c",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 39.126442509,
+  "resolution_target": "1:1",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 39.163160228,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

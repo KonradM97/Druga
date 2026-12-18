@@ -1,0 +1,29 @@
+{
+ "still": "P-chryzantemy",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 00:21:15",
+ "prompt": "A cinematic medium shot, 16:9, that restages the portrait in the second image (Boznańska's Girl with Chrysanthemums, 1894) as a soft, painterly colour photograph, widened to the sides with more of the same plain background. In the place of the girl stands the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30, clearly an adult, her black bob, heavy bangs, the one clay-orange streak and the star clip clearly visible. She wears the same dress as in the painting, re-cut for a grown woman: a simple dark slate-grey dress with a high round neck, soft gathered folds down the front and large puffed leg-of-mutton sleeves narrowing to the wrists. She stands centred and facing the camera, framed from the hips up, her hands loosely clasped in front of her waist, holding a few long green stems of large shaggy white chrysanthemums that rest against her left side, the blossoms at chest height. She looks straight into the lens with large dark, quiet, serious eyes, lips closed, a still, slightly melancholic, unreadable expression, patient and unmoved. Behind her a plain, softly mottled pale-grey wall with faint warm ochre patches near the edges and a soft grey shadow of her falling to the right, just as in the painting. Diffuse, soft, cool daylight from the front left, Boznańska's muted greys, silvery whites and warm skin, low contrast, hazy and painterly. Shot on 35mm film, fine grain, shallow depth of field. Natural anatomy, five fingers on each hand. Only one woman appears. Nothing on her orange except the streak and the clip. No text, no signature, no logos.",
+ "images": [
+  "refs/sheet.png",
+  "refs/boznanska_chryzantemy.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "byrx1k3exnrmy0d2dj7rzf773r",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 32.498274286,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 32.5140121,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,30 @@
+{
+ "still": "P-jesienia-b",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-13 17:48:36",
+ "prompt": "Edit the first image, a photograph. Keep everything exactly as it is: the autumn meadow, the dry grass, the white-flowering weeds, the threads of gossamer, the pond, the cottage, the haystack, the trees, the grey sky, the light, the film grain, the camera, and the one woman lying on her stomach in the grass (the woman on the reference sheet in the second image), her face, her faint smile, her look toward the camera, her black bob, the clay-orange streak and the star clip, her chin resting on her folded hands, her bare feet raised behind her. Change only the colour and cloth of her clothes: everything she wears is now white. She wears one long white linen dress, the long sleeves with white cuffs and the full gathered skirt spread over the grass and her legs all of the same plain white linen, and the shawl draped over her shoulders and back and trailing on the grass is now a soft plain white wool shawl, in the same folds and the same place as before. The whites are natural and slightly warm, with soft grey shadows in the folds under the overcast sky, clearly lighter than the straw-coloured grass. She is the only person in the picture. Natural anatomy. No text, no logos.",
+ "images": [
+  "frames/P-jesienia.png",
+  "refs/sheet.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-jesienia",
+ "usd_est": 0.128,
+ "id": "r44evzthgdrmr0d2e17bhr5j4g",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 29.80773831,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 29.824850371,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

@@ -1,0 +1,28 @@
+{
+ "still": "P-ogrod-kopuly",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 19:20:22",
+ "prompt": "A cinematic wide aerial film still at night, the reveal at the end of a long crane shot rising out of the orchard in the first image. Seen from high above, the orchard turns out to be enclosed in one great geodesic biodome of clear glass panels in a hexagonal lattice of pale steel, in the lower foreground of the picture: through its glass roof we glimpse the sunlit apple trees, flower garlands and green grass of the first image, glowing warmly from within, and on the inside of the glass a faint shimmering hologram of a blue summer sky, so that from the inside the people would see a sky, while from outside the projection shows as a thin luminous film with soft scan lines. Beyond it, stretching to the horizon across a vast dead plain of black rock and dust, hundreds of identical biodomes stand in strict regular rows like a farm, each one glowing with the same warm green-gold light of its own perfect garden. Between the domes, swarms of giant silver dragonfly drones with glowing red eyes patrol slowly, some with thin white searchlight beams sweeping the ground; low mist drifts between the rows; huge dark industrial machinery and cables run along the ground between the domes. Above, a heavy churning storm sky of dark blue and grey clouds with no stars. The mood is cold, vast and silent: a zoo for humans, kept by a mind that cares for them perfectly. The colours: deep night blues and blacks, the warm green-gold glow of the domes, tiny red eyes of the drones. Shot on 35mm film, fine grain, epic scale, deep perspective. No people visible from this height, no text, no logos.",
+ "images": [
+  "frames/P-ogrod-wazka-b.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "mc1hgk5b49rmy0d2csarr91fw8",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 45.867107119,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 45.882868373,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

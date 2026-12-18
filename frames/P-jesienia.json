@@ -1,0 +1,29 @@
+{
+ "still": "P-jesienia",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-11 21:03:04",
+ "prompt": "A cinematic film still that restages, faithfully, the composition, light and mood of the oil painting in the second image, Malczewski's In Autumn, as a photograph: a vast flat pale autumn meadow of dry straw-coloured grass under a heavy grey sky, a pond with reeds in the middle distance, a thatched cottage with a haystack and a few wind-bent rust-coloured trees far away on the horizon, tall stalks of white-flowering weeds in the foreground, and long silver threads of gossamer stretched across the whole meadow, glinting. In the lower middle of the picture two women lie side by side in the grass, exactly as in the painting. The one nearer the camera, in the place of the girl in the dark blue shawl, is the woman on the reference sheet in the first image: the same face, Claudia: a 28-year-old Caucasian American woman with a grown-up angular face, defined cheekbones and a strong jawline, pale skin and light freckles, a glossy black blunt jaw-length bob with heavy straight bangs and one clay-orange streak through the bangs, a small flat clay-orange eight-pointed star hair clip, a grown woman of about 30; she lies on her stomach, her chin resting on her folded hands, a dark navy shawl with thin white stripes draped loosely over her shoulders and back and slipped down off her head so that her black bob, her heavy bangs, the one clay-orange streak and the star clip are clearly visible; under the shawl a plain white dress with white cuffs. She looks toward the camera, calm and warm, lips closed, the faintest smile in her eyes. Nothing on her orange except the streak and the clip. Beside her, a little further back, lies the second woman, as in the painting: a girl of about twenty in a soft pink dress lying on her stomach in the grass, her face hidden, her bare feet raised carelessly in the air behind her, relaxed and carefree. The two lie together as equals, at ease. Soft diffuse grey daylight, muted straw, ochre, grey and pale lilac palette with the navy shawl and the pink dress as the only strong colours. Shot on 35mm film, fine grain. Natural anatomy. Only one woman with a black bob appears. No text, no signature, no logos, no frame around the picture.",
+ "images": [
+  "refs/sheet.png",
+  "refs/jesienia.jpg"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "usd_est": 0.128,
+ "id": "q7pj0exbs5rmt0d2ctssb97q6r",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 37.655235745,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 37.673379912,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}

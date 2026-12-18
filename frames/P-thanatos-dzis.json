@@ -1,0 +1,29 @@
+{
+ "still": "P-thanatos-dzis",
+ "model": "openai/gpt-image-2.6-sunburst",
+ "at": "2026-12-12 21:47:01",
+ "prompt": "Edit the first image into a present-day version. Keep exactly as they are: the woman seen from behind in the flowing blood-red gown with her black bob and orange star clip, carrying the scythe on her shoulder; the camera, composition and soft overcast light; the big lilac bushes in pink, mauve and pale blue bloom; the flower beds; the black-and-white dog sitting on the step on the right; the wet path. Change only the building: the old wooden manor house becomes a modern single-family house of white render and large dark-framed windows, a flat roof, a simple modern entrance with a concrete step on the right where the dog sits, in place of the column. In the open window on the left, the same white-haired old man leans his head and arms on the sill, looking out calmly. Replace the old brass basin and clay pots with a modern garden planter. No text, no logos.",
+ "images": [
+  "frames/P-thanatos-b.png"
+ ],
+ "aspect_ratio": "16:9",
+ "quality": "high",
+ "output_format": "png",
+ "background": "opaque",
+ "number_of_images": 1,
+ "from": "P-thanatos-b",
+ "usd_est": 0.128,
+ "id": "yz0q8xj5csrmt0d2dg1byp17rr",
+ "status": "succeeded",
+ "metrics": {
+  "image_output_count": 1,
+  "model_variant": "high",
+  "predict_time": 35.158483843,
+  "resolution_target": "16:9",
+  "token_input_count": 0,
+  "token_output_count": 0,
+  "total_time": 35.172025699,
+  "unspecified_billing_metric": 0
+ },
+ "error": null
+}
