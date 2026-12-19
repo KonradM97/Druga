@@ -54,6 +54,33 @@ PO 31.12
   X: odpiąć wątek albo zaktualizować bio
 
 =====================================================================
+ZASIĘG BEZ OBSERWUJĄCYCH (codziennie 19.12–31.12, 30–45 min)
+=====================================================================
+Zasada: komentarze mają przyprowadzić ludzi na profil, a profil na film. Najpierw profil (przypięty wątek, bio, nagłówek), potem komentarze.
+
+Komentarze:
+- 10–15 dziennie, pod kontami średniej wielkości (ok. 5–200 tys. obserwujących). Pod największymi kontami odpowiedź bez Premium ginie.
+- W pierwszych 15–30 min po ich poście. Włączyć dzwonek przy 15–20 wybranych kontach.
+- Wnosić coś od siebie: opinia, kontrargument, konkret. Nie „świetne!”.
+- Bez linków do filmu w komentarzach (X je ukrywa, wygląda to na spam). Zamiast linku kadr jako obrazek, gdy pasuje do tematu (np. Stańczyk z P(doom) pod newsem o nowym modelu). Obrazek wyróżnia odpowiedź.
+- Nigdy ten sam tekst pod kilkoma postami.
+
+Kogo szukać (wyszukiwarka X, filtr Najnowsze; np. „sztuczna inteligencja lang:pl min_faves:50”):
+- polscy komentatorzy AI i technologii, popularyzatorzy nauki, dziennikarze technologiczni
+- konta o polskiej sztuce i historii (Matejko, Chełmoński, muzea): dla nich reinterpretacja obrazu to temat sam w sobie
+- AI safety po angielsku (z angielskim fragmentem)
+- twórcy wideo AI i konta narzędzi: Suno, Higgsfield (oznaczyć w poście o kulisach, chętnie udostępniają prace użytkowników)
+- naturalni sojusznicy: claudia.gallery / anabology (twórca postaci), organizatorzy petycji. Do nich krótka, osobista wiadomość z linkiem.
+
+Cytowanie zamiast komentarza:
+- przy newsach o AI (nowy model, regulacje, wypowiedzi szefów firm) cytat z własnym zdaniem + kadr. Cytat trafia do Twoich obserwujących i do autora, a autor czasem go zauważa.
+
+Poza X (te same zasady: wnosić coś, a nie tylko wrzucać link; sprawdzić regulamin):
+- Wykop, r/Polska (temat polskich obrazów), r/aivideo (kulisy)
+
+Realnie: od zera rośnie powoli. Liczy się jeden lub dwa komentarze, które się przebiją, i jedno udostępnienie przez większe konto. Dlatego lepiej mniej i lepiej.
+
+=====================================================================
 DO UZUPEŁNIENIA
 =====================================================================
 [link do YT po publikacji, do wpisania w promocja_x.txt]

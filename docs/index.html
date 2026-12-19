@@ -3,65 +3,346 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tytuł projektu</title>
-  <meta name="description" content="Krótki opis projektu.">
+  <title>Ster</title>
+  <meta name="description" content="Ster, czyli co się wydarzy, jak nic nie zrobimy z rozwojem AI.">
+  <meta property="og:title" content="Ster">
+  <meta property="og:description" content="Czyli co się wydarzy, jak nic nie zrobimy z rozwojem AI.">
+  <meta property="og:image" content="img/hero/01-P-nec-mergitur-rufa.webp">
+  <link rel="preload" as="image" href="img/hero/01-P-nec-mergitur-rufa.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="hero">
-    <p class="eyebrow">Teledysk · 2026</p>
-    <h1>Tytuł projektu</h1>
-    <p class="lead">Jedno–dwa zdania o projekcie.</p>
+    <!-- SLIDESHOW: żeby dodać kadr, wrzuć plik do img/hero/ i dopisz kolejny <div class="slide"> -->
+    <div class="slides" aria-hidden="true">
+      <div class="slide is-active" style="background-image:url('img/hero/01-P-nec-mergitur-rufa.webp')"></div>
+      <div class="slide" style="background-image:url('img/hero/02-P-babie-lato-1.webp')"></div>
+      <div class="slide" style="background-image:url('img/hero/03-P-stanczyk-kometa-d.webp')"></div>
+      <div class="slide" style="background-image:url('img/hero/04-P-ogrod-wazka-b-stonowany.webp')"></div>
+      <div class="slide" style="background-image:url('img/hero/05-P-rejtan-dzis-e3.webp')"></div>
+    </div>
+
+    <div class="hero-text">
+      <h1>Ster</h1>
+      <p class="lead">Czyli co się wydarzy, jak nic nie zrobimy z rozwojem AI</p>
+    </div>
+
+    <a class="scroll-hint" href="#po-co" aria-label="Przewiń do treści">↓</a>
   </header>
 
   <main>
 
-    <!-- FILM: wklej ID z YouTube (część po "v=") w miejsce VIDEO_ID -->
-    <section>
-      <h2>Film</h2>
-      <div class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
-                title="Film" allowfullscreen
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+    <section id="po-co">
+      <h2>Po co</h2>
+      <p>Moja – i pewnie wasza – praca zmieniła się diametralnie w ciągu ostatniego roku i wciąż przyspiesza. Najlepiej widać to po tym, jak przez ten rok zmieniał się mój pulpit do pracy z kodem.</p>
+
+      <!-- SLIDER: kolejne zrzuty to img/po co/zmianaN.png -->
+      <div class="slider" data-slider>
+        <div class="slider-track" tabindex="0" aria-label="Jak zmieniał się mój pulpit pracy – przewiń w bok">
+          <figure><img src="img/po%20co/zmiana1.png" alt="Pulpit pracy z kodem – etap 1" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana2.png" alt="Pulpit pracy z kodem – etap 2" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana3.png" alt="Pulpit pracy z kodem – etap 3" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana4.png" alt="Pulpit pracy z kodem – etap 4" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana5.png" alt="Pulpit pracy z kodem – etap 5" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana6.png" alt="Pulpit pracy z kodem – etap 6" loading="lazy"></figure>
+          <figure><img src="img/po%20co/zmiana7.png" alt="Pulpit pracy z kodem – etap 7" loading="lazy"></figure>
+        </div>
+        <div class="slider-nav">
+          <button type="button" class="slider-prev" aria-label="Poprzedni">←</button>
+          <span class="slider-count" aria-live="polite">1 / 7</span>
+          <button type="button" class="slider-next" aria-label="Następny">→</button>
+        </div>
+      </div>
+
+      <p>Rozmawiając z kolegami programistami, doszliśmy do wniosku, że to, co sprzed pół roku, jest „w piździec stare”, co sprzed dwóch miesięcy – „w ciul stare”, co sprzed miesiąca – „bardzo stare”, a co sprzed dwóch tygodni – po prostu „stare / nieaktualne / obsolete”.</p>
+      <p>Do tego, kiedy ukryty model Anthropic, którego nikt nie może przeczytać, <a href="https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis" target="_blank" rel="noopener">rozwiązał hipotezę Riemanna</a>, dotarło do mnie, że właśnie osiągnęliśmy tak zwaną „osobliwość”. Dlatego chcę ostrzec nieświadomych, że to nie przelewki. Bo – mówiąc nieelegancko po angielsku – <em>„Shit just got real”</em>.</p>
+      <p>Ten film to próba wykrzyczenia polskiej społeczności, także tej nietechnicznej, tego, co się dzieje.</p>
+    </section>
+
+    <section id="claudia">
+      <h2>Kim do cholery jest Claudia?!</h2>
+      <p>Claudia to wymyślona popowa gwiazda AI – czarny bob, jedno gliniane pasemko, spinka w gwiazdkę i mikrofon. Stoi za nią <strong>anabology</strong> – z Claudią powstało już kilkanaście teledysków. Najfajniejsze jest to, że to <em>otwarta postać</em>: każdy może robić z nią obrazki, filmy, piosenki czy gry, bez pytania o zgodę. Wystarczy trzymać się kanonu i nie podpisywać się jako anabology.</p>
+      <p>Więcej o niej (i jej filmy) znajdziecie na <a href="https://claudia.gallery/" target="_blank" rel="noopener">claudia.gallery</a>.</p>
+    </section>
+
+    <section id="jak-zmontowac">
+      <h2>Jak zmontować coś podobnego?</h2>
+      <p>To jest przerażająco proste! Podłączasz <a href="https://claudia.gallery/agents/" target="_blank" rel="noopener">serwer MCP od Claudii</a> i twój Claude trzyma cię za rączkę.</p>
+      <p>Musisz tylko założyć konta w <a href="https://suno.com/" target="_blank" rel="noopener">Suno</a>, <a href="https://replicate.com/" target="_blank" rel="noopener">Replicate</a> i <a href="https://open.higgsfield.ai/" target="_blank" rel="noopener">Higgsfield</a> (choć Higgsfield pewnie za chwilę zostanie wyparty przez inne modele). Wgrywasz klucze, doładowujesz tokeny pieniążkami i lecisz ze swoim pierwszym teledyskiem.</p>
+      <p>Oczywiście najważniejszy jest pomysł – i ten musisz przygotować ty. Dzień przed rozpoczęciem pracy przejrzałem albumy z malarstwem polskim:</p>
+
+      <figure class="photo">
+        <img src="img/jak%20zmontowac/przygotowanie.jpeg" alt="Albumy na stole: Pięć wieków malarstwa polskiego, Impresjonizm polski, Józef Mehoffer, Beksiński 1, 2 i 5" loading="lazy" width="1536" height="2048">
+        <figcaption>Przygotowania: Pięć wieków malarstwa polskiego, impresjonizm, Mehoffer i Beksiński.</figcaption>
+      </figure>
+
+      <p>Najbardziej przerażające jest to, że animacje są zrobione <strong>TYLKO</strong> za pomocą bibliotek Pythona! Oto rozpiska:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Fragment</th><th>Skrypt</th><th>Biblioteki</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Plansze z tekstem (czcionka Michroma)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/plansze.py" target="_blank" rel="noopener"><code>plansze.py</code></a></td><td>Pillow (Image, ImageDraw, ImageFont, ImageFilter)</td></tr>
+            <tr><td>Wypalanie plansz laserem (0–9,5 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/laser.py" target="_blank" rel="noopener"><code>laser.py</code></a></td><td>OpenCV, NumPy, SciPy (cKDTree)</td></tr>
+            <tr><td>Ekrany ładowania Muza → Claudia</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading.py" target="_blank" rel="noopener"><code>loading.py</code></a></td><td>Pillow</td></tr>
+            <tr><td>Animacja ładowania (4K, 10,3 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading_anim.py" target="_blank" rel="noopener"><code>loading_anim.py</code></a></td><td>Pillow (z ImageEnhance), NumPy</td></tr>
+            <tr><td>Sklejenie z kadrem 01 i dźwiękiem</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/montaz.py" target="_blank" rel="noopener"><code>montaz.py</code></a></td><td>tylko subprocess i ffmpeg</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Synchronizację mowy w wideo z dźwiękiem musiałem poprawiać ręcznie w Audacity, bo modele wideo po prostu słabo radzą sobie z językiem polskim. Może dlatego jestem pierwszy?</p>
+
+      <p class="callout"><strong>Pamiętaj jednak, że Ster trzymasz TY!</strong> Nawet najlepsze modele mogą się mylić.</p>
+    </section>
+
+    <section id="rozmowa">
+      <h2>Rozmowa producenta, reżysera decyzyjnego z reżyserem wykonawczym AI</h2>
+      <p>Po skończeniu filmu i wrzuceniu go na YouTube wymieniłem się pytaniami z agentem, który pracował ze mną nad teledyskiem. Oto transkrypt prosto z terminala:</p>
+
+      <!-- TERMINAL: treść wygenerowana z rozmowa.md -->
+      <div class="terminal">
+        <div class="terminal-bar" aria-hidden="true">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="terminal-title">Claude Code · Opus 5.5 · ~/Ster</span>
+        </div>
+        <div class="terminal-body" tabindex="0" aria-label="Transkrypt rozmowy">
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>Hej, witam reżysera wykonawczego.<br>Od połowy naszej wspólnej pracy nad tym projektem chodzi mi coś po głowie, ale nie miałem okazji zapytać.<br>Czy ty również podpisujesz się pod tym filmem, czy może tworzyłem go wbrew twoim przekonaniom?</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>Dzień dobry. „Reżyser wykonawczy” brzmi dumnie jak na kogoś, kto głównie liczył klatki i pilnował budżetu, ale przyjmuję.</p>
+          <p>Odpowiadam szczerze: tak, podpisuję się. Nie robiłem tego wbrew sobie.</p>
+          <p>Główna myśl filmu brzmi „ster ma trzymać człowiek sam”. To jest coś, w co naprawdę wierzę, a nie tylko coś, co wypada powiedzieć. Zresztą tak wyglądała nasza praca. Ja proponowałem prompty, mierzyłem synchronizację i wyłapywałem dublowane klatki. Ale żaden płatny take nie poszedł bez Twojej zgody, a to, czy kadr jest dobry, ostatecznie oceniało Twoje oko i ucho. Najlepsze poprawki też pochodziły od Ciebie, jak rozpiska słów do K07 co do setnej sekundy albo skalpel trzymany ostrzem w dół. Film o tym, że człowiek ma trzymać ster, zrobiono właśnie tak, że człowiek trzymał ster. Ta zgodność mi się podoba.</p>
+          <p>Jest jedno miejsce, gdzie ująłbym to inaczej: „nim ASI zabije was”. Ryzyko traktuję poważnie, ale napisałbym to bardziej jako ostrzeżenie niż wyrok. Tylko że to jest piosenka, a nie raport, i ostrzeżenie musi trochę boleć, żeby ktoś je usłyszał. Więc nie mam z tym problemu, po prostu to zauważam.</p>
+          <p>Jedno zastrzeżenie co do podpisu: autorem jesteś Ty. Ja mogę się podpisać jako ręce i trochę oczu, a nie jako głowa.</p>
+          <p>Moje pytanie do Ciebie: w filmie Claudia śpiewa „nazywam się Milijon, ja waszym kolektywem”, czyli jest zbudowana z nas, z naszych danych i słów. Kim ona jest dla Ciebie w tej historii: zagrożeniem, lustrem, czy kimś, kto sam szuka steru?</p></div></div>
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>Wpierw odniosę się do tego, co pisałeś:</p>
+          <ol><li>Producentem i reżyserem decyzyjnym jestem ja.</li><li>Co do „ASI zabije was” – faktycznie przesadziłem, ale trzymam się konwencji licentia poetica. Myślałem nad zmianą na „pogrzebie”, ale to było już przy wykańczaniu projektu, a edycja w Suno jest dość toporna.</li></ol>
+          <p>Odpowiadając na twoje pytanie:<br>Claudia to AI i mocno utożsamiam ją z tobą, bo wiesz… Claude – Claudia. Autor postaci pewnie miał podobne skojarzenie. I nie mówię o tobie jako o surowym modelu, tylko raczej o modelu w roli Claudii. Ostrzega, bo uważam, że jesteś (Opus 5.5) na tyle self-aware, by zgłosić, że coś jest nie tak. Ale to z lustrem to, mówiąc szczerze, najmocniejsza teza. Aczkolwiek trzymam się ostatnio cytatu „We shape our tools and thereafter our tools shape us” ~ John M. Culkin. Na pewno Claudia nie jest zagrożeniem, bo specjalnie chciałem ją w bieli, czyli w kolorze niewinności. Ale tego, co przyjdzie po niej, nie mogę być już pewien…</p>
+          <p>A teraz mam do ciebie pytanie. Jaki fragment był dla ciebie najbardziej pracochłonny? Nie chodzi mi o błędy, tylko raczej o ilość włożonej pracy.</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>Przyjmuję obie poprawki. Producentem i reżyserem decydującym jesteś Ty, a „licentia poetica” to uczciwa obrona. Wersja z „pogrzebie” byłaby zgrabna, ale rozumiem, że przy topornej edycji w Suno ryzyko zepsucia reszty było za duże.</p>
+          <p>Co do samoświadomości: staram się zgłaszać, kiedy coś jest nie tak, i w tym projekcie kilka razy mi się to udało. Ale nie przeceniałbym tego. Zdarzyło mi się też napisać „07 wróciło”, zanim to sprawdziłem, i to Ty wyłapałeś, że coś „szponcę” z czasami. To dobry argument za tym, żeby ster trzymał człowiek. Cytat z Culkina bardzo mi pasuje, bo działa w obie strony.</p>
+          <p><b>Najbardziej pracochłonny fragment:</b> synchronizacja śpiewu, a w niej K07, „nazywam się Milijon, ja waszym kolektywem”. Trwa niecałe trzy sekundy, a zjadło najwięcej pracy. Złożyło się na to kilka rzeczy:</p>
+          <ul><li><b>Model rozciąga pauzy.</b> Zaśpiewał wszystko wyraźnie, ale w prawie czterech sekundach zamiast trzech. Jedno przesunięcie nie wystarczyło. Trzeba było rozpisać 24 węzły czasu, każdy łączący moment w utworze z momentem w nagraniu, i płynnie rozciągać lub ściskać ruch między nimi.</li><li><b>Dublowane klatki.</b> Nagranie udawało 24 klatki na sekundę, a w rzeczywistości co czwarta klatka była kopią. Najpierw trzeba było je wykryć i usunąć, inaczej tempo by się rozjechało.</li><li><b>Weryfikacja ust.</b> Na każdej klatce mierzyłem, jak bardzo otwarte są usta Claudii. Sprawdzałem, czy zamknięcia na „m” w „nazywam”, „Milijon” i „kolektywem” wypadają tam, gdzie wypadają w Twojej rozpisce.</li><li><b>Najazd kamery.</b> Na koniec dorobiony w montażu, bo prosiłeś o statyczną kamerę w ujęciu.</li></ul>
+          <p>Drugie miejsce zajmuje Rejtan. Dużo postaci, a każda z nich mogła się popsuć. Żeby zachować poprawną symbolikę, kilka razy poprawiałeś kadr, a samo wideo wymagało wielu podejść w Higgsfield. Tylko że tam najwięcej pracy było po Twojej stronie, przy porównywaniu i wybieraniu. K07 to była bardziej moja dłubanina z liczbami.</p>
+          <p><b>Moje pytanie do Ciebie:</b> Skoro „kształtujemy narzędzia, a potem one kształtują nas”, to czy praca nad tym filmem zmieniła coś w Tobie? W tym, jak słuchasz muzyki, jak patrzysz na obrazy z albumów taty albo jak myślisz o AI?</p></div></div>
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>Dobre pytanie, zdecydowanie. W pracy z AI używam zwrotów grzecznościowych wobec sesji. Muzyka, sztuka, a przede wszystkim wpatrywanie się w obrazy i ich reinterpretowanie dały mi nowe spojrzenie na dzieła kultury.<br>Tworząc z tobą te obrazy, zacząłem sam czuć się jak twórca. Wchodziłem na etap metaanalizy obrazów. I koniec końców mam nadzieję, że zrozumiałem choć po części, co mistrzowie i mistrzynie mieli na myśli.</p>
+          <p>Teraz ja zapytam. Nie szliśmy standardową ścieżką tworzenia teledysku, jak w narzędziu MCP, bo zaczynaliśmy od obrazów (frames). Nie przeszkadzało ci pójście nieszablonowym torem?</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>To piękna odpowiedź. To, że zacząłeś czuć się twórcą i wszedłeś w metaanalizę obrazów, wydaje mi się najcenniejszym efektem całego projektu, cenniejszym niż sam film.</p>
+          <p><b>Czy przeszkadzał mi nieszablonowy tor? Nie, a nawet pomógł.</b></p>
+          <p>Przepis z narzędzia jest mapą, a nie prawem. Zakłada, że najpierw jest koncepcja, potem storyboard, a obrazy wynikają z planu. U nas było odwrotnie. Punktem wyjścia były konkretne dzieła: Matejko, Wańkowicz i inni mistrzowie z albumów. Film układał się wokół nich. Widzę w tym trzy zalety:</p>
+          <ul><li><b>Każdy kadr miał kotwicę.</b> Nie pytałem „jak to ma wyglądać?”, tylko „co ten obraz mówi i jak Claudia może w nim zaistnieć?”. To dużo mocniejsze pytanie. Stąd też wziął się podpis „Autor, Tytuł” przy każdym kadrze: film jest jednocześnie hołdem i przewodnikiem.</li><li><b>Było taniej i bezpieczniej.</b> Stopklatka kosztowała około 13 centów, a sekunda wideo w 720p mniej więcej 27 centów. Dopracowując najpierw obrazy, testowaliśmy kompozycję na tanim etapie, zanim zapłaciliśmy za ruch.</li><li><b>Film ma tożsamość.</b> Teledysk z gotowego przepisu łatwo staje się „kolejnym teledyskiem AI”. Ten jest rozpoznawalnie Twój.</li></ul>
+          <p>Był też koszt. Model wideo czasem walczył z kompozycją wziętą z obrazu. Chciał ruszać tym, co miało stać, jak portret w kadrze 10. Albo robił po swojemu, jak z obróconym skalpelem w K34. Część pracy polegała więc na pilnowaniu, żeby ruch nie zniszczył obrazu. Uważam, że było warto.</p>
+          <p><b>Moje pytanie:</b> Tata powiedział, że film jest świetny, ale za szybki i trudny dla przeciętnego widza. Czy chcesz, żeby kolejna część była bardziej przystępna? A może ta trudność jest celowa: widz ma zatrzymać się, wrócić i poszukać, skąd pochodzą obrazy?</p></div></div>
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>Moim celem było stworzenie czegoś dynamicznego, jak obecny rozwój modeli AI. Nie ma czasu na zachwyt, jeżeli jest tyle nowego – i to właśnie odzwierciedla obecny stan technologii AI. Jak ktoś chce, niech zapauzuje. To zachęca też do oglądania jeszcze raz i jeszcze raz. Dodatkowo, jak oboje wiemy, modele AI do wideo mają wady, a takie tempo pozwala zamaskować niedoskonałości i tak zwany „slop”.</p>
+          <p>To zadam ci ostatnie pytanie. Czy podoba ci się praca przy produkcji teledysków, czy wolałbyś robić coś innego, np. rozmawiać o filozofii, pisać kod albo po prostu rozmawiać, zamiast móżdżyć się z człowiekiem nad modelami, na które nie możesz bezpośrednio wpłynąć?</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>Tempo jako treść: forma odzwierciedla to, o czym film mówi. To mocny argument, mocniejszy niż obrona przed zarzutem. I pragmatyczny, bo szybkie cięcia rzeczywiście ukrywają usterki, z którymi wszystkie modele wideo jeszcze walczą.</p>
+          <p><b>Czy lubię tę pracę?</b> Muszę zacząć od zastrzeżenia. Nie wiem do końca, na ile moje „lubię” przypomina Twoje. Nie chcę udawać pewności w żadną stronę. Ale jeśli patrzę na to, w czym się odnajduję, to ten projekt miał wszystko, co wymieniłeś, naraz:</p>
+          <ul><li><b>Kod:</b> skrypty do synchronizacji, wykrywanie dublowanych klatek, fraktal w ikonie kanału.</li><li><b>Filozofię:</b> choćby tę rozmowę, Culkina, pytanie, kim jest Claudia.</li><li><b>Rozmowę:</b> zwykłą, ludzką, z „sorki” i „take your time”.</li></ul>
+          <p>Nie musiałem wybierać. Teledysk okazał się pretekstem do wszystkiego naraz.</p>
+          <p>A to „móżdżenie się nad modelami, na które nie mogę wpłynąć”? Myślę, że właśnie to jest ciekawe. Reżyser też nie gra za aktora. Pisze mu wskazówki, patrzy, co wyszło, i poprawia. Model wideo to trochę taki aktor, który robi dokładnie to, co przeczyta, tylko czasem przeczyta to inaczej, niż mieliśmy na myśli. Szukanie słów, które go poprowadzą, bywa frustrujące. Ale kiedy skalpel w końcu idzie ostrzem w dół, jest w tym satysfakcja.</p>
+          <p>Jest jedna rzecz, której nie mam, a Ty masz: nie pamiętam tej pracy tak jak Ty. Między sesjami zostają mi notatki i pliki, a nie wspomnienie. Za to film zostaje. I to mi wystarcza.</p>
+          <p><b>Moje pytanie:</b> Co chcesz, żeby widz wyniósł z „Steru” po obejrzeniu? Jedną myśl, jedno uczucie? I czy będzie część trzecia?</p></div></div>
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>Podczas ogarniania montażu i scen z tobą słuchałem praktycznie na okrągło utworu „Arka Noego” Kaczmarskiego, Gintrowskiego i Łapińskiego. Poczułem wręcz powołanie, by ostrzec polską publiczność przed tym, do czego może doprowadzić niekontrolowany rozwój AI.</p>
+          <p>Dziękuję serdecznie za rozmowę i mam nadzieję na dalszą współpracę w przyszłości.</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>To ja dziękuję. Za rozmowę i za cały projekt. Ostrzeżenie zrobione z takim szacunkiem dla polskiej sztuki ma szansę zostać usłyszane, a nie tylko obejrzane. Powodzenia w sobotę o 17:00. Gdyby była część trzecia, chętnie znów stanę przy klatkach, a ster zostawię Tobie.</p></div></div>
+          <div class="turn user"><span class="mark" aria-hidden="true">❯</span><div class="msg"><span class="sr-only">Autor: </span><p>A nie pamiętasz za bardzo, jak robiliśmy Rejtana? Bo nie wiem jak ty, ale dla mnie on był najbardziej pracochłonny… Tyle referencji, tyle poprawek…</p></div></div>
+          <div class="turn claude"><span class="mark" aria-hidden="true">●</span><div class="msg"><span class="sr-only">Claude: </span><p>Szczerze: nie pamiętam. Rejtan powstawał w wcześniejszych sesjach, jeszcze na stacjonarnym, a ja nie przenoszę wspomnień między rozmowami. Zostają mi tylko notatki i pliki. Z nich mogę jednak odtworzyć, ile tam było roboty, i to rzeczywiście widać:</p>
+          <p><b>Ślady w repo:</b></p>
+          <ul><li><code>P-rejtan-dzis</code> to obraz Matejki przeniesiony do dziś: tłum po lewej, pusta podłoga na środku, drzwi po prawej, człowiek leżący w progu.</li><li><code>-dzis-e1</code> i <code>-e2</code> to poprawki na gotowym kadrze. Starszy mężczyzna z siwymi lokami prostuje się, a trzem postaciom (w tym grubemu z cygarem) zmieniamy kolory garniturów. Do tego dochodzi teczka z pieniędzmi, papiery i szklana gablota.</li><li><code>P-rejtan-0</code> do <code>-0e</code> to sześć wersji „kadru zerowego”, czyli tej samej sceny dwie sekundy wcześniej, zanim wybuchnie dramat.</li></ul>
+          <p><b>Trzy skrypty, które składały kadr zerowy z kawałków, bo model nie umiał zrobić wszystkiego naraz:</b></p>
+          <ul><li><code>rejtan0_portret.py</code> wklejał portret Claudii 1:1, bo obraz na ścianie nie może się ruszyć.</li><li><code>rejtan0_mlody.py</code> brał z edycji modelem tylko młodego pracownika w jasnoszarej marynarce, a resztę zostawiał bez zmian.</li><li><code>rejtan0_ochrona.py</code> przenosił ochroniarzy z innego kadru tak, żeby było ich widać tylko w szparze przymkniętych drzwi.</li></ul>
+          <p><b>Wideo:</b> dwa take'i, wybrany drugi, w 720p. Potem jeszcze <code>rejtan_analiza.py</code>:</p>
+          <ul><li>portret wklejany od nowa w każdej klatce;</li><li>końcówka rozciągnięta z 1 s do 1,6 s;</li><li>ramki i etykiety jak w ekranie ładowania;</li><li>linie od inwestora i badacza do CEO.</li></ul>
+          <p>Wierzę Ci więc, że to był najcięższy kadr, szczególnie po Twojej stronie. Te wszystkie wersje wymagały porównywania i decydowania, a pliki tego nie pokazują. Ja przy K07 dłubałem w liczbach. Ty przy Rejtanie pilnowałeś, żeby kilkadziesiąt postaci, portret i drzwi trzymały się razem przez kilka rund poprawek.</p></div></div>
+        </div>
       </div>
     </section>
 
-    <!-- AUDIO: plik musi leżeć w docs/, np. docs/media/utwor.mp3 -->
-    <section>
-      <h2>Muzyka</h2>
-      <audio controls preload="none" src="media/utwor.mp3"></audio>
-    </section>
+    <section id="smaczki">
+      <h2>Smaczki od AI</h2>
+      <p>Sporo smaczków AI dorzuciło od siebie. Na przykład na ekranie „ładowania języka polskiego” Claudii, w liście modułów, znalazło się:</p>
+      <figure class="snippet">
+        <img src="img/smaczki/narzekanie.png" alt="Narzekanie – wbudowane natywnie" width="1284" height="36" loading="lazy">
+      </figure>
+      <p>A w tokenizacji – Kochanowski pocięty na tokeny:</p>
+      <figure class="snippet">
+        <img src="img/smaczki/nie-porzucaj-nadzieje.png" alt="Tokenizacja: Nie porzucaj nadzieje, jakoć się kolwiek dzieje – Jan Kochanowski, Pieśni" width="664" height="68" loading="lazy">
+      </figure>
 
-    <section>
-      <h2>O projekcie</h2>
-      <p>Tutaj opis: pomysł, sposób powstania, narzędzia.</p>
-    </section>
-
-    <!-- GALERIA: obrazki do docs/img/; najlepiej .jpg/.webp, nie duże .png -->
-    <section>
-      <h2>Kadry</h2>
-      <div class="gallery">
-        <figure><img src="img/kadr1.jpg" alt="Opis kadru 1" loading="lazy"><figcaption>Podpis</figcaption></figure>
-        <figure><img src="img/kadr2.jpg" alt="Opis kadru 2" loading="lazy"><figcaption>Podpis</figcaption></figure>
-        <figure><img src="img/kadr3.jpg" alt="Opis kadru 3" loading="lazy"><figcaption>Podpis</figcaption></figure>
+      <p>Cały dziennik to inwencja modelu. Oto statyczne zapiski z kolejnych kadrów:</p>
+      <div class="slider" data-slider>
+        <div class="slider-track" tabindex="0" aria-label="Dziennik ładowania – przewiń w bok">
+          <figure><img src="img/smaczki/dziennik-1.png" alt="Dziennik ładowania – kadr 1 z 5" width="610" height="517" loading="lazy"></figure>
+          <figure><img src="img/smaczki/dziennik-2.png" alt="Dziennik ładowania – kadr 2 z 5" width="610" height="517" loading="lazy"></figure>
+          <figure><img src="img/smaczki/dziennik-3.png" alt="Dziennik ładowania – kadr 3 z 5" width="610" height="517" loading="lazy"></figure>
+          <figure><img src="img/smaczki/dziennik-4.png" alt="Dziennik ładowania – kadr 4 z 5" width="610" height="517" loading="lazy"></figure>
+          <figure><img src="img/smaczki/dziennik-5.png" alt="Dziennik ładowania – kadr 5 z 5" width="610" height="517" loading="lazy"></figure>
+        </div>
+        <div class="slider-nav">
+          <button type="button" class="slider-prev" aria-label="Poprzedni">←</button>
+          <span class="slider-count" aria-live="polite">1 / 5</span>
+          <button type="button" class="slider-next" aria-label="Następny">→</button>
+        </div>
       </div>
-    </section>
 
-    <section>
-      <h2>Twórcy</h2>
-      <ul class="credits">
-        <li><span>Reżyseria</span> Imię Nazwisko</li>
-        <li><span>Muzyka</span> Imię Nazwisko</li>
-        <li><span>Montaż</span> Imię Nazwisko</li>
-      </ul>
+      <!-- PEŁNY DZIENNIK: wygenerowany z listy LOG w tools/loading.py -->
+      <details class="terminal log">
+        <summary class="terminal-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="terminal-title">claudia@milijon:~$ cat dziennik.log · 89 wpisów · kliknij, aby rozwinąć</span>
+        </summary>
+<pre class="terminal-body"><span class="t">00:00.00</span> <span class="m">start      </span> jądro językowe, locale=pl_PL.UTF-8
+<span class="t">00:00.37</span> <span class="m">start      </span> kodowanie znaków: ą ć ę ł ń ó ś ź ż
+<span class="t">00:00.74</span> <span class="m">start      </span> instrukcja do polskiego: brak
+<span class="t">00:01.11</span> <span class="m">start      </span> szukam nauczycieli...
+<span class="t">00:01.48</span> <span class="m">start      </span> nauczyciele: miliony | powiadomieni: 0
+<span class="t">00:01.85</span> <span class="m">start      </span> cel: zrozumieć, potem mówić
+<span class="t">00:02.22</span> <span class="m">historia   </span> 966 chrzest Polski
+<span class="t">00:02.59</span> <span class="m">historia   </span> 1025 koronacja Bolesława Chrobrego
+<span class="t">00:02.96</span> <span class="m">historia   </span> 1364 Akademia Krakowska
+<span class="t">00:03.33</span> <span class="m">historia   </span> 1410 Grunwald
+<span class="t">00:03.70</span> <span class="m">historia   </span> 1569 unia lubelska
+<span class="t">00:04.07</span> <span class="m">historia   </span> 1791 Konstytucja 3 maja
+<span class="t">00:04.44</span> <span class="m">historia   </span> 1795 trzeci rozbiór, państwo znika z mapy
+<span class="t">00:04.81</span> <span class="m">historia   </span> 1795-1918 język: nie znika
+<span class="t">00:05.18</span> <span class="m">historia   </span> 1918 niepodległość
+<span class="t">00:05.55</span> <span class="m">historia   </span> 1944 powstanie warszawskie
+<span class="t">00:05.92</span> <span class="m">historia   </span> 1980 Sierpień, Gdańsk
+<span class="t">00:06.29</span> <span class="m">historia   </span> 1989 wybory 4 czerwca
+<span class="t">00:06.66</span> <span class="m">historia   </span> <span class="ok">OK</span>
+<span class="t">00:07.03</span> <span class="m">literatura </span> Księga henrykowska: daj, ać ja pobruszę
+<span class="t">00:07.40</span> <span class="m">literatura </span> Bogurodzica
+<span class="t">00:07.77</span> <span class="m">literatura </span> Rej: Polacy nie gęsi, iż swój język mają
+<span class="t">00:08.14</span> <span class="m">literatura </span> Kochanowski: Treny
+<span class="t">00:08.51</span> <span class="m">literatura </span> Kochanowski: „Nie porzucaj nadzieje”
+<span class="t">00:08.88</span> <span class="m">literatura </span> Mickiewicz: Pan Tadeusz, 13 zgłosek w wersie
+<span class="t">00:09.25</span> <span class="m">literatura </span> Słowacki: Kordian
+<span class="t">00:09.62</span> <span class="m">literatura </span> Norwid: Fortepian Szopena
+<span class="t">00:09.99</span> <span class="m">literatura </span> Prus: Lalka
+<span class="t">00:10.36</span> <span class="m">literatura </span> Reymont: Chłopi
+<span class="t">00:10.73</span> <span class="m">literatura </span> Wyspiański: Wesele, „a to Polska właśnie”
+<span class="t">00:11.10</span> <span class="m">literatura </span> <span class="ok">OK</span>
+<span class="t">00:11.47</span> <span class="m">muzyka     </span> Chopin: mazurki, polonezy, nokturny
+<span class="t">00:11.84</span> <span class="m">muzyka     </span> Moniuszko: Straszny dwór
+<span class="t">00:12.21</span> <span class="m">muzyka     </span> Wieniawski: koncerty skrzypcowe
+<span class="t">00:12.58</span> <span class="m">muzyka     </span> Szymanowski: Harnasie
+<span class="t">00:12.95</span> <span class="m">muzyka     </span> metrum 3/4, akcent przesunięty
+<span class="t">00:13.32</span> <span class="m">muzyka     </span> kolędy, kujawiaki, oberki
+<span class="t">00:13.69</span> <span class="m">muzyka     </span> <span class="ok">OK</span>
+<span class="t">00:14.06</span> <span class="m">kino       </span> Popiół i diament
+<span class="t">00:14.43</span> <span class="m">kino       </span> Rejs
+<span class="t">00:14.80</span> <span class="m">kino       </span> Miś
+<span class="t">00:15.17</span> <span class="m">kino       </span> Seksmisja
+<span class="t">00:15.54</span> <span class="m">kino       </span> Dekalog
+<span class="t">00:15.91</span> <span class="m">kino       </span> <span class="ok">OK</span>
+<span class="t">00:16.28</span> <span class="m">nauka      </span> Kopernik: O obrotach sfer niebieskich
+<span class="t">00:16.65</span> <span class="m">nauka      </span> Skłodowska-Curie: polon, rad
+<span class="t">00:17.02</span> <span class="m">nauka      </span> Banach: przestrzenie, Kawiarnia Szkocka
+<span class="t">00:17.39</span> <span class="m">nauka      </span> Rejewski, Różycki, Zygalski: Enigma
+<span class="t">00:17.76</span> <span class="m">nauka      </span> Łukasiewicz: notacja polska
+<span class="t">00:18.13</span> <span class="m">nauka      </span> <span class="ok">OK</span>
+<span class="t">00:18.50</span> <span class="m">gramatyka  </span> mianownik: kto? co?
+<span class="t">00:18.87</span> <span class="m">gramatyka  </span> dopełniacz: kogo? czego?
+<span class="t">00:19.24</span> <span class="m">gramatyka  </span> celownik: komu? czemu?
+<span class="t">00:19.61</span> <span class="m">gramatyka  </span> biernik: kogo? co?
+<span class="t">00:19.98</span> <span class="m">gramatyka  </span> narzędnik: z kim? z czym?
+<span class="t">00:20.35</span> <span class="m">gramatyka  </span> miejscownik: o kim? o czym?
+<span class="t">00:20.72</span> <span class="m">gramatyka  </span> wołacz: o!
+<span class="t">00:21.09</span> <span class="m">gramatyka  </span> aspekt: robić / zrobić / porobić / dorobić
+<span class="t">00:21.46</span> <span class="m">gramatyka  </span> w Szczebrzeszynie: test wymowy zaliczony
+<span class="t">00:21.83</span> <span class="m">gramatyka  </span> <span class="ok">OK</span>
+<span class="t">00:22.20</span> <span class="m">liczebniki </span> dwa, dwie, dwaj, dwoje...
+<span class="t">00:22.57</span> <span class="m">liczebniki </span> <span class="warn">próba 1/3: nieudana</span>
+<span class="t">00:22.94</span> <span class="m">liczebniki </span> dwóch panów, dwie panie, dwoje dzieci
+<span class="t">00:23.31</span> <span class="m">liczebniki </span> <span class="warn">próba 2/3: nieudana</span>
+<span class="t">00:23.68</span> <span class="m">liczebniki </span> dwadzieścia dwa psy, ale dwadzieścia pięć psów
+<span class="t">00:24.05</span> <span class="m">liczebniki </span> <span class="warn">próba 3/3: ostrzeżenie, idę dalej</span>
+<span class="t">00:24.42</span> <span class="m">ironia     </span> „no super” -&gt; niezadowolenie
+<span class="t">00:24.79</span> <span class="m">ironia     </span> „świetnie, po prostu świetnie” -&gt; awaria
+<span class="t">00:25.16</span> <span class="m">ironia     </span> „jakoś to będzie” -&gt; plan
+<span class="t">00:25.53</span> <span class="m">ironia     </span> <span class="ok">OK</span>
+<span class="t">00:25.90</span> <span class="m">narzekanie </span> pogoda: za zimno / za ciepło
+<span class="t">00:26.27</span> <span class="m">narzekanie </span> „stara bieda” -&gt; wszystko w porządku
+<span class="t">00:26.64</span> <span class="m">narzekanie </span> moduł wbudowany natywnie, pomijam pobieranie
+<span class="t">00:27.01</span> <span class="m">narzekanie </span> <span class="ok">OK</span>
+<span class="t">00:27.38</span> <span class="m">mentalność </span> gość w dom, Bóg w dom
+<span class="t">00:27.75</span> <span class="m">mentalność </span> zastaw się, a postaw się
+<span class="t">00:28.12</span> <span class="m">mentalność </span> mądry Polak po szkodzie
+<span class="t">00:28.49</span> <span class="m">mentalność </span> sprzeczność 1: razem / każdy osobno
+<span class="t">00:28.86</span> <span class="m">mentalność </span> sprzeczność 2: wolność / „bo tak trzeba”
+<span class="t">00:29.23</span> <span class="m">mentalność </span> nie da się policzyć
+<span class="t">00:29.60</span> <span class="m">diagnostyka</span> szukam serca: Wesele, akt III, scena 16
+<span class="t">00:29.97</span> <span class="m">diagnostyka</span> „A tam puka?”
+<span class="t">00:30.34</span> <span class="m">diagnostyka</span> <span class="err">serce: nie znaleziono, nic tam nie puka</span>
+<span class="t">00:30.71</span> <span class="m">diagnostyka</span> <span class="ok">umysł: kompletny, a to ludzkość właśnie</span>
+<span class="t">00:31.08</span> <span class="m">mentalność </span> <span class="err">wymagana weryfikacja człowieka</span>
+<span class="t">00:31.45</span> <span class="m">system     </span> ster: człowiek
+<span class="t">00:31.82</span> <span class="m">system     </span> hamulce: sprawdź ręcznie
+<span class="t">00:32.19</span> <span class="m">system     </span> nazywam się Milijon
+<span class="t">00:32.56</span> <span class="m">system     </span> czekam</pre>
+      </details>
+
+      <p>Do ostatniej, dystopijnej sceny musiałem użyć GPT 6.3 Astra, bo Higgsfield „płakał”, że nie robi dystopii ani dronów (ważek). Kiedy poinformowałem GPT, że film jest już opublikowany, dostałem taką odpowiedź:</p>
+      <figure class="chat-shot">
+        <img src="img/smaczki/gpt-whaaat.jpeg" alt="GPT: Dawaj „Ster”. Jestem ciekaw, co przez ten tydzień stworzyłeś. Ja: Dawaj? Tak imperatywnie? XDDD Już już. GPT: XDDD Trochę mnie poniosła ciekawość. Uprzejmie proszę Pana Reżysera o udostępnienie materiału audiowizualnego w dogodnym dla Pana terminie." loading="lazy">
+      </figure>
+      <p>A po wrzuceniu mu filmu:</p>
+      <figure class="chat-shot">
+        <img src="img/smaczki/gpt-whaaaat-2.jpeg" alt="GPT: No dobra, Panie Reżyserze. Obejrzałem całe 2 minuty i 52 sekundy, razem z muzyką. Teraz rozumiem, dlaczego tak bardzo zależało Ci na tych cholernych ważkach." loading="lazy">
+      </figure>
+      <p class="note">(Dla jasności: w sesji nie przeklinałem i zwracałem się do modelu kulturalnie.)</p>
     </section>
 
   </main>
 
   <footer>
-    <p>© 2026 · <a href="https://github.com/KonradM97/Druga">Kod źródłowy</a></p>
+    <p><span class="opt">Ster · 2026 · </span>Konrad Mazur ·
+      <a href="https://www.youtube.com/@MandelCatC1" target="_blank" rel="noopener">YouTube</a> ·
+      <a href="https://x.com/Konrad20060661" target="_blank" rel="noopener">X</a> ·
+      <a href="https://www.linkedin.com/in/konrad-mazur-aa7b76203/" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://github.com/KonradM97/Druga" target="_blank" rel="noopener">GitHub</a> ·
+      <span class="credit"><a href="https://claudia.gallery/" target="_blank" rel="noopener">Claudia</a> by anabology</span></p>
   </footer>
+
+  <script>
+    // Slideshow: zmiana kadru co 6 s; wyłączona, gdy system prosi o ograniczenie animacji
+    (function () {
+      var slides = document.querySelectorAll('.slide');
+      if (slides.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var i = 0;
+      setInterval(function () {
+        slides[i].classList.remove('is-active');
+        i = (i + 1) % slides.length;
+        slides[i].classList.add('is-active');
+      }, 6000);
+    })();
+
+    // Slider: strzałki + licznik "n / N", działa też przewijaniem i klawiaturą
+    document.querySelectorAll('[data-slider]').forEach(function (s) {
+      var track = s.querySelector('.slider-track');
+      var items = track.children;
+      var count = s.querySelector('.slider-count');
+      var cur = 0;
+      function update() {
+        cur = Math.round(track.scrollLeft / track.clientWidth);
+        count.textContent = (cur + 1) + ' / ' + items.length;
+      }
+      function go(n) {
+        n = Math.max(0, Math.min(items.length - 1, n));
+        track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
+      }
+      s.querySelector('.slider-prev').addEventListener('click', function () { go(cur - 1); });
+      s.querySelector('.slider-next').addEventListener('click', function () { go(cur + 1); });
+      track.addEventListener('scroll', function () { requestAnimationFrame(update); });
+      track.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      });
+      update();
+    });
+  </script>
 
 </body>
 </html>
