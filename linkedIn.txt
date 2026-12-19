@@ -1,0 +1,26 @@
+LINKEDIN — POST O FILMIE „STER”
+Publikacja: poniedziałek 21.12, ok. 8:00. Przed wklejeniem podmienić [LINK DO FILMU].
+
+=====================================================================
+POST (wkleić od następnej linii)
+=====================================================================
+AI śpiewa Polakom: ster ma trzymać człowiek.
+
+Z dumą przedstawiam „Ster”, teledysk, który ostrzega przed niekontrolowanym rozwojem sztucznej inteligencji przez czołowe firmy.
+
+🎬 Film: [LINK DO FILMU]
+
+W niecałe trzy minuty pokazuje trzy możliwe przyszłości z superinteligencją: dobrą, złą i taką, w której żyjemy jak w zoo. Opowiadają je na nowo odczytane obrazy, m.in. Matejki, Chełmońskiego i Mehoffera.
+
+Obraz, muzykę i głos wygenerowała AI. Koncepcja, tekst i każda decyzja należały do człowieka.
+
+To mój drugi film. Pierwszy był POC, sprawdzeniem, czy to w ogóle się uda. Ten powstał już z pełną troską o szczegóły.
+
+Dla ciekawych, jak to działa od środka:
+🔧 Kulisy powstania: https://konradm97.github.io/Druga/
+💻 Repozytorium projektu (bez materiałów wideo): https://github.com/KonradM97/Druga
+▶️ Pierwszy film: https://www.youtube.com/watch?v=ZRMXz49odGc
+
+A Waszym zdaniem: kto dziś naprawdę trzyma ster w rozwoju AI?
+
+#SztucznaInteligencja #BezpieczeństwoAI #AI #GenerativeAI

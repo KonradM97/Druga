@@ -9,7 +9,7 @@
   <meta property="og:description" content="Czyli co się wydarzy, jak nic nie zrobimy z rozwojem AI.">
   <meta property="og:image" content="img/hero/01-P-nec-mergitur-rufa.webp">
   <link rel="preload" as="image" href="img/hero/01-P-nec-mergitur-rufa.webp">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -26,6 +26,13 @@
     <div class="hero-text">
       <h1>Ster</h1>
       <p class="lead">Czyli co się wydarzy, jak nic nie zrobimy z rozwojem AI</p>
+      <nav class="hero-nav" aria-label="Sekcje strony">
+        <a href="#po-co">Po co</a>
+        <a href="#jak-zmontowac">Jak zmontować coś podobnego?</a>
+        <a href="#claudia">Kim do cholery jest Claudia?!</a>
+        <a href="#rozmowa">Rozmowa z reżyserem AI</a>
+        <a href="#smaczki">Smaczki od AI</a>
+      </nav>
     </div>
 
     <a class="scroll-hint" href="#po-co" aria-label="Przewiń do treści">↓</a>
@@ -60,43 +67,75 @@
       <p>Ten film to próba wykrzyczenia polskiej społeczności, także tej nietechnicznej, tego, co się dzieje.</p>
     </section>
 
-    <section id="claudia">
-      <h2>Kim do cholery jest Claudia?!</h2>
-      <p>Claudia to wymyślona popowa gwiazda AI – czarny bob, jedno gliniane pasemko, spinka w gwiazdkę i mikrofon. Stoi za nią <strong>anabology</strong> – z Claudią powstało już kilkanaście teledysków. Najfajniejsze jest to, że to <em>otwarta postać</em>: każdy może robić z nią obrazki, filmy, piosenki czy gry, bez pytania o zgodę. Wystarczy trzymać się kanonu i nie podpisywać się jako anabology.</p>
-      <p>Więcej o niej (i jej filmy) znajdziecie na <a href="https://claudia.gallery/" target="_blank" rel="noopener">claudia.gallery</a>.</p>
-    </section>
-
     <section id="jak-zmontowac">
       <h2>Jak zmontować coś podobnego?</h2>
       <p>To jest przerażająco proste! Podłączasz <a href="https://claudia.gallery/agents/" target="_blank" rel="noopener">serwer MCP od Claudii</a> i twój Claude trzyma cię za rączkę.</p>
       <p>Musisz tylko założyć konta w <a href="https://suno.com/" target="_blank" rel="noopener">Suno</a>, <a href="https://replicate.com/" target="_blank" rel="noopener">Replicate</a> i <a href="https://open.higgsfield.ai/" target="_blank" rel="noopener">Higgsfield</a> (choć Higgsfield pewnie za chwilę zostanie wyparty przez inne modele). Wgrywasz klucze, doładowujesz tokeny pieniążkami i lecisz ze swoim pierwszym teledyskiem.</p>
-      <p>Oczywiście najważniejszy jest pomysł – i ten musisz przygotować ty. Dzień przed rozpoczęciem pracy przejrzałem albumy z malarstwem polskim:</p>
+      <p><strong>Gówno prawda!</strong> Oczywiście najważniejszy jest pomysł – i ten musisz przygotować <b>ty</b>. Mój kiełkował od 23 listopada, odkąd usłyszałem o rozwiązaniu hipotezy Riemanna przez AI. Już wtedy miałem pomysł na Stańczyka:</p>
+      <div class="frames one">
+        <figure><img src="img/pomysl/P-stanczyk.1.webp" alt="Claudia jako Stańczyk w czerwonym stroju, zamyślona w fotelu, w tle bal" width="1280" height="720" loading="lazy"><figcaption>Stańczyk (prototyp)</figcaption></figure>
+      </div>
 
+      <p><strong>05.12.26</strong> przygotowałem najważniejsze dla mnie fragmenty:</p>
+      <div class="frames">
+        <figure><img src="img/pomysl/P-stanczyk-kometa-b.webp" alt="Claudia jako współczesny Stańczyk w białym mundurze, za oknem kometa nad miastem, w tle przyjęcie" width="1280" height="720" loading="lazy"><figcaption>Stańczyk dziś</figcaption></figure>
+        <figure><img src="img/pomysl/P-babie-lato-1.webp" alt="Kobieta leżąca na łące z nitką babiego lata, obok Claudia z laptopem" width="1280" height="720" loading="lazy"><figcaption>Babie lato</figcaption></figure>
+        <figure><img src="img/pomysl/P-rejtan-0.webp" alt="Współczesny Rejtan leżący przy drzwiach przed tłumem w garniturach, na ścianie portret Claudii" width="1280" height="720" loading="lazy"><figcaption>Rejtan</figcaption></figure>
+        <figure><img src="img/pomysl/P-ogrod-1.webp" alt="Claudia w niebieskiej sukni w sadzie, obok dzieci z girlandami kwiatów" width="1280" height="720" loading="lazy"><figcaption>Dziwny ogród</figcaption></figure>
+      </div>
+      <p>A w głowie zakiełkowany już pomysł rósł.</p>
+
+      <p>W środę, <strong>09.12.26</strong>, zacząłem zbierać materiały inne niż oczywiste dzieła Matejki i Mehoffera. Przejrzałem wiele albumów:</p>
       <figure class="photo">
         <img src="img/jak%20zmontowac/przygotowanie.jpeg" alt="Albumy na stole: Pięć wieków malarstwa polskiego, Impresjonizm polski, Józef Mehoffer, Beksiński 1, 2 i 5" loading="lazy" width="1536" height="2048">
         <figcaption>Przygotowania: Pięć wieków malarstwa polskiego, impresjonizm, Mehoffer i Beksiński.</figcaption>
       </figure>
+      <p>Chciałem zamieścić Beksińskiego, bo się nim pasjonuję, ale niestety prawa autorskie na to nie pozwalają.</p>
 
-      <p>Najbardziej przerażające jest to, że animacje są zrobione <strong>TYLKO</strong> za pomocą bibliotek Pythona! Oto rozpiska:</p>
+      <p>Dopiero <strong>12.12.26</strong> zacząłem składać zakończenia na podstawie <a href="https://futureoflife.org/ai/ai-aftermath-scenarios/" target="_blank" rel="noopener">scenariuszy Future of Life Institute</a>. Wybrałem trzy najbardziej chodliwe:</p>
+      <ul>
+        <li><strong>Libertarian Utopia</strong> – Babie lato</li>
+        <li><strong>Protector God / Zookeeper</strong> – Dziwny ogród</li>
+        <li><strong>Self-destruction</strong> – Stańczyk</li>
+      </ul>
+      <p>Wiedząc już, co chcę zrobić, zacząłem pracę z grubej rury, bazując na obrazach, które wyłuskałem z albumów. Wieczorem zabrałem się za tekst. Przyznam się bez bicia, że bazę refrenu stworzył agent, z którym prowadzę filozoficzne pogawędki, ale prawie cały tekst jest mój. W nocy dobierałem do niego brakujące obrazy.</p>
 
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Fragment</th><th>Skrypt</th><th>Biblioteki</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Plansze z tekstem (czcionka Michroma)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/plansze.py" target="_blank" rel="noopener"><code>plansze.py</code></a></td><td>Pillow (Image, ImageDraw, ImageFont, ImageFilter)</td></tr>
-            <tr><td>Wypalanie plansz laserem (0–9,5 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/laser.py" target="_blank" rel="noopener"><code>laser.py</code></a></td><td>OpenCV, NumPy, SciPy (cKDTree)</td></tr>
-            <tr><td>Ekrany ładowania Muza → Claudia</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading.py" target="_blank" rel="noopener"><code>loading.py</code></a></td><td>Pillow</td></tr>
-            <tr><td>Animacja ładowania (4K, 10,3 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading_anim.py" target="_blank" rel="noopener"><code>loading_anim.py</code></a></td><td>Pillow (z ImageEnhance), NumPy</td></tr>
-            <tr><td>Sklejenie z kadrem 01 i dźwiękiem</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/montaz.py" target="_blank" rel="noopener"><code>montaz.py</code></a></td><td>tylko subprocess i ffmpeg</td></tr>
-          </tbody>
-        </table>
+      <p>W niedzielę, <strong>13.12.26</strong>, robiłem poprawki, które widać po powtórkach w folderze <code>frames</code> projektu. To już nie była komedia jak <a href="https://www.youtube.com/watch?v=ZRMXz49odGc" target="_blank" rel="noopener">pierwszy film</a>, to nie mogła być groteska w formie (AI) slopu.</p>
+
+      <p><strong>14 i 15.12.26</strong> to było męczenie utworu z tekstem w Suno. Poprawek było wiele… A to zły styl, a to zbyt mechaniczny głos, a to Claudia śpiewała tam, gdzie miała szeptać. To na pewno nadal nie jest zabawa dla laików. I wiem, że muzyka jest najsłabsza w tym teledysku, ale nie miałem już czasu męczyć jej ręcznie, tym bardziej że to moje drugie doświadczenie z Suno.</p>
+
+      <p>Pod koniec dnia <strong>15.12.26</strong> zacząłem tworzyć darmowe animacje ładowania. Efekt mnie przeraził – więcej o tym w <a href="#animacje">Smaczkach od AI</a>.</p>
+
+      <p>Tego samego dnia dopadło mnie artystyczne FOMO. Nie mogłem zasnąć i już w nocy zacząłem tworzyć ruchome kadry w Higgsfield. Zaczynałem od początku filmu. Myślałem, że przyjanuszuję na 480p, ale od Rejtana uznałem, że to nie będzie ładne, a wręcz paskudne (twarze były plastelinowe), i musiałem przeskoczyć na droższy model 720p.</p>
+      <div class="frames one">
+        <figure><img src="img/pomysl/09_zwrotka1_rejtan.webp" alt="Współczesny Rejtan rozdzierający koszulę przy drzwiach, przed nim tłum w garniturach, rozsypane pieniądze i portret Claudii na ścianie" width="1280" height="720" loading="lazy"><figcaption>Rejtan – tyle twarzy naraz to za dużo na 480p</figcaption></figure>
       </div>
 
-      <p>Synchronizację mowy w wideo z dźwiękiem musiałem poprawiać ręcznie w Audacity, bo modele wideo po prostu słabo radzą sobie z językiem polskim. Może dlatego jestem pierwszy?</p>
+      <p><strong>16.12.26</strong> projekt zawładnął już moim umysłem. Czekałem tylko na koniec pracy zawodowej, żeby do niego przeskoczyć. O ile pamiętam, zaczynałem od drugiej zwrotki. Na koniec zostały ostatnie szlify: poprawki kadrów, a przede wszystkim fragmentów śpiewanych. Higgsfield słabo koordynował muzykę ze śpiewem (co pewnie widać), bo modele wideo po prostu słabo radzą sobie z językiem polskim. Może dlatego jestem pierwszy? Synchronizację trzeba było więc poprawiać ręcznie i móżdżyliśmy się nad tym wspólnie z sesją Claude’a, która współtworzyła film. Ja liczyłem milisekundy w Audacity, a model przygotowywał skrypty korygujące w Pythonie.</p>
 
-      <p class="callout"><strong>Pamiętaj jednak, że Ster trzymasz TY!</strong> Nawet najlepsze modele mogą się mylić.</p>
+      <p>Projekt v1 był gotowy <strong>17.12.26</strong> o godzinie 3:00. Tego dnia oglądałem go, dawałem do obejrzenia i oceny rodzinie oraz znajomym z pracy i nanosiłem poprawki.</p>
+
+      <p><strong>18.12.26</strong> wieczorem naniosłem ostatnie poprawki. Pokazałem film tacie, malarzowi. Jego „niezłe” było jak największy komplement! Wrzuciłem go na YouTube z premierą ustawioną na 19.12.26 o 17:00.</p>
+
+      <p>Wszystko dalej to przygotowania do publikacji na <a href="https://x.com/Konrad20060661" target="_blank" rel="noopener">X</a>, odkurzanie <a href="https://www.linkedin.com/in/konrad-mazur-aa7b76203/" target="_blank" rel="noopener">LinkedIna</a> i ustalanie, co gdzie i jak.</p>
+
+      <!-- TU: 19.12.26 -->
+
+      <h3>A ile to kosztowało?</h3>
+      <figure class="meme">
+        <img src="img/jak%20zmontowac/ile.jpeg" alt="Mem: elegancki pan w garniturze przy drzwiach do WC mówi: „Sumy panu nie powiem, bo by pana zszokowała. Powiem tylko, że sporo…”" width="680" height="434" loading="lazy">
+      </figure>
+      <p>A tak serio: nie chce mi się liczyć każdego obrazka, ale tak pi razy drzwi radzę przyszykować sobie 200–250 zł, najlepiej na koncie, na którym ma się dolary ($).</p>
+      <p>Najwięcej kosztuje Higgsfield w 720p, bo każdy film to od 1 $ do nawet 3 $, więc tu pomyłki kosztują! Na przyszłość polecałbym każdemu szukać tańszych alternatyw.</p>
+
+      <h3>Zanim zaczniesz</h3>
+      <p class="callout"><strong>Pamiętaj, że Ster trzymasz TY!</strong> Nawet najlepsze modele mogą się mylić.</p>
+    </section>
+
+    <section id="claudia">
+      <h2>Kim do cholery jest Claudia?!</h2>
+      <p>Claudia to wymyślona popowa gwiazda AI – czarny bob, jedno gliniane pasemko, spinka w gwiazdkę i mikrofon. Stoi za nią <strong>anabology</strong> – z Claudią powstało już kilkanaście teledysków. Najfajniejsze jest to, że to <em>otwarta postać</em>: każdy może robić z nią obrazki, filmy, piosenki czy gry, bez pytania o zgodę. Wystarczy trzymać się kanonu i nie podpisywać się jako anabology.</p>
+      <p>Więcej o niej (i jej filmy) znajdziecie na <a href="https://claudia.gallery/" target="_blank" rel="noopener">claudia.gallery</a>.</p>
     </section>
 
     <section id="rozmowa">
@@ -283,6 +322,23 @@
 <span class="t">00:32.19</span> <span class="m">system     </span> nazywam się Milijon
 <span class="t">00:32.56</span> <span class="m">system     </span> czekam</pre>
       </details>
+
+      <p id="animacje">Najbardziej przerażające jest to, że animacje są zrobione <strong>TYLKO</strong> za pomocą bibliotek Pythona! Oto rozpiska:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Fragment</th><th>Skrypt</th><th>Biblioteki</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Plansze z tekstem (czcionka Michroma)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/plansze.py" target="_blank" rel="noopener"><code>plansze.py</code></a></td><td>Pillow (Image, ImageDraw, ImageFont, ImageFilter)</td></tr>
+            <tr><td>Wypalanie plansz laserem (0–9,5 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/laser.py" target="_blank" rel="noopener"><code>laser.py</code></a></td><td>OpenCV, NumPy, SciPy (cKDTree)</td></tr>
+            <tr><td>Ekrany ładowania Muza → Claudia</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading.py" target="_blank" rel="noopener"><code>loading.py</code></a></td><td>Pillow</td></tr>
+            <tr><td>Animacja ładowania (4K, 10,3 s)</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/loading_anim.py" target="_blank" rel="noopener"><code>loading_anim.py</code></a></td><td>Pillow (z ImageEnhance), NumPy</td></tr>
+            <tr><td>Sklejenie z kadrem 01 i dźwiękiem</td><td><a href="https://github.com/KonradM97/Druga/blob/main/tools/montaz.py" target="_blank" rel="noopener"><code>montaz.py</code></a></td><td>tylko subprocess i ffmpeg</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <p>Do ostatniej, dystopijnej sceny musiałem użyć GPT 6.3 Astra, bo Higgsfield „płakał”, że nie robi dystopii ani dronów (ważek). Kiedy poinformowałem GPT, że film jest już opublikowany, dostałem taką odpowiedź:</p>
       <figure class="chat-shot">

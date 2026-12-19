@@ -32,12 +32,12 @@ ND 20.12
   19:00  X: post po angielsku z fragmentem z napisami (albo 19.12)
 
 PN 21.12
-  8:00   LinkedIn: post z teledyskiem (osobna sesja). Poniedziałek rano to szczyt LinkedIn, a weekend już nabił wyświetlenia na YT.
+  8:00   LinkedIn: post z teledyskiem, kulisami i repozytorium (tekst: linkedIn.txt). Poniedziałek rano to szczyt LinkedIn, a weekend już nabił wyświetlenia na YT.
   19:00  X: klip Stańczyka, wersja 2 (alarm)
 
 WT 22.12 — HISTORIA TWORZENIA
   przed  GitHub Pages: opublikować historię tworzenia [link do strony]
-  8:00   LinkedIn: post o kulisach z linkiem do strony (osobna sesja). Na LinkedIn kulisy i proces działają lepiej niż sam teledysk. Jeśli strona nie zdąży na wtorek, połączyć oba posty w jeden w poniedziałek albo przesunąć kulisy na 28.12.
+  (LinkedIn: kulisy są już w poniedziałkowym poście, drugi post niepotrzebny)
   19:00  X: kulisy powstawania (narzędzia, 23 obrazy, oryginał obok kadru), link do strony w odpowiedzi, nie w poście
 
 ŚR 23.12
